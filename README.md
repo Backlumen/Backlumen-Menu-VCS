@@ -1,6 +1,24 @@
+**[ENG](README.md)** | [RU](README.ru.md)
+
 # Backlumen Menu for GTA VCS
 
-**EN** | [RU](README.ru.md)
+## Verify the ZIP before installing
+
+Download the ZIP and get its expected SHA256 from the [official release](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v0.1.1). Before extracting the archive or running anything from it, open PowerShell in your download folder and run this command.
+
+```powershell
+(Get-FileHash -Algorithm SHA256 -LiteralPath ".\Backlumen-Menu-GTA-VCS-0.1.1-PC-x64-EN-RU.zip").Hash
+```
+
+Expected SHA256 for the official 0.1.1 ZIP
+
+```text
+4286B86CA0364071177B41CD0D60B5801926A389792BAC1C1FF5186F0768193F
+```
+
+Compare all 64 characters with the SHA256 on the official release page. If the hashes differ, do not extract or run the contents. Download the ZIP again from the official release. Use the checksum from the official page even if the ZIP was forwarded to you.
+
+---
 
 Trainer for GTA VCS 20th Anniversary Edition on Windows x64, single player. The menu is in English.
 
@@ -38,15 +56,8 @@ Captured from the menu renderer offline.
 
 ## Install
 
-1. Download the ZIP from the [official release](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v0.1.1) and verify its SHA256 **before extracting it or running anything from it**. In the download folder, run this PowerShell command.
-
-   ```powershell
-   (Get-FileHash -Algorithm SHA256 -LiteralPath ".\Backlumen-Menu-GTA-VCS-0.1.1-PC-x64-EN-RU.zip").Hash
-   ```
-
-   Compare all 64 characters with the SHA256 on the official release page. This helps detect a ZIP that someone replaced or tampered with, including a replacement containing malware. If the hashes differ, discard the ZIP and download it again from the official release.
-2. Extract the verified ZIP with **7-Zip** or Windows. This archive has no password. Follow **INSTALL_EN.txt** and run **BacklumenCheck.exe** against **gta_vcs.exe**.
-3. Copy **scripts/BacklumenVCS.asi** into the game's **scripts** folder. If you already have a working x64 ASI Loader, keep it. For a first installation, the included **Loader/dinput8.dll** goes next to **gta_vcs.exe**.
+1. Extract the verified ZIP with **7-Zip** or Windows. This archive has no password. Follow **INSTALL_EN.txt** and run **BacklumenCheck.exe** against **gta_vcs.exe**.
+2. Copy **scripts/BacklumenVCS.asi** into the game's **scripts** folder. If you already have a working x64 ASI Loader, keep it. For a first installation, the included **Loader/dinput8.dll** goes next to **gta_vcs.exe**.
 
 **About > GitHub repository** opens this repository in your browser.
 
