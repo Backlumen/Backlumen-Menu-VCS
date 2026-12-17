@@ -18,6 +18,8 @@ Expected SHA256 for the official 0.1.1 ZIP
 
 Compare all 64 characters with the SHA256 on the official release page. If the hashes differ, do not extract or run the contents. Download the ZIP again from the official release. Use the checksum from the official page even if the ZIP was forwarded to you.
 
+[VirusTotal report for the official 0.1.1 ZIP](https://www.virustotal.com/gui/file/4286b86ca0364071177b41cd0d60b5801926a389792bac1c1ff5186f0768193f?nocache=1)
+
 ---
 
 Trainer for GTA VCS 20th Anniversary Edition on Windows x64, single player. The menu is in English.
