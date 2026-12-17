@@ -1,4 +1,4 @@
-**[ENG](README.md)** | [RU](README.ru.md)
+**[ENG - English](https://github.com/Backlumen/Backlumen-Menu-VCS/blob/main/README.md)** | **[RU - Русский](https://github.com/Backlumen/Backlumen-Menu-VCS/blob/main/README.ru.md)**
 
 # Backlumen Menu for GTA VCS
 
