@@ -35,8 +35,14 @@ Rendered directly from the game menu's UI code offline. / Снимки инте�
 
 ## Install
 
-1. Download the ZIP from the release and open it with **7-Zip**. The release page lists its SHA256.
-2. Follow **INSTALL_EN.txt** and run **BacklumenCheck.exe** against **gta_vcs.exe** first.
+1. Download the ZIP from the [official release](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v0.1.1) and verify its SHA256 **before extracting it or running anything from it**. In the download folder, run this PowerShell command.
+
+   ```powershell
+   (Get-FileHash -Algorithm SHA256 -LiteralPath ".\Backlumen-Menu-GTA-VCS-0.1.1-PC-x64-EN-RU-AES.zip").Hash
+   ```
+
+   Compare all 64 characters with the SHA256 on the official release page. This helps detect a ZIP that someone replaced or tampered with, including a replacement containing malware. If the hashes differ, discard the ZIP and download it again from the official release.
+2. Extract the verified ZIP with **7-Zip**, follow **INSTALL_EN.txt** and run **BacklumenCheck.exe** against **gta_vcs.exe**.
 3. Copy **scripts/BacklumenVCS.asi** into the game's **scripts** folder. If you already have a working x64 ASI Loader, keep it. For a first installation, the included **Loader/dinput8.dll** goes next to **gta_vcs.exe**.
 
 **F7** opens the menu. **F6** toggles Airbreak. Use **NumPad 8/2** to navigate, **4/6** to adjust values, **5** to select and **0** to go back.
@@ -63,8 +69,14 @@ Rendered directly from the game menu's UI code offline. / Снимки инте�
 
 ### Установка
 
-1. Скачайте ZIP со страницы релиза и откройте его в **7-Zip**. Сумма SHA256 указана в релизе.
-2. Следуйте инструкции **INSTALL_RU.txt**. Перед установкой проверьте **gta_vcs.exe** с помощью **BacklumenCheck.exe**.
+1. Скачайте ZIP с [официальной страницы релиза](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v0.1.1). Проверьте SHA256 **до распаковки и запуска любых файлов из архива**. В папке загрузки выполните в PowerShell следующую команду.
+
+   ```powershell
+   (Get-FileHash -Algorithm SHA256 -LiteralPath ".\Backlumen-Menu-GTA-VCS-0.1.1-PC-x64-EN-RU-AES.zip").Hash
+   ```
+
+   Сверьте все 64 символа с суммой SHA256 на официальной странице релиза. Так можно выявить подмену или изменение архива, в том числе подмену файлом с вредоносным кодом. Если суммы не совпадают, удалите ZIP и скачайте его заново с официальной страницы релиза.
+2. Распакуйте проверенный ZIP через **7-Zip** и следуйте инструкции **INSTALL_RU.txt**. Перед установкой проверьте **gta_vcs.exe** с помощью **BacklumenCheck.exe**.
 3. Скопируйте **scripts/BacklumenVCS.asi** в папку **scripts** игры. Если загрузчик ASI для x64 уже работает, оставьте его. При первой установке скопируйте **Loader/dinput8.dll** рядом с **gta_vcs.exe**.
 
 **F7** открывает меню. **F6** включает Airbreak. На цифровой клавиатуре **8/2** перемещают курсор, **4/6** меняют значения, **5** подтверждает выбор, **0** возвращает назад.
