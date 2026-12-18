@@ -4,29 +4,25 @@
 
 ## Verify the ZIP before installing
 
-Download the ZIP and get its expected SHA256 from the [official release](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v0.1.3). Before extracting the archive or running anything from it, open PowerShell in your download folder and run this command.
+Download the ZIP and get its expected SHA256 from the [official release](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v0.1.4). Before extracting the archive or running anything from it, open PowerShell in your download folder and run this command.
 
 ```powershell
-(Get-FileHash -Algorithm SHA256 -LiteralPath ".\Backlumen-Menu-GTA-VCS-0.1.3-PC-x64-EN-RU.zip").Hash
+(Get-FileHash -Algorithm SHA256 -LiteralPath ".\Backlumen-Menu-GTA-VCS-0.1.4-PC-x64-EN-RU.zip").Hash
 ```
 
 For the diagnostic build, use its ZIP filename in the command above.
 
-`Backlumen-Menu-GTA-VCS-0.1.3-PC-x64-EN-RU.zip`
+`Backlumen-Menu-GTA-VCS-0.1.4-PC-x64-EN-RU.zip`
 
 ```text
-D498A3EA289CF91A9503635C10380EA67D7E6239DCB98C611F072882ED964C2E
+EB83FEDD7F86F0DA6B21783527987ADF7D9FB1F15280CF92A55FD969697AF693
 ```
 
-[VirusTotal report for the standard ZIP](https://www.virustotal.com/gui/file/d498a3ea289cf91a9503635c10380ea67d7e6239dcb98c611f072882ed964c2e?nocache=1)
-
-`Backlumen-Menu-GTA-VCS-0.1.3-PC-x64-EN-RU-Wine-Diagnostics.zip`
+`Backlumen-Menu-GTA-VCS-0.1.4-PC-x64-EN-RU-Wine-Diagnostics.zip`
 
 ```text
-76EBD94690F6063508487C988A1DA3D0E670A7657B1C1821B785FADF2EE713C1
+EC9B931CC980D955C7101A6BF4BEEDB3BD422C7BB99C84BA70639B20A617FFEB
 ```
-
-[VirusTotal report for Wine Diagnostics](https://www.virustotal.com/gui/file/76ebd94690f6063508487c988a1da3d0e670a7657b1c1821b785fadf2ee713c1?nocache=1)
 
 Compare all 64 characters with the SHA256 on the official release page. If the hashes differ, do not extract or run the contents. Download the ZIP again from the official release. Use the checksum from the official page even if the ZIP was forwarded to you.
 
@@ -34,14 +30,15 @@ Compare all 64 characters with the SHA256 on the official release page. If the h
 
 Trainer for GTA VCS 20th Anniversary Edition on Windows x64, single player. The menu is in English.
 
-[Download 0.1.3](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v0.1.3) | [Troubleshooting](#troubleshooting)
+[Download 0.1.4](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v0.1.4) | [Troubleshooting](#troubleshooting)
 
-## New in 0.1.3
+## New in 0.1.4
 
-- **Super Speed** and **Super Jump** have separate switches in **Options > Movement** and **Options > Player / Helpful**. Both start off. Adjust each from 50% to 400%. Use the movement keys (WASD by default) and the game's jump button. 100% is normal.
-- **NumPad 4** switches an option off, **6** switches it on and **5** toggles it. Holding a direction no longer flips switches repeatedly. Arrow navigation is optional under **Trainer Settings > Arrow keys in menu**.
-- Aimed downward shots in Airbreak can reach up to 300 units. The trainer preserves the original direction and records sampled shots in `Operations.log`.
-- **Wine Diagnostics** uses per-pixel transparency and records the display driver and overlay state in `WineDiagnostics.log`. Choose the standard ZIP for Windows. Wine compatibility still needs confirmation.
+- **F3** searches the open menu. Pick a result to jump to the setting. The trainer reserves NumPad only while the menu is open.
+- **Player > Skins** offers 14 Vic outfits and 146 character models. Background scripts no longer block skin changes. Choose **Restore Vic** to switch back.
+- **Radio > On-foot scroll** lets the mouse wheel change weapons and stations together (**Both**), weapons only (**Lock station**) or stations only (**Lock weapon**). In **Alt + wheel** mode, hold Alt to change stations. Close the menu before scrolling.
+- Fixed player visibility after camera updates, downward aim in Airbreak and overlapping minimap icons. The player arrow now draws last.
+- **GitHub release** is now on the main menu. Use the standard ZIP on Windows. **Wine Diagnostics** records overlay status in `WineDiagnostics.log`. Wine compatibility remains unconfirmed.
 
 [Full feature list in English](feature_list.md#english)
 
@@ -64,23 +61,29 @@ The compatibility checker and offline tests passed on the supported build. Exact
 - Bulletproof tyres, vehicle damage protection, repairs and paint.
 - Weapons and ammo, with No Recoil and No Spread options. Weapon-specific spread can remain.
 - Mouse-controlled Airbreak, free camera, HUD, weather, time and traffic controls.
-- **Options > Info Displays > Player blip color**. Use **NumPad 4/6** to cycle through orange, cyan, lime, magenta, red and white. Keep your choice with **Trainer Settings > Save settings**.
+- **Camera & HUD > HUD & radar > Player blip color**. Use **NumPad 4/6** to cycle through orange, cyan, lime, magenta, red and white. Keep your choice with **Trainer Settings > Save trainer settings**.
 - 105 map destinations, 99 red balloons, custom teleports and key bindings.
 
 ## Screenshots
 
 Captured from the menu renderer offline.
 
-| Main menu | Movement | Teleports |
+| Main menu | Vic's outfits | Radio |
 | --- | --- | --- |
-| ![Backlumen main menu](screenshots/main.png) | ![Airbreak and mouse settings](screenshots/movement.png) | ![Teleport and red balloon menu](screenshots/teleports.png) |
+| ![Backlumen main menu](screenshots/main.png) | ![Vic's outfits](screenshots/skins.png) | ![On-foot radio](screenshots/radio.png) |
+
+| Movement | Airbreak controls | Teleports |
+| --- | --- | --- |
+| ![Super Speed and Super Jump](screenshots/movement.png) | ![Mouse sensitivity and Airbreak controls](screenshots/airbreak.png) | ![Teleports and red balloons](screenshots/teleports.png) |
 
 ## Install
+
+Updating from 0.1.3? Close the game, back up the old ASI and replace only **scripts/BacklumenVCS.asi**. Keep the existing loader and settings.
 
 1. Extract the verified ZIP with **7-Zip** or Windows. This archive has no password. Follow **INSTALL_EN.txt** and run **BacklumenCheck.exe** against **gta_vcs.exe**.
 2. Copy **scripts/BacklumenVCS.asi** into the game's **scripts** folder. If you already have a working x64 ASI Loader, keep it. For a first installation, the included **Loader/dinput8.dll** goes next to **gta_vcs.exe**.
 
-**About > GitHub repository** opens this repository in your browser.
+**Trainer Settings > About > GitHub repository** opens this repository in your browser.
 
 **F7** opens the menu. **F6** toggles Airbreak. Use **NumPad 8/2** to navigate, **4/6** to adjust values, **5** to select and **0** to go back.
 
