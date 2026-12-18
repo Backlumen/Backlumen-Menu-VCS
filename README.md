@@ -18,6 +18,8 @@ For the diagnostic build, use its ZIP filename in the command above.
 BD367E863C02F41646B0767777AD49B1DE415D9C14CB6467C1595BAA64FF151C
 ```
 
+[VirusTotal report for the standard 0.1.2 ZIP](https://www.virustotal.com/gui/file-analysis/YjgzZjAwOWViNjE0NmFhMjBjYWIyZWRjNDc0ZmI1MTA6MTc5NzU1MzQ3Mw==)
+
 `Backlumen-Menu-GTA-VCS-0.1.2-PC-x64-EN-RU-Wine-Diagnostics.zip`
 
 ```text
