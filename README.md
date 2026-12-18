@@ -4,29 +4,43 @@
 
 ## Verify the ZIP before installing
 
-Download the ZIP and get its expected SHA256 from the [official release](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v0.1.1). Before extracting the archive or running anything from it, open PowerShell in your download folder and run this command.
+Download the ZIP and get its expected SHA256 from the [official release](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v0.1.2). Before extracting the archive or running anything from it, open PowerShell in your download folder and run this command.
 
 ```powershell
-(Get-FileHash -Algorithm SHA256 -LiteralPath ".\Backlumen-Menu-GTA-VCS-0.1.1-PC-x64-EN-RU.zip").Hash
+(Get-FileHash -Algorithm SHA256 -LiteralPath ".\Backlumen-Menu-GTA-VCS-0.1.2-PC-x64-EN-RU.zip").Hash
 ```
 
-Expected SHA256 for the official 0.1.1 ZIP
+For the diagnostic build, use its ZIP filename in the command above.
+
+`Backlumen-Menu-GTA-VCS-0.1.2-PC-x64-EN-RU.zip`
 
 ```text
-4286B86CA0364071177B41CD0D60B5801926A389792BAC1C1FF5186F0768193F
+BD367E863C02F41646B0767777AD49B1DE415D9C14CB6467C1595BAA64FF151C
+```
+
+`Backlumen-Menu-GTA-VCS-0.1.2-PC-x64-EN-RU-Wine-Diagnostics.zip`
+
+```text
+26154BF0AD7DA3A2A9FEBE0C2BE097490F09FA057983CA45600D5BE293D42353
 ```
 
 Compare all 64 characters with the SHA256 on the official release page. If the hashes differ, do not extract or run the contents. Download the ZIP again from the official release. Use the checksum from the official page even if the ZIP was forwarded to you.
-
-[VirusTotal report for the official 0.1.1 ZIP](https://www.virustotal.com/gui/file/4286b86ca0364071177b41cd0d60b5801926a389792bac1c1ff5186f0768193f?nocache=1)
 
 ---
 
 Trainer for GTA VCS 20th Anniversary Edition on Windows x64, single player. The menu is in English.
 
-[Download 0.1.1](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v0.1.1) | [Troubleshooting](#troubleshooting)
+[Download 0.1.2](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v0.1.2) | [Troubleshooting](#troubleshooting)
 
-## Fixes in 0.1.1
+## New in 0.1.2
+
+- **Options > Radio** plays nine stations on foot. Entering a vehicle returns radio control to the game.
+- The logo and version stay in the top-left corner of the focused game window with the menu closed. **Trainer Settings > GitHub release** opens the release page.
+- Choose the standard ZIP for normal play. If the menu fails to open under Wine, install **Wine Diagnostics** in its place. Press F7 and check `WineDiagnostics.log` next to `Backlumen.log`. Mention whether you saw the logo when reporting the issue.
+
+[Full feature list in English](feature_list.md#english)
+
+## Game fixes
 
 | Area | Change |
 | --- | --- |

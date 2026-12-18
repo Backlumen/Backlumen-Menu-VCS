@@ -1,0 +1,45 @@
+# Backlumen Menu 0.1.2 - GTA VCS
+
+[English](#english) | [Русский](#русский)
+
+## English
+
+Windows x64, single player. Open the menu with **F7**. The Wine diagnostics build adds logging for testing and does not establish Wine compatibility.
+
+The Backlumen Menu logo and version stay in the top-left corner whenever the game window is in the foreground, including when the menu is closed.
+
+| Area | Features |
+| --- | --- |
+| Player | Health, armor, money, god mode, protections, stamina, fast reload and 14 outfit choices. Outfit changes require the player to leave the vehicle and end the active mission. |
+| Wanted level | Set the level from 0 to 6 stars, hold the configured maximum, clear wanted status or enable Never Wanted. |
+| Weapons | 36 inventory entries, loadouts, ammo, No Reload, No Recoil and No Spread. Additional weapon-specific spread can remain. |
+| Crosshair | Automatic vertical correction accounts for camera FOV, aspect ratio and HUD scale. Verify actual shot impacts in gameplay. |
+| Airbreak | **F6** toggles flight on foot or in a car. Use WASD and the mouse, arrow keys for height and rotation, and the middle mouse button to level the flight angle. Mouse movement comes from the game's DirectInput state. |
+| Vehicles | Repair, turbo, braking, handling, gravity and flight options. Set tyre protection, strong vehicle and damage resistance separately. Strong vehicle does not guarantee a deformation-free body. Unlock all cars acts on currently loaded vehicles. |
+| Spawning | Catalogs of 109 vehicle models, 146 pedestrians and 356 objects, with search, manual ID, recent entries and despawn. The game can reject some models. Despawn checks handles and skips occupied vehicles. |
+| Saved locations | 105 map destinations, 99 red balloons, custom teleports and saved vehicle positions. Balloon teleports require Airbreak. The game creates the real balloons, and balloons 53 and 54 require Vice Point Mall. |
+| World and camera | Time, weather, traffic, pedestrians, FOV, free camera, radar range and HUD displays. Choose a player blip color under **Options > Info Displays** to keep it visible on white areas of the minimap. |
+| Radio | **Options > Radio** offers nine stations on foot using local MP3 files in the game's Audio directory. Stop on-foot radio closes playback. Entering a vehicle returns radio control to the game. Playback uses the Windows MCI audio device and requires MP3 support in the runtime. No audio files are included. |
+| Missions | 90 selectable script entries. Mission Loader does not set up all story conditions. Use a separate save for testing. |
+| Diagnostics and settings | Configurable keys, HUD layout, saved settings, Operations.log, validated entity coordinates and a sector bounds guard. Open the release page from **Trainer Settings > GitHub release** or the project page from **About > GitHub repository**. The diagnostic build records F7, player readiness, focus and overlay status in WineDiagnostics.log. |
+
+## Русский
+
+Windows x64, одиночная игра. Меню открывается клавишей **F7**. Диагностическая сборка добавляет журнал для проверки под Wine. Совместимость с Wine пока не подтверждена.
+
+Логотип Backlumen Menu и номер версии остаются в левом верхнем углу, пока окно игры активно, даже при закрытом меню.
+
+| Раздел | Возможности |
+| --- | --- |
+| Игрок | Здоровье, броня, деньги, бессмертие, защита, выносливость, быстрое перезаряжание и 14 вариантов одежды. Для смены одежды выйдите из транспорта и завершите активную миссию. |
+| Розыск | Уровень от 0 до 6 звёзд, удержание выбранного максимума, сброс розыска и режим Never Wanted. |
+| Оружие | 36 позиций инвентаря, наборы, боеприпасы, No Reload, No Recoil и No Spread. У отдельных видов оружия часть разброса может сохраняться. |
+| Прицел | Автоматическая коррекция по вертикали учитывает угол обзора, пропорции экрана и масштаб интерфейса. Точки попадания нужно проверять в игре. |
+| Airbreak | **F6** включает полёт пешком или в машине. WASD и мышь управляют полётом, стрелки меняют высоту и поворот, средняя кнопка мыши выравнивает угол. Движение мыши считывается из DirectInput игры. |
+| Транспорт | Ремонт, турбо, торможение, управляемость, гравитация и полёт. Отдельные параметры защиты шин, прочности и устойчивости к повреждениям. Прочный кузов всё ещё может деформироваться. Unlock all cars открывает двери загруженных машин. |
+| Создание объектов | Каталоги 109 моделей транспорта, 146 персонажей и 356 объектов, поиск, ввод ID, недавние позиции и удаление. Игра может отклонить некоторые модели. При удалении проверяется идентификатор, занятый транспорт пропускается. |
+| Телепорты | 105 мест на карте, 99 красных шаров, свои точки и сохранённые позиции машин. Перед телепортом к шару включите Airbreak. Шары создаёт игровой скрипт. Для шаров 53 и 54 войдите в торговый центр Vice Point Mall. |
+| Мир и камера | Время, погода, движение, пешеходы, угол обзора, свободная камера, радиус радара и показатели HUD. Цвет стрелки игрока меняется через **Options > Info Displays**, чтобы она выделялась на белых участках мини-карты. |
+| Радио | **Options > Radio** позволяет слушать девять станций пешком из локальных MP3-файлов папки Audio. Пункт Stop on-foot radio останавливает воспроизведение. После посадки радио снова управляется игрой. Для воспроизведения нужна поддержка MP3 в устройстве Windows MCI. Музыка в архив не включена. |
+| Миссии | 90 доступных скриптов. Mission Loader не выставляет все сюжетные условия. Для проверки используйте отдельное сохранение. |
+| Диагностика и настройки | Назначение клавиш, настройка HUD, сохранение настроек, Operations.log, проверка координат и защита границ секторов. Страница релиза открывается через **Trainer Settings > GitHub release**, страница проекта через **About > GitHub repository**. Диагностическая сборка записывает F7, готовность игрока, фокус окна и состояние меню в WineDiagnostics.log. |
