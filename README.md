@@ -15,15 +15,13 @@ For the diagnostic build, use its ZIP filename in the command above.
 `Backlumen-Menu-GTA-VCS-0.1.2-PC-x64-EN-RU.zip`
 
 ```text
-BD367E863C02F41646B0767777AD49B1DE415D9C14CB6467C1595BAA64FF151C
+DEEAE3A3B5D7EA26B05B7A014AE9B565BFDC70B1E055B91AA2DAAEB948D03900
 ```
-
-[VirusTotal report for the standard 0.1.2 ZIP](https://www.virustotal.com/gui/file-analysis/YjgzZjAwOWViNjE0NmFhMjBjYWIyZWRjNDc0ZmI1MTA6MTc5NzU1MzQ3Mw==)
 
 `Backlumen-Menu-GTA-VCS-0.1.2-PC-x64-EN-RU-Wine-Diagnostics.zip`
 
 ```text
-26154BF0AD7DA3A2A9FEBE0C2BE097490F09FA057983CA45600D5BE293D42353
+FDED6D11C4B4332DDA6A313180DBE16D1271B472C30EB16E37066217184C26EB
 ```
 
 Compare all 64 characters with the SHA256 on the official release page. If the hashes differ, do not extract or run the contents. Download the ZIP again from the official release. Use the checksum from the official page even if the ZIP was forwarded to you.
@@ -36,6 +34,8 @@ Trainer for GTA VCS 20th Anniversary Edition on Windows x64, single player. The 
 
 ## New in 0.1.2
 
+- The menu and logo return above the game after Windows switches to fullscreen.
+- In Airbreak on foot, hold the right mouse button to aim and use the left to fire. **Options > Movement > Vertical sensitivity vs X** defaults to 100% for equal sensitivity on both axes.
 - **Options > Radio** plays nine stations on foot. Entering a vehicle returns radio control to the game.
 - The logo and version stay in the top-left corner of the focused game window with the menu closed. **Trainer Settings > GitHub release** opens the release page.
 - Choose the standard ZIP for normal play. If the menu fails to open under Wine, install **Wine Diagnostics** in its place. Press F7 and check `WineDiagnostics.log` next to `Backlumen.log`. Mention whether you saw the logo when reporting the issue.
