@@ -18,11 +18,15 @@
 DEEAE3A3B5D7EA26B05B7A014AE9B565BFDC70B1E055B91AA2DAAEB948D03900
 ```
 
+[Отчёт VirusTotal для стандартного ZIP-архива](https://www.virustotal.com/gui/file/deeae3a3b5d7ea26b05b7a014ae9b565bfdc70b1e055b91aa2daaeb948d03900?nocache=1)
+
 `Backlumen-Menu-GTA-VCS-0.1.2-PC-x64-EN-RU-Wine-Diagnostics.zip`
 
 ```text
 FDED6D11C4B4332DDA6A313180DBE16D1271B472C30EB16E37066217184C26EB
 ```
+
+[Отчёт VirusTotal для Wine Diagnostics](https://www.virustotal.com/gui/file/fded6d11c4b4332dda6a313180dbe16d1271b472c30eb16e37066217184c26eb?nocache=1)
 
 Сверьте все 64 символа с суммой SHA256 на официальной странице релиза. Если суммы не совпадают, не распаковывайте архив и не запускайте файлы из него. Скачайте ZIP заново с официальной страницы. Используйте сумму с официальной страницы, даже если архив вам переслали.
 
