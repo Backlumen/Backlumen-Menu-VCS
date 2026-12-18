@@ -18,11 +18,15 @@ For the diagnostic build, use its ZIP filename in the command above.
 EB83FEDD7F86F0DA6B21783527987ADF7D9FB1F15280CF92A55FD969697AF693
 ```
 
+[VirusTotal report for the Windows x64 ZIP](https://www.virustotal.com/gui/file/eb83fedd7f86f0da6b21783527987adf7d9fb1f15280cf92a55fd969697af693)
+
 `Backlumen-Menu-GTA-VCS-0.1.4-PC-x64-EN-RU-Wine-Diagnostics.zip`
 
 ```text
 EC9B931CC980D955C7101A6BF4BEEDB3BD422C7BB99C84BA70639B20A617FFEB
 ```
+
+[VirusTotal report for the Wine Diagnostics ZIP](https://www.virustotal.com/gui/file/ec9b931cc980d955c7101a6bf4beedb3bd422c7bb99c84ba70639b20a617ffeb)
 
 Compare all 64 characters with the SHA256 on the official release page. If the hashes differ, do not extract or run the contents. Download the ZIP again from the official release. Use the checksum from the official page even if the ZIP was forwarded to you.
 
