@@ -1,4 +1,4 @@
-# Backlumen Menu 0.1.2 - GTA VCS
+# Backlumen Menu 0.1.3 - GTA VCS
 
 [English](#english) | [Русский](#русский)
 
@@ -11,6 +11,7 @@ The Backlumen Menu logo and version stay in the top-left corner whenever the gam
 | Area | Features |
 | --- | --- |
 | Player | Health, armor, money, god mode, protections, stamina, fast reload and 14 outfit choices. Outfit changes require the player to leave the vehicle and end the active mission. |
+| On foot | **Options > Movement** or **Player / Helpful** has independent **Super Speed** and **Super Jump** switches. Set each to 50-400%. 100% is normal. Use the trainer movement keys (WASD by default) and the game's jump button. Jump force changes takeoff speed. Airbreak and vehicle hydraulics have separate settings. |
 | Wanted level | Set the level from 0 to 6 stars, hold the configured maximum, clear wanted status or enable Never Wanted. |
 | Weapons | 36 inventory entries, loadouts, ammo, No Reload, No Recoil and No Spread. Additional weapon-specific spread can remain. |
 | Crosshair | Automatic vertical correction accounts for camera FOV, aspect ratio and HUD scale. Verify actual shot impacts in gameplay. |
@@ -32,6 +33,7 @@ Windows x64, одиночная игра. Меню открывается кла
 | Раздел | Возможности |
 | --- | --- |
 | Игрок | Здоровье, броня, деньги, бессмертие, защита, выносливость, быстрое перезаряжание и 14 вариантов одежды. Для смены одежды выйдите из транспорта и завершите активную миссию. |
+| Передвижение пешком | В **Options > Movement** и **Player / Helpful** доступны отдельные переключатели **Super Speed** и **Super Jump**. Диапазон от 50 до 400%, обычное значение 100%. Используйте клавиши движения трейнера (по умолчанию WASD) и штатную кнопку прыжка. Jump force меняет начальную скорость прыжка. Полёт и гидравлика машины настраиваются отдельно. |
 | Розыск | Уровень от 0 до 6 звёзд, удержание выбранного максимума, сброс розыска и режим Never Wanted. |
 | Оружие | 36 позиций инвентаря, наборы, боеприпасы, No Reload, No Recoil и No Spread. У отдельных видов оружия часть разброса может сохраняться. |
 | Прицел | Автоматическая коррекция по вертикали учитывает угол обзора, пропорции экрана и масштаб интерфейса. Точки попадания нужно проверять в игре. |

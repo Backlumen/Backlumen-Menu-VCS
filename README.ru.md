@@ -4,29 +4,29 @@
 
 ## Проверьте подлинность ZIP перед установкой
 
-Скачайте ZIP и возьмите ожидаемую сумму SHA256 с [официальной страницы релиза](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v0.1.2). Перед распаковкой или запуском файлов из архива откройте PowerShell в папке загрузки и выполните команду.
+Скачайте ZIP и возьмите ожидаемую сумму SHA256 с [официальной страницы релиза](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v0.1.3). Перед распаковкой или запуском файлов из архива откройте PowerShell в папке загрузки и выполните команду.
 
 ```powershell
-(Get-FileHash -Algorithm SHA256 -LiteralPath ".\Backlumen-Menu-GTA-VCS-0.1.2-PC-x64-EN-RU.zip").Hash
+(Get-FileHash -Algorithm SHA256 -LiteralPath ".\Backlumen-Menu-GTA-VCS-0.1.3-PC-x64-EN-RU.zip").Hash
 ```
 
 Для проверки диагностической сборки укажите в команде имя её ZIP-файла.
 
-`Backlumen-Menu-GTA-VCS-0.1.2-PC-x64-EN-RU.zip`
+`Backlumen-Menu-GTA-VCS-0.1.3-PC-x64-EN-RU.zip`
 
 ```text
-DEEAE3A3B5D7EA26B05B7A014AE9B565BFDC70B1E055B91AA2DAAEB948D03900
+D498A3EA289CF91A9503635C10380EA67D7E6239DCB98C611F072882ED964C2E
 ```
 
-[Отчёт VirusTotal для стандартного ZIP-архива](https://www.virustotal.com/gui/file/deeae3a3b5d7ea26b05b7a014ae9b565bfdc70b1e055b91aa2daaeb948d03900?nocache=1)
+[Отчёт VirusTotal для стандартного ZIP-архива](https://www.virustotal.com/gui/file/d498a3ea289cf91a9503635c10380ea67d7e6239dcb98c611f072882ed964c2e?nocache=1)
 
-`Backlumen-Menu-GTA-VCS-0.1.2-PC-x64-EN-RU-Wine-Diagnostics.zip`
+`Backlumen-Menu-GTA-VCS-0.1.3-PC-x64-EN-RU-Wine-Diagnostics.zip`
 
 ```text
-FDED6D11C4B4332DDA6A313180DBE16D1271B472C30EB16E37066217184C26EB
+76EBD94690F6063508487C988A1DA3D0E670A7657B1C1821B785FADF2EE713C1
 ```
 
-[Отчёт VirusTotal для Wine Diagnostics](https://www.virustotal.com/gui/file/fded6d11c4b4332dda6a313180dbe16d1271b472c30eb16e37066217184c26eb?nocache=1)
+[Отчёт VirusTotal для Wine Diagnostics](https://www.virustotal.com/gui/file/76ebd94690f6063508487c988a1da3d0e670a7657b1c1821b785fadf2ee713c1?nocache=1)
 
 Сверьте все 64 символа с суммой SHA256 на официальной странице релиза. Если суммы не совпадают, не распаковывайте архив и не запускайте файлы из него. Скачайте ZIP заново с официальной страницы. Используйте сумму с официальной страницы, даже если архив вам переслали.
 
@@ -34,15 +34,14 @@ FDED6D11C4B4332DDA6A313180DBE16D1271B472C30EB16E37066217184C26EB
 
 Трейнер для GTA VCS 20th Anniversary Edition на Windows x64, для одиночной игры. Меню на английском.
 
-[Скачать 0.1.2](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v0.1.2) | [Решение проблем](#решение-проблем)
+[Скачать 0.1.3](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v0.1.3) | [Решение проблем](#решение-проблем)
 
-## Новое в 0.1.2
+## Новое в 0.1.3
 
-- Исправлено отображение меню и логотипа после перехода в полноэкранный режим Windows.
-- В Airbreak без машины удерживайте правую кнопку мыши для прицеливания и нажимайте левую для стрельбы. Для одинаковой чувствительности по обеим осям оставьте **Options > Movement > Vertical sensitivity vs X** на 100%.
-- **Options > Radio** позволяет слушать девять станций пешком. При посадке в машину управление радио возвращается игре.
-- Логотип и версия остаются в левом верхнем углу активного окна даже при закрытом меню. **Trainer Settings > GitHub release** открывает страницу релиза.
-- Для обычной игры выберите стандартный ZIP. Если под Wine меню не открывается, установите **Wine Diagnostics** вместо стандартной версии. После нажатия F7 проверьте `WineDiagnostics.log` рядом с `Backlumen.log`. В отчёте укажите, был ли виден логотип.
+- **Super Speed** и **Super Jump** включаются отдельно в **Options > Movement** или **Options > Player / Helpful**. При запуске обе функции выключены. Диапазон от 50% до 400%, обычное значение 100%. Используйте клавиши движения (по умолчанию WASD) и штатную кнопку прыжка.
+- **NumPad 4** выключает функцию, **6** включает, а **5** переключает. Удержание клавиши больше не меняет состояние переключателя многократно. Управление стрелками можно включить в **Trainer Settings > Arrow keys in menu**.
+- В Airbreak дальность прицельных выстрелов вниз увеличена максимум до 300 единиц. Направление сохраняется. Данные отдельных выстрелов записываются в `Operations.log`.
+- **Wine Diagnostics** использует попиксельную прозрачность и записывает сведения о драйвере и окне меню в `WineDiagnostics.log`. Для Windows выберите стандартный ZIP. Совместимость с Wine ещё проверяется.
 
 [Все возможности на русском](feature_list.md#русский)
 

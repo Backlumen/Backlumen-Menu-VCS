@@ -4,29 +4,29 @@
 
 ## Verify the ZIP before installing
 
-Download the ZIP and get its expected SHA256 from the [official release](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v0.1.2). Before extracting the archive or running anything from it, open PowerShell in your download folder and run this command.
+Download the ZIP and get its expected SHA256 from the [official release](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v0.1.3). Before extracting the archive or running anything from it, open PowerShell in your download folder and run this command.
 
 ```powershell
-(Get-FileHash -Algorithm SHA256 -LiteralPath ".\Backlumen-Menu-GTA-VCS-0.1.2-PC-x64-EN-RU.zip").Hash
+(Get-FileHash -Algorithm SHA256 -LiteralPath ".\Backlumen-Menu-GTA-VCS-0.1.3-PC-x64-EN-RU.zip").Hash
 ```
 
 For the diagnostic build, use its ZIP filename in the command above.
 
-`Backlumen-Menu-GTA-VCS-0.1.2-PC-x64-EN-RU.zip`
+`Backlumen-Menu-GTA-VCS-0.1.3-PC-x64-EN-RU.zip`
 
 ```text
-DEEAE3A3B5D7EA26B05B7A014AE9B565BFDC70B1E055B91AA2DAAEB948D03900
+D498A3EA289CF91A9503635C10380EA67D7E6239DCB98C611F072882ED964C2E
 ```
 
-[VirusTotal report for the standard ZIP](https://www.virustotal.com/gui/file/deeae3a3b5d7ea26b05b7a014ae9b565bfdc70b1e055b91aa2daaeb948d03900?nocache=1)
+[VirusTotal report for the standard ZIP](https://www.virustotal.com/gui/file/d498a3ea289cf91a9503635c10380ea67d7e6239dcb98c611f072882ed964c2e?nocache=1)
 
-`Backlumen-Menu-GTA-VCS-0.1.2-PC-x64-EN-RU-Wine-Diagnostics.zip`
+`Backlumen-Menu-GTA-VCS-0.1.3-PC-x64-EN-RU-Wine-Diagnostics.zip`
 
 ```text
-FDED6D11C4B4332DDA6A313180DBE16D1271B472C30EB16E37066217184C26EB
+76EBD94690F6063508487C988A1DA3D0E670A7657B1C1821B785FADF2EE713C1
 ```
 
-[VirusTotal report for Wine Diagnostics](https://www.virustotal.com/gui/file/fded6d11c4b4332dda6a313180dbe16d1271b472c30eb16e37066217184c26eb?nocache=1)
+[VirusTotal report for Wine Diagnostics](https://www.virustotal.com/gui/file/76ebd94690f6063508487c988a1da3d0e670a7657b1c1821b785fadf2ee713c1?nocache=1)
 
 Compare all 64 characters with the SHA256 on the official release page. If the hashes differ, do not extract or run the contents. Download the ZIP again from the official release. Use the checksum from the official page even if the ZIP was forwarded to you.
 
@@ -34,15 +34,14 @@ Compare all 64 characters with the SHA256 on the official release page. If the h
 
 Trainer for GTA VCS 20th Anniversary Edition on Windows x64, single player. The menu is in English.
 
-[Download 0.1.2](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v0.1.2) | [Troubleshooting](#troubleshooting)
+[Download 0.1.3](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v0.1.3) | [Troubleshooting](#troubleshooting)
 
-## New in 0.1.2
+## New in 0.1.3
 
-- The menu and logo return above the game after Windows switches to fullscreen.
-- In Airbreak on foot, hold the right mouse button to aim and use the left to fire. **Options > Movement > Vertical sensitivity vs X** defaults to 100% for equal sensitivity on both axes.
-- **Options > Radio** plays nine stations on foot. Entering a vehicle returns radio control to the game.
-- The logo and version stay in the top-left corner of the focused game window with the menu closed. **Trainer Settings > GitHub release** opens the release page.
-- Choose the standard ZIP for normal play. If the menu fails to open under Wine, install **Wine Diagnostics** in its place. Press F7 and check `WineDiagnostics.log` next to `Backlumen.log`. Mention whether you saw the logo when reporting the issue.
+- **Super Speed** and **Super Jump** have separate switches in **Options > Movement** and **Options > Player / Helpful**. Both start off. Adjust each from 50% to 400%. Use the movement keys (WASD by default) and the game's jump button. 100% is normal.
+- **NumPad 4** switches an option off, **6** switches it on and **5** toggles it. Holding a direction no longer flips switches repeatedly. Arrow navigation is optional under **Trainer Settings > Arrow keys in menu**.
+- Aimed downward shots in Airbreak can reach up to 300 units. The trainer preserves the original direction and records sampled shots in `Operations.log`.
+- **Wine Diagnostics** uses per-pixel transparency and records the display driver and overlay state in `WineDiagnostics.log`. Choose the standard ZIP for Windows. Wine compatibility still needs confirmation.
 
 [Full feature list in English](feature_list.md#english)
 
