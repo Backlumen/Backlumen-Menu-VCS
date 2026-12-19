@@ -1,95 +1,138 @@
 **[ENG - English](https://github.com/Backlumen/Backlumen-Menu-VCS/blob/main/README.md)** | **[RU - Русский](https://github.com/Backlumen/Backlumen-Menu-VCS/blob/main/README.ru.md)**
 
-# Backlumen Menu for GTA VCS
+# Backlumen Menu 1.0.0 for GTA VCS
 
-## Verify the ZIP before installing
+PC x64 · 20th Anniversary Edition · Single player · [Release notes](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v1.0.0) · [All features](FEATURES_EN.md) · [Squad & Fort Baxter](SQUAD_AND_FORT.md#en)
 
-Download the ZIP and get its expected SHA256 from the [official release](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v0.1.4). Before extracting the archive or running anything from it, open PowerShell in your download folder and run this command.
+<a id="check"></a>
+
+## Check the ZIP before you extract it
+
+Download one archive from the [official release](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v1.0.0). Use **Windows x64** for normal play. Choose **Wine Diagnostics** to trace input and menu rendering under Wine.
+
+| Download | SHA-256 | VirusTotal |
+| --- | --- | --- |
+| [Windows x64](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.0/Backlumen-Menu-GTA-VCS-1.0.0-PC-x64-EN-RU.zip) | `f668c6ebbd97732af5e67e3cf523b16515ea175a4462f2f3f8ac65d7a54d1ae3` | [Report](https://www.virustotal.com/gui/file/f668c6ebbd97732af5e67e3cf523b16515ea175a4462f2f3f8ac65d7a54d1ae3) |
+| [Wine Diagnostics](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.0/Backlumen-Menu-GTA-VCS-1.0.0-PC-x64-EN-RU-Wine-Diagnostics.zip) | `de615e92565adb7174859e9fc7484e29f1661a337b28e4c56e4ae7a0adca6910` | [Report](https://www.virustotal.com/gui/file/de615e92565adb7174859e9fc7484e29f1661a337b28e4c56e4ae7a0adca6910) |
+
+> **VirusTotal at release** - Windows ZIP 0/64, Wine ZIP 0/65. Microsoft flagged both plugins as `Trojan:Win32/Wacatac.B!ml`. CrowdStrike Falcon flagged both plugins and the checker as `Win/malicious_confidence_60% (D)`. We suspect false positives, but this has not been confirmed. No vendor flagged the loader in the report we checked. Keep antivirus protection enabled. If a file is blocked, stop the installation.
+>
+> [Windows ASI 2/60](https://www.virustotal.com/gui/file/3f9add6b2cb214258d3e45cc58d89535b51775a093ccc57cd0495202f1524ba9) · [Wine ASI 2/69](https://www.virustotal.com/gui/file/23cbac9dc2ea182439b55883ae3c5fef99bfe4fd9df8b60c5e0b81713d156e8c) · [BacklumenCheck.exe 1/69](https://www.virustotal.com/gui/file/5a0eab723fd5bfef3e68af20c7b010e8d5e967473b6b953913e6aedf153ee749) · [dinput8.dll](https://www.virustotal.com/gui/file/f85af01776718fada6c3fb555b47d85239c3e81e0221f4af479983e5afa85776)
+
+Open PowerShell in your download folder. Compare all 64 characters of your ZIP's hash with the matching row above. **If they differ, stop and download a fresh copy.**
 
 ```powershell
-(Get-FileHash -Algorithm SHA256 -LiteralPath ".\Backlumen-Menu-GTA-VCS-0.1.4-PC-x64-EN-RU.zip").Hash
+Get-FileHash -Algorithm SHA256 -Path ".\Backlumen-Menu-GTA-VCS-1.0.0-PC-x64-EN-RU*.zip"
 ```
 
-For the diagnostic build, use its ZIP filename in the command above.
+On Linux, run `sha256sum Backlumen-Menu-GTA-VCS-1.0.0-*.zip`. [SHA256SUMS.txt](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.0/SHA256SUMS.txt) covers the downloads. The list inside each ZIP covers the extracted files. VirusTotal reports cover the archives. Individual files may need separate checks.
 
-`Backlumen-Menu-GTA-VCS-0.1.4-PC-x64-EN-RU.zip`
+![Three squad bars, a GPS route and passengers leaning out of a police cruiser](screenshots/game/squad-drive-by.png)
 
-```text
-EB83FEDD7F86F0DA6B21783527987ADF7D9FB1F15280CF92A55FD969697AF693
-```
+## Your first patrol
 
-[VirusTotal report for the Windows x64 ZIP](https://www.virustotal.com/gui/file/eb83fedd7f86f0da6b21783527987adf7d9fb1f15280cf92a55fd969697af693)
+Open **F7 > Miscellaneous > Recruitment & squad** on foot outside a mission. Enable **Early recruitment** before the story unlock or **Any faction** for police, soldiers and rival gangs. Close the menu, aim at a nearby character within 12 m and press **RMB + Caps Lock**. A popup confirms each recruit. The three bars above the radar track health and armour.
 
-`Backlumen-Menu-GTA-VCS-0.1.4-PC-x64-EN-RU-Wine-Diagnostics.zip`
-
-```text
-EC9B931CC980D955C7101A6BF4BEEDB3BD422C7BB99C84BA70639B20A617FFEB
-```
-
-[VirusTotal report for the Wine Diagnostics ZIP](https://www.virustotal.com/gui/file/ec9b931cc980d955c7101a6bf4beedb3bd422c7bb99c84ba70639b20a617ffeb)
-
-Compare all 64 characters with the SHA256 on the official release page. If the hashes differ, do not extract or run the contents. Download the ZIP again from the official release. Use the checksum from the official page even if the ZIP was forwarded to you.
-
----
-
-Trainer for GTA VCS 20th Anniversary Edition on Windows x64, single player. The menu is in English.
-
-[Download 0.1.4](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v0.1.4) | [Troubleshooting](#troubleshooting)
-
-## New in 0.1.4
-
-- **F3** searches the open menu. Pick a result to jump to the setting. The trainer reserves NumPad only while the menu is open.
-- **Player > Skins** offers 14 Vic outfits and 146 character models. Background scripts no longer block skin changes. Choose **Restore Vic** to switch back.
-- **Radio > On-foot scroll** lets the mouse wheel change weapons and stations together (**Both**), weapons only (**Lock station**) or stations only (**Lock weapon**). In **Alt + wheel** mode, hold Alt to change stations. Close the menu before scrolling.
-- Fixed player visibility after camera updates, downward aim in Airbreak and overlapping minimap icons. The player arrow now draws last.
-- **GitHub release** is now on the main menu. Use the standard ZIP on Windows. **Wine Diagnostics** records overlay status in `WineDiagnostics.log`. Wine compatibility remains unconfirmed.
-
-[Full feature list in English](feature_list.md#english)
-
-## Game fixes
-
-| Area | Change |
+| Action | How to use it |
 | --- | --- |
-| Crosshair | Automatic vertical correction uses the camera FOV, aspect ratio and HUD scale. |
-| Airbreak and camera | Mouse steering reads GTA VCS DirectInput movement. The cursor guard blocks game-driven cursor jumps when the game loses focus. |
-| Minimap visibility | Choose a contrasting player arrow color so it stays visible over white parts of the minimap. Orange is the default. |
-| Red balloons | Teleport loads the outdoor scene, requests the model when needed and waits up to 10 seconds for the actual balloon. Balloons 53 and 54 require entering Vice Point Mall first. |
-| Stability | The game uses its existing fallback for out-of-range sector indices. The trainer checks coordinates and entity handles before moving, spawning or removing entities. Recent operations are recorded in Operations.log. |
+| Give an order | Aim at a person or vehicle and tap **Alt** while holding **RMB**. Recruits also defend the squad. Dismiss them before missions that require following a red target. |
+| Share a weapon | Both on foot, aim at a recruit within 12 m and press **Shift + G**. Passengers keep their own SMG. The fallback is a Scorpion. |
+| Tune drive-by fire | Set rate and accuracy separately. New profiles start at **30%** and **50%**. After four seconds without a target, passengers sit back until the next opportunity. |
+| Manage the team | Recruit Lance, mute his dialogue, heal all wounded members for $2,000 or regroup surviving members after death or arrest. |
 
-The compatibility checker and offline tests passed on the supported build. Exact bullet impacts and balloon spawning still depend on gameplay and the current save.
+## Explore the menu
 
-## Features
+| Section | What you can do |
+| --- | --- |
+| [Player](FEATURES_EN.md#en-3) and [Movement](FEATURES_EN.md#en-4) | Pick an outfit or character model, set health, armour and wanted limits, tune speed and jumps, fly with Airbreak. |
+| [Weapons](FEATURES_EN.md#en-5) | Select weapons and packs, bind hotkeys, adjust spread and recoil, drop a mine pickup or aim a mine with RMB. |
+| [Vehicles](FEATURES_EN.md#en-6) and [Spawn & manage](FEATURES_EN.md#en-7) | Use Pay 'n' Spray, change protection and tyres, manage vehicles, characters and objects. **Shift + L** locks or unlocks the selected car. |
+| [Teleports](FEATURES_EN.md#en-8) and [World](FEATURES_EN.md#en-9) | Visit 105 locations and 99 red balloons, save destinations, change time and weather, restore pickups and control the police searchlight. |
+| [Camera & HUD](FEATURES_EN.md#en-10) and [Radio](FEATURES_EN.md#en-11) | Choose the original or Rect Classic radar, adjust FOV, customise the player arrow and use **Alt + wheel** for stations on foot. GPS follows mission colours. Your pink pin clears within 12 m. |
+| [Miscellaneous](FEATURES_EN.md#en-12) and [Trainer Settings](FEATURES_EN.md#en-13) | Set Fort Baxter gate and barracks access separately, equip Army Fatigues, manage recruits, change bindings and save preferences. |
 
-- Player health, armor, outfits, money and adjustable wanted level from 0 to 6.
-- Vehicle, pedestrian and object spawning, despawn and saved vehicle locations. Unlock all cars opens the doors of all vehicles currently loaded by the game.
-- Bulletproof tyres, vehicle damage protection, repairs and paint.
-- Weapons and ammo, with No Recoil and No Spread options. Weapon-specific spread can remain.
-- Mouse-controlled Airbreak, free camera, HUD, weather, time and traffic controls.
-- **Camera & HUD > HUD & radar > Player blip color**. Use **NumPad 4/6** to cycle through orange, cyan, lime, magenta, red and white. Keep your choice with **Trainer Settings > Save trainer settings**.
-- 105 map destinations, 99 red balloons, custom teleports and key bindings.
+**[Game fixes](FEATURES_EN.md#en-1)** cover the frame-dependent meter in Kill Phil, crosshair alignment, vertical mouse input, Alt + Tab, Vic's voice, mine placement, detached vehicle lights and police helicopters after pilot loss. The Phil meter still counts down.
 
-## Screenshots
+## Install or update
 
-Captured from the menu renderer offline.
+1. Close the game, back up your saves and extract the verified ZIP outside the game folder. Drag `gta_vcs.exe` onto `BacklumenCheck.exe`. Continue only if it reports **Signatures matched**.
+2. Copy `scripts/BacklumenVCS.asi` into the game's `scripts` folder. For an update, back up the old ASI elsewhere and replace only that plugin. Keep your settings and existing loader.
+3. For a first install without a loader, put `Loader/dinput8.dll` next to `gta_vcs.exe`. Never overwrite another DLL. Use only one variant at a time. See the [Wine guide](WINE_DIAGNOSTICS.md).
+4. Load a save. Press **F7** when you can move. **F3** searches the open menu. **F6** toggles Airbreak. Use **WASD + mouse** to fly.
 
-| Main menu | Vic's outfits | Radio |
+| Menu | NumPad | Alternative |
 | --- | --- | --- |
-| ![Backlumen main menu](screenshots/main.png) | ![Vic's outfits](screenshots/skins.png) | ![On-foot radio](screenshots/radio.png) |
+| Move | 8 / 2 | PgUp / PgDn |
+| Change a value | 4 / 6 | Optional arrow keys |
+| Select / back | 5 / 0 | Enter / Backspace |
 
-| Movement | Airbreak controls | Teleports |
-| --- | --- | --- |
-| ![Super Speed and Super Jump](screenshots/movement.png) | ![Mouse sensitivity and Airbreak controls](screenshots/airbreak.png) | ![Teleports and red balloons](screenshots/teleports.png) |
+<a id="game"></a>
 
-## Install
+## Gameplay and menu gallery
 
-Updating from 0.1.3? Close the game, back up the old ASI and replace only **scripts/BacklumenVCS.asi**. Keep the existing loader and settings.
+Gameplay shots show the 1.0.0 test build. Click a picture for the full image. The menu previews below use the release build.
 
-1. Extract the verified ZIP with **7-Zip** or Windows. This archive has no password. Follow **INSTALL_EN.txt** and run **BacklumenCheck.exe** against **gta_vcs.exe**.
-2. Copy **scripts/BacklumenVCS.asi** into the game's **scripts** folder. If you already have a working x64 ASI Loader, keep it. For a first installation, the included **Loader/dinput8.dll** goes next to **gta_vcs.exe**.
+| Squad and health bars | Vigilante in the VCPD Cheetah |
+| --- | --- |
+| [![Squad and health bars](screenshots/game/squad-on-foot.png)](screenshots/game/squad-on-foot.png) | [![Vigilante in the VCPD Cheetah](screenshots/game/vcpd-cheetah.jpg)](screenshots/game/vcpd-cheetah.jpg) |
 
-**Trainer Settings > About > GitHub repository** opens this repository in your browser.
+<details>
+<summary>10 more gameplay screenshots</summary>
 
-**F7** opens the menu. **F6** toggles Airbreak. Use **NumPad 8/2** to navigate, **4/6** to adjust values, **5** to select and **0** to go back.
+| Firing at motorcycles | Pursuit in the rain |
+| --- | --- |
+| [![Firing at motorcycles](screenshots/game/vigilante.png)](screenshots/game/vigilante.png) | [![Pursuit in the rain](screenshots/game/vigilante-rain.png)](screenshots/game/vigilante-rain.png) |
+
+| Gold police Maverick | Fort Baxter |
+| --- | --- |
+| [![Gold police Maverick](screenshots/game/maverick.png)](screenshots/game/maverick.png) | [![Fort Baxter](screenshots/game/fort-baxter.png)](screenshots/game/fort-baxter.png) |
+
+| Mine pickup | Mine placement reticle |
+| --- | --- |
+| [![Mine pickup](screenshots/game/mine-pickup.png)](screenshots/game/mine-pickup.png) | [![Mine placement reticle](screenshots/game/mine-aim.png)](screenshots/game/mine-aim.png) |
+
+| GPS to a manual pin | Airbreak over the docks |
+| --- | --- |
+| [![GPS to a manual pin](screenshots/game/gps.png)](screenshots/game/gps.png) | [![Airbreak over the docks](screenshots/game/flight.png)](screenshots/game/flight.png) |
+
+| Red target marker | Aiming down |
+| --- | --- |
+| [![Red target marker](screenshots/game/mission.png)](screenshots/game/mission.png) | [![Aiming down](screenshots/game/aim.png)](screenshots/game/aim.png) |
+
+</details>
+
+<a id="gallery"></a>
+
+<details>
+<summary>Menu previews rendered offline in 1.0.0</summary>
+
+| Main menu | Recruitment & squad |
+| --- | --- |
+| [![Main menu](screenshots/main.png)](screenshots/main.png) | [![Recruitment & squad](screenshots/squad.png)](screenshots/squad.png) |
+
+| Fort Baxter | Miscellaneous |
+| --- | --- |
+| [![Fort Baxter](screenshots/fort.png)](screenshots/fort.png) | [![Miscellaneous](screenshots/misc.png)](screenshots/misc.png) |
+
+| Weapons | World |
+| --- | --- |
+| [![Weapons](screenshots/weapons.png)](screenshots/weapons.png) | [![World](screenshots/world.png)](screenshots/world.png) |
+
+| Movement | Airbreak controls |
+| --- | --- |
+| [![Movement](screenshots/movement.png)](screenshots/movement.png) | [![Airbreak controls](screenshots/airbreak.png)](screenshots/airbreak.png) |
+
+| Vehicles | Teleports |
+| --- | --- |
+| [![Vehicles](screenshots/vehicles.png)](screenshots/vehicles.png) | [![Teleports](screenshots/teleports.png)](screenshots/teleports.png) |
+
+| Skins | Radio |
+| --- | --- |
+| [![Skins](screenshots/skins.png)](screenshots/skins.png) | [![Radio](screenshots/radio.png)](screenshots/radio.png) |
+
+[Camera & HUD](screenshots/display.png) · [Kill Phil](screenshots/game/kill-phil.png)
+
+</details>
 
 ## Troubleshooting
 

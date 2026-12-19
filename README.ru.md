@@ -1,93 +1,138 @@
 **[ENG - English](https://github.com/Backlumen/Backlumen-Menu-VCS/blob/main/README.md)** | **[RU - Русский](https://github.com/Backlumen/Backlumen-Menu-VCS/blob/main/README.ru.md)**
 
-# Backlumen Menu для GTA VCS
+# Backlumen Menu 1.0.0 для GTA VCS
 
-## Проверьте подлинность ZIP перед установкой
+PC x64 · 20th Anniversary Edition · Одиночная игра · [Релиз](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v1.0.0) · [Все функции](FEATURES_RU.md) · [Отряд и Форт Бакстер](SQUAD_AND_FORT.md#ru)
 
-Скачайте ZIP и возьмите ожидаемую сумму SHA256 с [официальной страницы релиза](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v0.1.4). Перед распаковкой или запуском файлов из архива откройте PowerShell в папке загрузки и выполните команду.
+<a id="check"></a>
+
+## Проверьте ZIP до распаковки
+
+Скачайте один архив со [страницы релиза](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v1.0.0). Для обычной игры выберите **Windows x64**. Сборка **Wine Diagnostics** записывает в журнал нажатия клавиш управления меню и работу окна под Wine.
+
+| Архив | SHA-256 | VirusTotal |
+| --- | --- | --- |
+| [Windows x64](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.0/Backlumen-Menu-GTA-VCS-1.0.0-PC-x64-EN-RU.zip) | `f668c6ebbd97732af5e67e3cf523b16515ea175a4462f2f3f8ac65d7a54d1ae3` | [Отчёт](https://www.virustotal.com/gui/file/f668c6ebbd97732af5e67e3cf523b16515ea175a4462f2f3f8ac65d7a54d1ae3) |
+| [Wine Diagnostics](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.0/Backlumen-Menu-GTA-VCS-1.0.0-PC-x64-EN-RU-Wine-Diagnostics.zip) | `de615e92565adb7174859e9fc7484e29f1661a337b28e4c56e4ae7a0adca6910` | [Отчёт](https://www.virustotal.com/gui/file/de615e92565adb7174859e9fc7484e29f1661a337b28e4c56e4ae7a0adca6910) |
+
+> **VirusTotal на момент публикации** - ZIP для Windows 0/64, ZIP для Wine 0/65. Microsoft пометил оба плагина как `Trojan:Win32/Wacatac.B!ml`. CrowdStrike Falcon пометил оба плагина и утилиту проверки как `Win/malicious_confidence_60% (D)`. Мы предполагаем, что это ложные срабатывания, но подтверждения пока нет. В проверенном отчёте загрузчика срабатываний не было. Оставьте антивирус включённым. Если он блокирует файл, остановите установку.
+>
+> [Windows ASI 2/60](https://www.virustotal.com/gui/file/3f9add6b2cb214258d3e45cc58d89535b51775a093ccc57cd0495202f1524ba9) · [Wine ASI 2/69](https://www.virustotal.com/gui/file/23cbac9dc2ea182439b55883ae3c5fef99bfe4fd9df8b60c5e0b81713d156e8c) · [BacklumenCheck.exe 1/69](https://www.virustotal.com/gui/file/5a0eab723fd5bfef3e68af20c7b010e8d5e967473b6b953913e6aedf153ee749) · [dinput8.dll](https://www.virustotal.com/gui/file/f85af01776718fada6c3fb555b47d85239c3e81e0221f4af479983e5afa85776)
+
+Откройте PowerShell в папке загрузок. Сравните все 64 символа полученной суммы со строкой своего архива в таблице. **Если суммы отличаются, остановите установку и скачайте файл заново.**
 
 ```powershell
-(Get-FileHash -Algorithm SHA256 -LiteralPath ".\Backlumen-Menu-GTA-VCS-0.1.4-PC-x64-EN-RU.zip").Hash
+Get-FileHash -Algorithm SHA256 -Path ".\Backlumen-Menu-GTA-VCS-1.0.0-PC-x64-EN-RU*.zip"
 ```
 
-Для проверки диагностической сборки укажите в команде имя её ZIP-файла.
+В Linux выполните `sha256sum Backlumen-Menu-GTA-VCS-1.0.0-*.zip`. В [SHA256SUMS.txt](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.0/SHA256SUMS.txt) указаны суммы архивов. Список внутри ZIP относится к распакованным файлам. Отчёты VirusTotal относятся к архивам. Отдельные файлы могут требовать дополнительной проверки.
 
-`Backlumen-Menu-GTA-VCS-0.1.4-PC-x64-EN-RU.zip`
+![Три шкалы отряда, маршрут GPS и пассажиры, стреляющие из окон патрульной машины](screenshots/game/squad-drive-by.png)
 
-```text
-EB83FEDD7F86F0DA6B21783527987ADF7D9FB1F15280CF92A55FD969697AF693
-```
+## Первый патруль
 
-[Отчёт VirusTotal для архива Windows x64](https://www.virustotal.com/gui/file/eb83fedd7f86f0da6b21783527987adf7d9fb1f15280cf92a55fd969697af693)
+Выйдите из машины вне миссии и откройте **F7 > Miscellaneous > Recruitment & squad**. Включите **Early recruitment**, чтобы набирать людей до сюжетной разблокировки, или **Any faction**, чтобы принимать полицейских, военных и членов других банд. Закройте меню, подойдите к персонажу на расстояние до 12 м, прицельтесь и нажмите **ПКМ + Caps Lock**. Появится подтверждение. Три шкалы над радаром показывают здоровье и броню бойцов.
 
-`Backlumen-Menu-GTA-VCS-0.1.4-PC-x64-EN-RU-Wine-Diagnostics.zip`
+| Действие | Как пользоваться |
+| --- | --- |
+| Отдать приказ | Удерживая **ПКМ**, наведите прицел на человека или машину и нажмите **Alt**. Бойцы также защищают отряд. Перед миссиями со слежкой за красной целью распустите отряд. |
+| Передать копию оружия | Оба персонажа должны быть пешком. Прицельтесь в бойца с расстояния до 12 м и нажмите **Shift + G**. В машине бойцы сохраняют свой пистолет-пулемёт. Если его нет, по умолчанию получают Scorpion. |
+| Настроить огонь из машины | Темп и точность регулируются отдельно. В новом профиле они равны **30%** и **50%**. Через четыре секунды без цели пассажиры возвращаются в салон и ждут следующей цели. |
+| Управлять отрядом | Пригласите Лэнса, отключите его реплики, вылечите всех раненых за $2 000 или соберите выживших после гибели или ареста Вика. |
 
-```text
-EC9B931CC980D955C7101A6BF4BEEDB3BD422C7BB99C84BA70639B20A617FFEB
-```
+## Разделы меню
 
-[Отчёт VirusTotal для архива Wine Diagnostics](https://www.virustotal.com/gui/file/ec9b931cc980d955c7101a6bf4beedb3bd422c7bb99c84ba70639b20a617ffeb)
+| Раздел | Возможности |
+| --- | --- |
+| [Player](FEATURES_RU.md#ru-3) и [Movement](FEATURES_RU.md#ru-4) | Меняйте одежду и модель героя, здоровье, броню, предел розыска, скорость и высоту прыжка. Летайте в режиме Airbreak. |
+| [Weapons](FEATURES_RU.md#ru-5) | Выбирайте оружие и наборы, назначайте клавиши, регулируйте разброс и отдачу, создавайте набор мин. Для прицеливания с миной удерживайте ПКМ. |
+| [Vehicles](FEATURES_RU.md#ru-6) и [Spawn & manage](FEATURES_RU.md#ru-7) | Используйте Pay 'n' Spray, защищайте кузов и шины, создавайте транспорт, персонажей и объекты. **Shift + L** запирает или отпирает выбранную машину. |
+| [Teleports](FEATURES_RU.md#ru-8) и [World](FEATURES_RU.md#ru-9) | Посетите 105 мест и 99 красных шаров, сохраняйте точки, меняйте время и погоду, возвращайте предметы на карту и управляйте прожектором полицейского вертолёта. |
+| [Camera & HUD](FEATURES_RU.md#ru-10) и [Radio](FEATURES_RU.md#ru-11) | Выберите обычный радар или Rect Classic, настройте угол обзора и стрелку игрока. Пешком переключайте станции через **Alt + колесо мыши**. GPS использует цвет цели миссии. Розовая метка исчезает в радиусе 12 м. |
+| [Miscellaneous](FEATURES_RU.md#ru-12) и [Trainer Settings](FEATURES_RU.md#ru-13) | Настройте доступ к воротам и казарме Форта Бакстер, наденьте форму Army Fatigues, управляйте отрядом, меняйте клавиши и сохраняйте настройки. |
 
-Сверьте все 64 символа с суммой SHA256 на официальной странице релиза. Если суммы не совпадают, не распаковывайте архив и не запускайте файлы из него. Скачайте ZIP заново с официальной страницы. Используйте сумму с официальной страницы, даже если архив вам переслали.
+**[Исправления игры](FEATURES_RU.md#ru-1)** затрагивают зависимость шкалы Фила от частоты кадров в Kill Phil, прицел, чувствительность мыши по вертикали, Alt + Tab, реплики Вика, установку мин, зависшие огни транспорта и полицейские вертолёты после гибели пилота. Шкала Фила продолжает убывать.
 
----
+## Установка и обновление
 
-Трейнер для GTA VCS 20th Anniversary Edition на Windows x64, для одиночной игры. Меню на английском.
+1. Закройте игру, сделайте копию сохранений и распакуйте проверенный ZIP в отдельную папку. Перетащите `gta_vcs.exe` на `BacklumenCheck.exe`. Продолжайте только после сообщения **Signatures matched**.
+2. Скопируйте `scripts/BacklumenVCS.asi` в папку `scripts` игры. При обновлении сохраните копию старого ASI за пределами игры и замените только плагин. Оставьте загрузчик и настройки.
+3. При первой установке без загрузчика поместите `Loader/dinput8.dll` рядом с `gta_vcs.exe`. Не перезаписывайте существующую DLL. Устанавливайте только одну сборку. См. [инструкцию для Wine](WINE_DIAGNOSTICS.md).
+4. Загрузите сохранение. Когда сможете двигаться, нажмите **F7**. **F3** открывает поиск в меню. **F6** переключает Airbreak. Управление полётом через **WASD + мышь**.
 
-[Скачать 0.1.4](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v0.1.4) | [Решение проблем](#решение-проблем)
-
-## Новое в 0.1.4
-
-- **F3** ищет функции в открытом меню. Выберите результат, чтобы перейти к настройке. NumPad занят трейнером только при открытом меню.
-- **Player > Skins** предлагает 14 костюмов Вика и 146 моделей персонажей. Фоновые скрипты больше не блокируют смену модели. Используйте **Restore Vic**, чтобы вернуться к Вику.
-- **Radio > On-foot scroll** даёт выбор. В режиме **Both** колесо меняет оружие и станцию одновременно. **Lock station** оставляет смену оружия, **Lock weapon** - смену станции. В режиме **Alt + wheel** удерживайте Alt для смены станции. Закройте меню перед прокруткой.
-- Исправлены видимость персонажа после обновления камеры, направление выстрелов вниз в Airbreak и порядок значков на мини-карте. Стрелка игрока рисуется последней.
-- **GitHub release** теперь в главном меню. Для Windows выберите обычный ZIP. **Wine Diagnostics** записывает состояние окна в `WineDiagnostics.log`. Совместимость с Wine пока не подтверждена.
-
-[Все возможности на русском](feature_list.md#русский)
-
-## Исправления в игре
-
-- Вертикальная коррекция прицела автоматически учитывает угол обзора, пропорции экрана и масштаб интерфейса.
-- Airbreak и свободная камера используют данные DirectInput. Защита курсора блокирует его перемещение игрой после потери фокуса.
-- Можно выбрать контрастный цвет стрелки игрока, чтобы она не сливалась с белыми участками мини-карты. По умолчанию стрелка оранжевая.
-- При телепорте к красному шару загружается сцена на открытом воздухе. При необходимости запрашивается модель, после чего трейнер ждёт до 10 секунд появления объекта. Для шаров 53 и 54 сначала войдите в Vice Point Mall.
-- Для неверных индексов секторов используется штатная обработка выхода за границы карты. Трейнер проверяет координаты и идентификаторы объектов, а последние операции записывает в Operations.log.
-
-Проверки совместимости и тесты вне игры пройдены. Точки попадания и появление шаров зависят от игрового режима и сохранения.
-
-## Возможности
-
-- Здоровье, броня, деньги, смена одежды и розыск от 0 до 6 звёзд.
-- Создание и удаление машин, персонажей и объектов, сохранение местоположений машин. Unlock all cars открывает двери всех загруженных машин.
-- Защита шин и транспорта, ремонт и окраска.
-- Оружие, боеприпасы, No Recoil и No Spread. У отдельных видов оружия часть разброса может сохраняться.
-- Airbreak с управлением мышью, свободная камера, HUD, погода, время и трафик.
-- **Camera & HUD > HUD & radar > Player blip color**. Клавиши **NumPad 4/6** переключают оранжевый, голубой, салатовый, пурпурный, красный и белый цвета. Сохраните выбор через **Trainer Settings > Save trainer settings**.
-- 105 мест на карте, 99 красных шаров, свои точки телепорта и клавиши управления.
-
-## Скриншоты
-
-Снимки интерфейса сделаны вне игры.
-
-| Главное меню | Костюмы Вика | Радио |
+| Действие | NumPad | Другие клавиши |
 | --- | --- | --- |
-| ![Главное меню Backlumen](screenshots/main.png) | ![Костюмы Вика](screenshots/skins.png) | ![Радио пешком](screenshots/radio.png) |
+| Вверх / вниз | 8 / 2 | PgUp / PgDn |
+| Изменить значение | 4 / 6 | Стрелки при включённой настройке |
+| Выбрать / назад | 5 / 0 | Enter / Backspace |
 
-| Движение | Управление Airbreak | Телепорты |
-| --- | --- | --- |
-| ![Скорость и прыжки](screenshots/movement.png) | ![Чувствительность мыши и управление полётом](screenshots/airbreak.png) | ![Телепорты и красные шары](screenshots/teleports.png) |
+<a id="game"></a>
 
-## Установка
+## Снимки из игры и меню
 
-Обновляетесь с 0.1.3? Закройте игру, сделайте копию старого ASI и замените только **scripts/BacklumenVCS.asi**. Сохраните загрузчик и настройки.
+Кадры из игры сняты в тестовой версии 1.0.0. Нажмите на снимок, чтобы открыть его в полном размере. Меню показано в версии релиза.
 
-1. Распакуйте проверенный ZIP через **7-Zip** или Проводник Windows. Пароль не нужен. Следуйте инструкции **INSTALL_RU.txt** и перед установкой проверьте **gta_vcs.exe** с помощью **BacklumenCheck.exe**.
-2. Скопируйте **scripts/BacklumenVCS.asi** в папку **scripts** игры. Если загрузчик ASI для x64 уже работает, оставьте его. При первой установке скопируйте **Loader/dinput8.dll** рядом с **gta_vcs.exe**.
+| Отряд и здоровье бойцов | Vigilante на VCPD Cheetah |
+| --- | --- |
+| [![Отряд и здоровье бойцов](screenshots/game/squad-on-foot.png)](screenshots/game/squad-on-foot.png) | [![Vigilante на VCPD Cheetah](screenshots/game/vcpd-cheetah.jpg)](screenshots/game/vcpd-cheetah.jpg) |
 
-**Trainer Settings > About > GitHub repository** открывает этот репозиторий в браузере.
+<details>
+<summary>Ещё 10 снимков из игры</summary>
 
-**F7** открывает меню. **F6** включает Airbreak. На цифровой клавиатуре **8/2** перемещают курсор, **4/6** меняют значения, **5** подтверждает выбор, **0** возвращает назад.
+| Стрельба по мотоциклам | Погоня под дождём |
+| --- | --- |
+| [![Стрельба по мотоциклам](screenshots/game/vigilante.png)](screenshots/game/vigilante.png) | [![Погоня под дождём](screenshots/game/vigilante-rain.png)](screenshots/game/vigilante-rain.png) |
+
+| Золотой полицейский Maverick | Форт Бакстер |
+| --- | --- |
+| [![Золотой полицейский Maverick](screenshots/game/maverick.png)](screenshots/game/maverick.png) | [![Форт Бакстер](screenshots/game/fort-baxter.png)](screenshots/game/fort-baxter.png) |
+
+| Подбор мин | Прицел при установке мины |
+| --- | --- |
+| [![Подбор мин](screenshots/game/mine-pickup.png)](screenshots/game/mine-pickup.png) | [![Прицел при установке мины](screenshots/game/mine-aim.png)](screenshots/game/mine-aim.png) |
+
+| Маршрут к своей метке | Airbreak над портом |
+| --- | --- |
+| [![Маршрут к своей метке](screenshots/game/gps.png)](screenshots/game/gps.png) | [![Airbreak над портом](screenshots/game/flight.png)](screenshots/game/flight.png) |
+
+| Красная метка цели | Прицеливание вниз |
+| --- | --- |
+| [![Красная метка цели](screenshots/game/mission.png)](screenshots/game/mission.png) | [![Прицеливание вниз](screenshots/game/aim.png)](screenshots/game/aim.png) |
+
+</details>
+
+<a id="gallery"></a>
+
+<details>
+<summary>Меню 1.0.0 в автономном режиме</summary>
+
+| Main menu | Recruitment & squad |
+| --- | --- |
+| [![Main menu](screenshots/main.png)](screenshots/main.png) | [![Recruitment & squad](screenshots/squad.png)](screenshots/squad.png) |
+
+| Fort Baxter | Miscellaneous |
+| --- | --- |
+| [![Fort Baxter](screenshots/fort.png)](screenshots/fort.png) | [![Miscellaneous](screenshots/misc.png)](screenshots/misc.png) |
+
+| Weapons | World |
+| --- | --- |
+| [![Weapons](screenshots/weapons.png)](screenshots/weapons.png) | [![World](screenshots/world.png)](screenshots/world.png) |
+
+| Movement | Airbreak controls |
+| --- | --- |
+| [![Movement](screenshots/movement.png)](screenshots/movement.png) | [![Airbreak controls](screenshots/airbreak.png)](screenshots/airbreak.png) |
+
+| Vehicles | Teleports |
+| --- | --- |
+| [![Vehicles](screenshots/vehicles.png)](screenshots/vehicles.png) | [![Teleports](screenshots/teleports.png)](screenshots/teleports.png) |
+
+| Skins | Radio |
+| --- | --- |
+| [![Skins](screenshots/skins.png)](screenshots/skins.png) | [![Radio](screenshots/radio.png)](screenshots/radio.png) |
+
+[Камера и HUD](screenshots/display.png) · [Kill Phil](screenshots/game/kill-phil.png)
+
+</details>
 
 ## Решение проблем
 
