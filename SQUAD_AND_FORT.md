@@ -1,6 +1,6 @@
 # Backlumen Menu | GTA VCS
 
-**1.0.0** · PC x64 · [Polski](#pl) / [English](#en) / [Русский](#ru)
+**1.0.1** · PC x64 · [Polski](#pl) / [English](#en) / [Русский](#ru)
 
 <a id="pl"></a>
 
@@ -16,7 +16,7 @@
 
 ### 01. Kogo możesz zwerbować
 
-Oddział ma **3 wspólne miejsca** dla cywilów, członków gangu i żołnierzy. Vic i kandydat muszą być pieszo, do **12 m** od siebie. Rekrutacja działa w swobodnej rozgrywce i korzysta z postaci już obecnych na ulicy.
+Oddział ma **3 wspólne miejsca** dla cywilów, członków gangu i żołnierzy. Vic i kandydat muszą być pieszo, do **12 m** od siebie. Domyślnie rekrutacja działa w swobodnej rozgrywce i korzysta z postaci już obecnych na ulicy.
 
 | Kogo szukasz | Jak go wybrać |
 | --- | --- |
@@ -31,13 +31,14 @@ Oddział ma **3 wspólne miejsca** dla cywilów, członków gangu i żołnierzy.
 
 W **Recruitment & squad** sprawdzisz licznik i stan każdego rekruta. **Following** oznacza podążanie, **Fighting** walkę. Żeby zwolnić jedną osobę, poza misją wybierz **Dismiss henchman #** z jej numerem. **Spawn & manage > Characters > Spawn Options > Bodyguards** dotyczy osobno tworzonych postaci.
 
-W **Miscellaneous > Recruitment & squad** znajdziesz sześć opcji oddziału.
+W **Miscellaneous > Recruitment & squad** znajdziesz ustawienia oddziału.
 
 - **Any faction** jest domyślnie wyłączone. Włącz, żeby zwerbować żołnierza, policjanta, ratownika, strażaka lub członka obcego gangu. Użyj **PPM + Caps Lock** poza misją. Po potwierdzeniu werbunku rekrut porzuca stary cel i dostaje rolę członka gangu Vica. Zachowuje wygląd. Zwolnienie przywraca poprzednią frakcję.
 - **Default SMG** uzbraja rekrutów bez broni oraz pasażerów bez własnego SMG. Rekrut zachowuje swój SMG w aucie, nawet gdy pieszo używa karabinu. Domyślnie to **Scorpion**. Możesz też wybrać Uzi, Silenced Ingram lub MP5.
 - **Copy weapon** kopiuje pistolet, strzelbę, SMG, karabin lub snajperkę. Obaj bądźcie pieszo w odległości do 12 m. Zamknij panel, przytrzymaj **PPM** na rekrucie i naciśnij **Shift + G**. Potwierdzenie podaje numer i broń. Vic zachowuje swoją amunicję. Skopiowany SMG ma pierwszeństwo w aucie, pozostałe bronie wracają po wyjściu.
 - **Squad health** pokazuje nad radarem numer rekruta, różowy pasek zdrowia i turkusowy pancerza. Przy 25% zdrowia lub mniej pasek zmienia kolor na czerwony. Otwarcie panelu ukrywa paski.
-- **Regroup on respawn** sprowadza ocalałych do Vica po śmierci lub zatrzymaniu. Jeśli gra przy odrodzeniu usunie żywego rekruta, trainer spróbuje odtworzyć go przy szpitalu z tym samym modelem, bronią, zdrowiem i pancerzem.
+- **Recruit in missions** - Pozwala werbować pieszo ulicznych NPC podczas misji. Postacie skryptowe są chronione. Spawn Lance Vance działa także w rozpoznanych misjach bez fabularnego Lance’a, w tym w Vigilante.
+- **Regroup on respawn** sprowadza ocalałych do Vica po śmierci lub zatrzymaniu. Jeśli gra przy odrodzeniu usunie żywego rekruta, trainer spróbuje odtworzyć go przy szpitalu lub komisariacie z tym samym modelem, bronią, zdrowiem i pancerzem.
 - **Drive-by fire rate** zmienia tempo strzałów pasażerów od 10% do 100% co 10 punktów procentowych. Domyślnie 30%. Zapisana wartość ma pierwszeństwo. Ustawienie zapisuje się automatycznie.
 - **Drive-by accuracy** - Ustaw celność pasażerów od 10% do 100% co 10 punktów. Domyślnie 50%. Po wyjściu z auta rekruci odzyskują wcześniejszą celność. Pasażer zachowuje własny pistolet maszynowy, jeśli go ma. Po czterech sekundach bez celu chowa się do auta. Gdy pojawi się cel, znów się wychyla.
 - **Heal squad** - Za 2000 dolarów przywraca 150 HP wszystkim rannym rekrutom. Pancerz pozostaje bez zmian. Jeśli nikt nie potrzebuje leczenia, nie płacisz.
@@ -135,7 +136,7 @@ Otwórz **F7 > Miscellaneous > Fort Baxter**. Wybierz ustawienia z jednego wiers
 
 ### 01. Who can join
 
-Civilians, gang members and soldiers share **3 slots**. Vic and the candidate must be on foot within **12 m** of each other. Recruit in free roam. You hire people already present in the world.
+Civilians, gang members and soldiers share **3 slots**. Vic and the candidate must be on foot within **12 m** of each other. By default, recruit in free roam. You hire people already present in the world.
 
 | Candidate | How to recruit |
 | --- | --- |
@@ -156,7 +157,8 @@ Open **Miscellaneous > Recruitment & squad** to configure your team.
 - **Default SMG** equips unarmed recruits and passengers who lack an SMG. Passengers keep their own SMG even if they use a rifle on foot. Pick **Scorpion** (default), Uzi, Silenced Ingram or MP5.
 - **Copy weapon** supports pistols, shotguns, SMGs, rifles and sniper rifles. Both characters must be on foot within 12 m. Close the menu, aim at a recruit with **RMB** and press **Shift + G**. The popup identifies the member and weapon. Vic keeps his ammo. A copied SMG takes priority in vehicles. Other copied guns return on foot.
 - **Squad health** shows each recruit's number above the radar with pink health and cyan armour. Health turns red at 25% or below. Opening the panel hides the bars.
-- **Regroup on respawn** brings survivors back after death or arrest. If the game removes a living recruit during respawn, the trainer tries to recreate them at the hospital with the same model, weapon, health and armour.
+- **Recruit in missions** - Hire nearby ambient NPCs during missions. Scripted actors stay protected. Spawn Lance Vance also works in recognised missions without story Lance, including Vigilante. Both characters must be on foot for recruitment.
+- **Regroup on respawn** brings survivors back after death or arrest. If the game removes a living recruit during respawn, the trainer tries to recreate them at the hospital or police station with the same model, weapon, health and armour.
 - **Drive-by fire rate** adjusts passenger fire from 10% to 100% in steps of 10 percentage points. New profiles start at 30%. Existing profiles keep their saved value. The setting saves automatically.
 - **Drive-by accuracy** - Set passenger aim from 10% to 100% in steps of 10. The default is 50%. Recruits regain their previous accuracy on foot. Passengers keep their own SMG if they have one. After four seconds without a target they sit back inside the car. They lean out again when a target is available.
 - **Heal squad** - Spend $2000 once to restore all wounded recruits to 150 HP. Armour stays unchanged. There is no charge if nobody needs healing.
@@ -256,7 +258,7 @@ Press **F3** to find controls in the open panel. Settings persist, but you need 
 
 ### 01. Кого можно взять в отряд
 
-В отряде **3 места** на всех, включая гражданских, членов банды и солдат. Вик и кандидат должны находиться пешком на расстоянии **до 12 м** друг от друга. Набор доступен вне миссий. В отряд вступают персонажи, которые уже есть в игровом мире.
+В отряде **3 места** на всех, включая гражданских, членов банды и солдат. Вик и кандидат должны находиться пешком на расстоянии **до 12 м** друг от друга. По умолчанию набор доступен вне миссий. В отряд вступают персонажи, которые уже есть в игровом мире.
 
 | Кандидат | Как выбрать |
 | --- | --- |
@@ -277,7 +279,8 @@ Press **F3** to find controls in the open panel. Settings persist, but you need 
 - **Default SMG** даёт оружие безоружным бойцам и пассажирам без пистолета-пулемёта. В машине боец сохраняет свой пистолет-пулемёт, даже если пешком использует винтовку. По умолчанию это **Scorpion**. Также доступны Uzi, Silenced Ingram и MP5.
 - **Copy weapon** копирует пистолет, дробовик, пистолет-пулемёт, автомат или снайперскую винтовку. Оба персонажа должны быть пешком в пределах 12 м. Закройте меню, наведите прицел на бойца с помощью **ПКМ** и нажмите **Shift + G**. В сообщении появятся номер бойца и оружие. Патроны Вика сохраняются. Скопированный пистолет-пулемёт имеет приоритет в машине, остальное оружие возвращается после выхода.
 - **Squad health** показывает над радаром номер бойца, розовую полоску здоровья и бирюзовую полоску брони. При 25% здоровья и ниже полоска становится красной. При открытом меню полоски скрыты.
-- **Regroup on respawn** возвращает выживших бойцов после гибели или ареста Вика. Если при возрождении игра удалит живого бойца, меню попытается восстановить его у больницы с той же моделью, оружием, запасом здоровья и брони.
+- **Recruit in missions** - Позволяет нанимать прохожих во время заданий. Сценарные персонажи защищены. В распознанных миссиях без сюжетного Лэнса, включая Vigilante, доступен Spawn Lance Vance. Выйдите из машины перед наймом.
+- **Regroup on respawn** возвращает выживших бойцов после гибели или ареста Вика. Если при возрождении игра удалит живого бойца, меню попытается восстановить его у больницы или полицейского участка с той же моделью, оружием, запасом здоровья и брони.
 - **Drive-by fire rate** меняет темп стрельбы пассажиров от 10% до 100% с шагом в 10 процентных пунктов. В новом профиле темп равен 30%. В существующем профиле сохраняется выбранное значение. Настройка сохраняется автоматически.
 - **Drive-by accuracy** - Точность пассажиров от 10% до 100% с шагом в 10 пунктов. По умолчанию 50%. После выхода из машины восстанавливается прежняя точность. Пассажиры сохраняют свой пистолет-пулемёт, если он у них есть. Через четыре секунды без цели они садятся обратно в салон. Когда появляется цель, они снова высовываются из окна.
 - **Heal squad** - За $2000 восстанавливает здоровье всех раненых бойцов до 150 HP. Броня не меняется. Если лечение никому не нужно, деньги не списываются.

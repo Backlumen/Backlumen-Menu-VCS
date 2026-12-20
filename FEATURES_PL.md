@@ -1,4 +1,4 @@
-# Backlumen Menu 1.0.0 dla GTA VCS - poradnik
+# Backlumen Menu 1.0.1 dla GTA VCS - poradnik
 
 Wydanie PC x64 do gry jednoosobowej. Panel jest po angielsku. Kompilację i wzorce sprawdzono offline. Ładowanie ASI i rozgrywka wymagają testu w grze.
 
@@ -56,11 +56,13 @@ Aby odinstalować, po zamknięciu gry usuń wyłącznie dodany BacklumenVCS.asi.
 
 Włącz Num Lock. N8 oznacza 8 na klawiaturze numerycznej. Stopka pokazuje aktualne przypisania, a poniżej stałe skróty. **Main menu > GitHub release** otwiera najnowsze wydanie publiczne. W **Player > Visible** klawisz 4 ukrywa gracza, 6 pokazuje, a 5 przełącza.
 
-Trainer automatycznie zapisuje zmiany w `%LOCALAPPDATA%\Backlumen Menu\VCS\settings.ini`. Przy starcie przywraca też modyfikatory ze starszych profili z `RestoreMods=0`. Wracają m.in. dostęp do Fort Baxter i baraków, HUD, sterowanie, tryb kamery, Airbreak i radio pieszo. Wybrane modyfikatory pozostają aktywne po odrodzeniu. Trainer nie powtarza jednorazowych akcji ani nie przenosi stanu konkretnego pojazdu na następny.
+Domyślnie trainer zapisuje zmiany w `%LOCALAPPDATA%\Backlumen Menu\VCS\settings.ini`. Wyłączenie **Trainer Settings > Auto-save** zapisuje ten wybór. Kolejne zmiany obowiązują tylko w tej sesji, dopóki nie wybierzesz **Save trainer settings** albo ponownie nie włączysz autozapisu. Przy starcie wracają również modyfikatory ze starszych profili z `RestoreMods=0`. Trainer nie powtarza jednorazowych akcji ani nie przenosi stanu konkretnego pojazdu na następny.
+
+**Reset to defaults** wymaga dwóch potwierdzeń w ciągu 3 sekund. Przywraca i zapisuje pełne ustawienia fabryczne z włączonym Auto-save. Zachowuje zapisane auta i lokalizacje.
 
 **Save trainer settings** wymusza zapis ręczny. **Load settings incl. toggles** wczytuje cały profil. **Reload values and keys** pozostawia bieżące przełączniki, tryb kamery i stację radia.
 
-## Ustawienia i funkcje w 1.0.0
+## Ustawienia i funkcje w 1.0.1
 
 ### Kamera, minimapa i GPS
 
@@ -82,13 +84,14 @@ Trainer automatycznie zapisuje zmiany w `%LOCALAPPDATA%\Backlumen Menu\VCS\setti
 
 ### Fort Baxter i oddział
 
-W **Miscellaneous > Recruitment & squad** znajdziesz sześć opcji oddziału.
+W **Miscellaneous > Recruitment & squad** znajdziesz ustawienia oddziału.
 
 - **Any faction** jest domyślnie wyłączone. Włącz, żeby zwerbować żołnierza, policjanta, ratownika, strażaka lub członka obcego gangu. Użyj **PPM + Caps Lock** poza misją. Po potwierdzeniu werbunku rekrut porzuca stary cel i dostaje rolę członka gangu Vica. Zachowuje wygląd. Zwolnienie przywraca poprzednią frakcję.
 - **Default SMG** uzbraja rekrutów bez broni oraz pasażerów bez własnego SMG. Rekrut zachowuje swój SMG w aucie, nawet gdy pieszo używa karabinu. Domyślnie to **Scorpion**. Możesz też wybrać Uzi, Silenced Ingram lub MP5.
 - **Copy weapon** kopiuje pistolet, strzelbę, SMG, karabin lub snajperkę. Obaj bądźcie pieszo w odległości do 12 m. Zamknij panel, przytrzymaj **PPM** na rekrucie i naciśnij **Shift + G**. Potwierdzenie podaje numer i broń. Vic zachowuje swoją amunicję. Skopiowany SMG ma pierwszeństwo w aucie, pozostałe bronie wracają po wyjściu.
 - **Squad health** pokazuje nad radarem numer rekruta, różowy pasek zdrowia i turkusowy pancerza. Przy 25% zdrowia lub mniej pasek zmienia kolor na czerwony. Otwarcie panelu ukrywa paski.
-- **Regroup on respawn** sprowadza ocalałych do Vica po śmierci lub zatrzymaniu. Jeśli gra przy odrodzeniu usunie żywego rekruta, trainer spróbuje odtworzyć go przy szpitalu z tym samym modelem, bronią, zdrowiem i pancerzem.
+- **Recruit in missions** - Pozwala werbować pieszo ulicznych NPC podczas misji. Postacie skryptowe są chronione. Spawn Lance Vance działa także w rozpoznanych misjach bez fabularnego Lance’a, w tym w Vigilante.
+- **Regroup on respawn** sprowadza ocalałych do Vica po śmierci lub zatrzymaniu. Jeśli gra przy odrodzeniu usunie żywego rekruta, trainer spróbuje odtworzyć go przy szpitalu lub komisariacie z tym samym modelem, bronią, zdrowiem i pancerzem.
 - **Drive-by fire rate** zmienia tempo strzałów pasażerów od 10% do 100% co 10 punktów procentowych. Domyślnie 30%. Zapisana wartość ma pierwszeństwo. Ustawienie zapisuje się automatycznie.
 - **Drive-by accuracy** - Ustaw celność pasażerów od 10% do 100% co 10 punktów. Domyślnie 50%. Po wyjściu z auta rekruci odzyskują wcześniejszą celność. Pasażer zachowuje własny pistolet maszynowy, jeśli go ma. Po czterech sekundach bez celu chowa się do auta. Gdy pojawi się cel, znów się wychyla.
 - **Heal squad** - Za 2000 dolarów przywraca 150 HP wszystkim rannym rekrutom. Pancerz pozostaje bez zmian. Jeśli nikt nie potrzebuje leczenia, nie płacisz.
@@ -96,7 +99,7 @@ W **Miscellaneous > Recruitment & squad** znajdziesz sześć opcji oddziału.
 - **Miscellaneous > Fort Baxter** pozwala założyć Army Fatigues #000 i wybrać warunki dostępu. Podjedź do bramy, aby zobaczyć ruch skrzydeł. Znacznik baraków jest dostępny też w aucie, do środka wejdź pieszo. Ikona zapisu jest widoczna przy aktywnym dostępie poza misją.
 - **Soldiers** ma tryby Follow access, Always friendly i Game default. Włącz **Any faction** w **Recruitment & squad** i użyj **PPM + Caps Lock** na żołnierzu. Możesz wybrać także żołnierza idącego za dowódcą patrolu. Postacie z misji są wyłączone.
 - Gdy dowódca dołączy do Vica, dowodzenie przejmuje najbliższy mu żywy żołnierz pieszy z tego samego patrolu. Pozostali członkowie patrolu dostają rozkaz podążania za następcą. Tylko zwerbowany dowódca zajmuje miejsce w grupie Vica.
-- **Miscellaneous > Recruitment & squad > Recruit henchman** wybiera najbliższego dostępnego kandydata w promieniu 12 m. **Early recruitment** pozwala werbować również przed odblokowaniem gangu i rozszerza wybór o cywilów. Aby wskazać konkretną postać, zamknij menu i przytrzymaj PPM, a następnie naciśnij Caps Lock. Rekrutacja działa pieszo poza misją i nie tworzy nowych NPC. Komunikat o dołączeniu pojawia się po potwierdzeniu przez grę. **Dismiss henchman** zwalnia wskazanego rekruta.
+- **Miscellaneous > Recruitment & squad > Recruit henchman** wybiera najbliższego dostępnego kandydata w promieniu 12 m. **Early recruitment** pozwala werbować również przed odblokowaniem gangu i rozszerza wybór o cywilów. Aby wskazać konkretną postać, zamknij menu i przytrzymaj PPM, a następnie naciśnij Caps Lock. Domyślnie rekrutacja działa pieszo poza misją i nie tworzy nowych NPC. Komunikat o dołączeniu pojawia się po potwierdzeniu przez grę. **Dismiss henchman** zwalnia wskazanego rekruta.
 - Pieszo poza misją wybierz **Spawn Lance Vance**. Obok Vica pojawi się Lance (#137) z 150 HP i 150 pancerza. Zajmuje jedno z trzech miejsc. Opcja działa bez Early recruitment i Any faction. Możesz mieć jednego Lance’a w drużynie. Na początku misji z udziałem Lance’a trainer usuwa swojego rekruta. Po misji możesz go ponownie przywołać. Po zwolnieniu możesz ponownie przyjąć tego samego Lance’a, dopóki jest w pobliżu. Wyceluj w niego z odległości do 12 m i naciśnij PPM + Caps Lock. Zachowa aktualne zdrowie i pancerz.
 - **Lance voice** - Ustaw **OFF**, aby wyciszyć kwestie Lance’a w aucie i podczas walki. Wybór zapisuje się automatycznie. Przy **ON** głośność i kierunek dźwięku zależą od położenia Lance’a. Lance dołącza etapami, żeby gra zdążyła uruchomić jego ruch przy pierwszym przywołaniu.
 - **Głos Vica** - W swobodnej grze i Vigilante po 20 sekundach ciszy trainer ponawia wybór pasującej kwestii przez system dźwięku gry. Po 35 sekundach trafienie przeciwnika może wywołać komentarz Vica. O odtworzeniu decyduje gra.
@@ -145,9 +148,31 @@ Wybierz **Camera & HUD > HUD & radar > Player blip color**. Zmień kolor klawisz
 
 Strzałka gracza pojawia się nad innymi ikonami. **Player blip outline** domyślnie dodaje cienki czarny obrys w obu trybach minimapy. Duża mapa ma własną kolejność rysowania.
 
-## Radio pieszo
+## Graphics
+
+W **F7 > Graphics** włącz **Scene effects**. Wyłącz ten przełącznik, żeby porównać obraz z oryginałem bez utraty ustawień. Własne efekty D3D9 inspirowane [SkyGfx-VCS](https://github.com/gta191977649/SkyGfx-VCS) działają na obrazie sceny przed rysowaniem interfejsu. Materiały i odbicia pozostają po stronie gry.
+
+| Ustawienie | Działanie |
+| --- | --- |
+| Colour preset / Colour strength | Neutral zachowuje paletę gry. PS2 ociepla obraz, PSP podkreśla chłodne barwy, Cinema łączy chłodne cienie z ciepłymi światłami. LSD płynnie zmienia kolory i faluje obraz. Suwak reguluje siłę wybranej stylizacji. |
+| LSD speed | 0% zatrzymuje cykl. Colour strength reguluje intensywność całego efektu LSD. |
+| LSD pulse / LSD neon | Fragmenty obrazu na przemian rosną i maleją. Drugi suwak dodaje różowe i turkusowe kontury. Oba efekty dotyczą tylko sceny, bez zmian modeli, kolizji i HUD-u. |
+| Radiosity / Bloom | Poświata zależna od pory dnia i pogody oraz miękka otoczka wokół jasnych punktów. Każdy efekt można wyzerować osobno. |
+| Sharpen / Vignette / Film grain | Wyostrzenie krawędzi, przyciemnienie rogów i animowane ziarno filmu. |
+| Trails / Trail strength | Domieszka poprzedniej klatki. Zmiana stylu i reset urządzenia czyszczą historię obrazu. |
+| YCbCr display / Reset graphics | Symulacja ograniczonego zakresu wideo. Dwukrotne potwierdzenie resetu przywraca ustawienia tej strony i wyłącza efekty. |
+
+## Radio
+
+W pojazdach, w tym w radiowozach, nazwy stacji wyświetla gra. Pieszo trainer korzysta z jej czcionki i nazw w języku gry. W razie niedostępności tych funkcji pieszo pojawi się komunikat trainera.
 
 ![Wybór sterowania radiem](radio.png)
+
+**Radio > Sync stations** - Przenosi wybraną stację między radiem pieszym a kolejnymi pojazdami. W pojazdach służb włącz też Unlock service radio. Pozycja w utworze może się zmienić.
+
+**Radio > Mute police chatter** wycisza komunikaty dyspozytora i szum policyjnego radia pieszo i w pojazdach. Syreny, dialogi i stacje muzyczne zachowują swoją głośność. Opcja jest domyślnie wyłączona. Trainer zapamiętuje wybór.
+
+**Radio > Unlock service radio** odblokowuje zwykłe stacje w radiowozach, ambulansach, wozach strażackich i innych pojazdach z policyjną radiostacją. Zmieniaj stację tak jak w zwykłym aucie lub wybierz ją z listy w Radio. Radio taksówek pozostaje bez zmian. Opcja jest domyślnie wyłączona i zapisywana niezależnie od Mute police chatter.
 
 Domyślnie pieszo kółko zmienia broń, a **Alt + kółko** zmienia stację. Możesz to zmienić w **Radio > Wheel mode**. Zamknij menu, żeby użyć kółka. Trainer korzysta ze strumienia gry, a w razie jego niedostępności z pliku MP3 w katalogu Audio. Między skrajnymi stacjami jest pozycja wyłączenia. W samochodzie sterowanie przejmuje radio pojazdu.
 

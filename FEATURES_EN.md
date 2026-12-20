@@ -1,4 +1,4 @@
-# Backlumen Menu 1.0.0 - GTA VCS - User guide
+# Backlumen Menu 1.0.1 - GTA VCS - User guide
 
 [English](FEATURES_EN.md) / [Русский](FEATURES_RU.md) / [Polski](FEATURES_PL.md) · [Gameplay screenshots](README.md#game) · [Menu gallery](README.md#gallery)
 
@@ -10,7 +10,7 @@ Single player on PC x64. Press **F7** and choose a section. Names match the Engl
 
 [Player](#en-3) / [Movement](#en-4) / [Weapons](#en-5) / [Vehicles](#en-6) / [Spawn & manage](#en-7)
 
-[Teleports](#en-8) / [World](#en-9) / [Camera & HUD](#en-10) / [Radio](#en-11) / [Miscellaneous](#en-12) / [Trainer Settings](#en-13)
+[Teleports](#en-8) / [World](#en-9) / [Camera & HUD](#en-10) / [Graphics](#graphics) / [Radio](#en-11) / [Miscellaneous](#en-12) / [Trainer Settings](#en-13)
 
 <a id="en-1"></a>
 
@@ -148,12 +148,31 @@ Single player on PC x64. Press **F7** and choose a section. Names match the Engl
 | **Info displays** | Player stats shows HP, armour, money and stars. Current weapon shows weapon ID and ammo. Current car shows model, health and paint. Speedometer uses km/h. Coordinates includes heading. Time and balloons shows clock and count. Framerate shows script ticks and milliseconds. Only slow frames limits it to below 30 ticks/s. |
 | **Nearby entities** | Show the nearest Vehicles, Pedestrians and Objects. Select individual types and set Range (5-300 m). Turning all types off also hides the list. |
 
+## Graphics
+
+Turn on **Scene effects** in **F7 > Graphics**. Switch it off to compare the original scene without losing your settings. This independent D3D9 pass draws before the HUD. It takes inspiration from [SkyGfx-VCS](https://github.com/gta191977649/SkyGfx-VCS) and works with the game's own materials and reflections.
+
+| Control | How it works |
+| --- | --- |
+| Colour preset / Colour strength | Neutral leaves the palette alone. PS2 adds warmth, PSP boosts cool colours and Cinema pairs cool shadows with warm highlights. LSD animates hue and bends the image. Strength controls the mix. |
+| LSD speed | 0% freezes the cycle. Colour strength adjusts the entire LSD effect. |
+| LSD pulse / LSD neon | Pulse makes parts of the scene grow and shrink in waves. Neon adds pink and cyan fringes. Both affect only the rendered scene. Models, collisions and the HUD stay unchanged. |
+| Radiosity / Bloom | Radiosity uses the game's time and weather lighting. Bloom adds a soft halo to highlights. Set either to zero to disable it. |
+| Sharpen / Vignette / Film grain | Enhance edges, darken corners or add animated noise independently. |
+| Trails / Trail strength | Mix in the previous frame. History clears when switching styles or resetting the device. |
+| YCbCr display / Reset graphics | Simulate limited video range. Confirm the reset twice to restore only this page and disable the effects. |
+
 <a id="en-11"></a>
 
 ## Radio
 
+Vehicles use the game's own station display, including police cars. On foot the native font draws localized station names. The trainer label is a fallback if the game's text functions are unavailable.
+
 | Control | How it works |
 | --- | --- |
+| **Sync stations** | Carry the selected station between walking and driving different vehicles. Enable Unlock service radio for emergency vehicles. This syncs the station, not the playback position. |
+| **Mute police chatter** | Mutes dispatch calls and radio static on foot and in vehicles. Sirens, dialogue and music keep their normal volume. Off by default. The menu remembers your choice. |
+| **Unlock service radio** | Use the game's station controls or pick a station here in police cars, ambulances, fire trucks and other vehicles that use police dispatch. Taxi radio stays unchanged. Off by default. Saved separately from Mute police chatter. |
 | **On-foot scroll / Wheel mode** | With the menu closed use Alt + wheel for stations and the wheel alone for weapons by default. Both changes both at once. Lock station keeps weapons on the wheel. Lock weapon keeps radio only. Disable On-foot scroll to stop wheel switching. |
 | **Station selection** | Choose Flash FM, V-Rock, Paradise FM, VCPR, Vice City For Lovers, Wave 103, Fresh 105 FM, Radio Espantoso or Emotion 98.3. Stop on-foot radio ends playback. Native uses the game stream. File falls back to local MP3 in Audio via Windows MCI. Cars use the in-game radio and Turn car radio off. A popup shows station changes. |
 
@@ -165,7 +184,8 @@ Single player on PC x64. Press **F7** and choose a section. Names match the Engl
 | --- | --- |
 | **Fort Baxter / Access** | Choose Game default, Always open, Skin #000 or the combined #000 / #011 rule. Apply to selects Gate + barracks, Gate only or Barracks only. Approach the gate in free roam. Enter barracks on foot and use the save icon. Missions suspend access. Army Fatigues equips #000. Check Current skin and Access status. |
 | **Soldiers** | Follow access uses the access rule. Always friendly and Game default override it. Check Military status. Recruit soldiers through Any faction regardless of attitude. A patrol can transfer command to another soldier. |
-| **Recruitment & squad** | On foot outside missions, Recruit henchman selects the closest eligible recruit. Early recruitment also allows civilians before the gang unlock. Aim to recruit with RMB + Caps Lock while the menu is closed. Mission actors are excluded. Wait for the confirmation popup. Up to three existing allies can join. Dismiss henchman releases the selected member. |
+| **Recruitment & squad** | By default, on foot outside missions, Recruit henchman selects the closest eligible recruit. Early recruitment also allows civilians before the gang unlock. Aim to recruit with RMB + Caps Lock while the menu is closed. Mission actors are excluded. Wait for the confirmation popup. Up to three existing allies can join. Dismiss henchman releases the selected member. |
+| **Recruit in missions** | Hire nearby ambient NPCs during missions. Scripted actors stay protected. Spawn Lance Vance also works in recognised missions without story Lance, including Vigilante. Both characters must be on foot for recruitment. |
 | **Spawn Lance Vance** | On foot in free roam, select **Spawn Lance Vance**. Lance (#137) appears near Vic with 150 HP and 150 armour. He uses one of three slots. Neither Early recruitment nor Any faction is required. Only one Lance can join at a time. When a mission needs Lance, the trainer removes its copy from the squad. You can spawn him again after the mission. To rehire the same dismissed Lance while he is still nearby, aim at him within 12 m and press RMB + Caps Lock. He keeps his current health and armour. |
 | **Lance voice** | Select **OFF** to mute Lance in the car and in combat. The setting saves automatically. With **ON**, volume and stereo position follow Lance. Lance joins in stages so the game can initialize his movement on the first spawn. |
 | **Order attack** | Hold RMB over a person or vehicle and tap Alt within 100 m. A visible attacker targeting the group can interrupt the order. Recruits resume the order, react to hits and red targets, and try to reach a clear line of sight. They may attack someone a mission asks you to follow. Dismiss them before such tasks. Vigilante permits squad damage to marked suspects. |
@@ -174,7 +194,7 @@ Single player on PC x64. Press **F7** and choose a section. Names match the Engl
 | **Default SMG** | equips unarmed recruits and passengers who lack an SMG. Passengers keep their own SMG even if they use a rifle on foot. Pick **Scorpion** (default), Uzi, Silenced Ingram or MP5. |
 | **Copy weapon** | supports pistols, shotguns, SMGs, rifles and sniper rifles. Both characters must be on foot within 12 m. Close the menu, aim at a recruit with **RMB** and press **Shift + G**. The popup identifies the member and weapon. Vic keeps his ammo. A copied SMG takes priority in vehicles. Other copied guns return on foot. |
 | **Squad health** | shows each recruit's number above the radar with pink health and cyan armour. Health turns red at 25% or below. Opening the panel hides the bars. |
-| **Regroup on respawn** | brings survivors back after death or arrest. If the game removes a living recruit during respawn, the trainer tries to recreate them at the hospital with the same model, weapon, health and armour. |
+| **Regroup on respawn** | brings survivors back after death or arrest. If the game removes a living recruit during respawn, the trainer tries to recreate them at the hospital or police station with the same model, weapon, health and armour. |
 | **Drive-by fire rate** | adjusts passenger fire from 10% to 100% in steps of 10 percentage points. New profiles start at 30%. Existing profiles keep their saved value. The setting saves automatically. |
 | **Drive-by accuracy** | Set passenger aim from 10% to 100% in steps of 10. The default is 50%. Recruits regain their previous accuracy on foot. Passengers keep their own SMG if they have one. After four seconds without a target they sit back inside the car. They lean out again when a target is available. |
 | **Heal squad** | Spend $2000 once to restore all wounded recruits to 150 HP. Armour stays unchanged. There is no charge if nobody needs healing. |
@@ -189,7 +209,7 @@ Single player on PC x64. Press **F7** and choose a section. Names match the Engl
 | **Controls** | Menu & movement keys changes panel, flight, TurboKey, BrakeKey and JumpKey bindings. Arrow keys in menu adds arrow navigation. Move up / down and Select / back show fixed alternatives. Select a binding, press a key, Delete to clear an optional binding or Esc to cancel. Conflicting required keys are rejected. |
 | **Custom shortcuts** | Bind Refill (health and armour), Fix (vehicle), ClearStars, SpawnLast (vehicle), FreeCam, GoToSlot1, StopAll (disable modifiers), NextPackage (balloon), SaveCar (select current vehicle) and PaySpray. Save settings persists bindings. |
 | **Size & position** | Width (320-720), Rows (6-25), Font (14-26), Left and Top change panel size and position. |
-| **Auto-save / Save trainer settings** | Auto-save shows status and allows a retry. Save trainer settings forces a write. Settings and toggles return on startup. One-time actions, squad orders and changes to a specific live car are not replayed. |
+| **Auto-save / Save trainer settings** | Turning Auto-save off saves that choice. Later changes last for this session until you save manually or turn Auto-save back on. Confirm Reset to defaults twice to save factory settings, including Auto-save ON. Saved cars and locations remain. |
 | **Load settings incl. toggles / Reload values and keys** | Load the full profile or reload only values and bindings while retaining current toggles, camera mode and station. Disable modifiers stops active modifiers. Confirm Reset to defaults to replace current configuration. |
 | **Diagnostics** | Model ID shows model name and loading status. Inspect Player handle, Car handle, Model, Weapon, Magazine size, Remote car, Mission state, Save menu, Mouse delta, Balloons and Engine tick. Save menu reports unavailable, busy, exit car or ready. |
 | **About / GitHub release** | About shows version, platform (`VCS   /   x64`), project origin (Based on RMenu LCS), Signatures and GitHub repository. GitHub release in Main menu opens the latest public release. The local test build may be newer. |

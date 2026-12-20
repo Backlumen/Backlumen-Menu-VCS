@@ -1,31 +1,36 @@
 **[ENG - English](https://github.com/Backlumen/Backlumen-Menu-VCS/blob/main/README.md)** | **[RU - Русский](https://github.com/Backlumen/Backlumen-Menu-VCS/blob/main/README.ru.md)**
 
-# Backlumen Menu 1.0.0 for GTA VCS
+# Backlumen Menu 1.0.1 for GTA VCS
 
-PC x64 · 20th Anniversary Edition · Single player · [Release notes](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v1.0.0) · [All features](FEATURES_EN.md) · [Squad & Fort Baxter](SQUAD_AND_FORT.md#en)
+PC x64 · 20th Anniversary Edition · Single player · [Release notes](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v1.0.1) · [All features](FEATURES_EN.md) · [Squad & Fort Baxter](SQUAD_AND_FORT.md#en)
 
 <a id="check"></a>
 
 ## Check the ZIP before you extract it
 
-Download one archive from the [official release](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v1.0.0). Use **Windows x64** for normal play. Choose **Wine Diagnostics** to trace input and menu rendering under Wine.
+Download one archive from the [official release](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v1.0.1). Use **Windows x64** for normal play. Choose **Wine Diagnostics** to trace input and menu rendering under Wine.
 
 | Download | SHA-256 | VirusTotal |
 | --- | --- | --- |
-| [Windows x64](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.0/Backlumen-Menu-GTA-VCS-1.0.0-PC-x64-EN-RU.zip) | `f668c6ebbd97732af5e67e3cf523b16515ea175a4462f2f3f8ac65d7a54d1ae3` | [Report](https://www.virustotal.com/gui/file/f668c6ebbd97732af5e67e3cf523b16515ea175a4462f2f3f8ac65d7a54d1ae3) |
-| [Wine Diagnostics](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.0/Backlumen-Menu-GTA-VCS-1.0.0-PC-x64-EN-RU-Wine-Diagnostics.zip) | `de615e92565adb7174859e9fc7484e29f1661a337b28e4c56e4ae7a0adca6910` | [Report](https://www.virustotal.com/gui/file/de615e92565adb7174859e9fc7484e29f1661a337b28e4c56e4ae7a0adca6910) |
+| [Windows x64](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.1/Backlumen-Menu-GTA-VCS-1.0.1-PC-x64-EN-RU.zip) | `68733c1cb577aa11623c3fcfec761df48c75ea4deb47326d10a5bf12c75b5484` | [Report](https://www.virustotal.com/gui/file/68733c1cb577aa11623c3fcfec761df48c75ea4deb47326d10a5bf12c75b5484) |
+| [Wine Diagnostics](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.1/Backlumen-Menu-GTA-VCS-1.0.1-PC-x64-EN-RU-Wine-Diagnostics.zip) | `a8b3b448d6a5c3577e0a31693a68427613f6b42be395fbbb9e6f3b75693ba4c4` | [Report](https://www.virustotal.com/gui/file/a8b3b448d6a5c3577e0a31693a68427613f6b42be395fbbb9e6f3b75693ba4c4) |
 
-> **VirusTotal at release** - Windows ZIP 0/64, Wine ZIP 0/65. Microsoft flagged both plugins as `Trojan:Win32/Wacatac.B!ml`. CrowdStrike Falcon flagged both plugins and the checker as `Win/malicious_confidence_60% (D)`. **The project author classifies these detections as false positives.** We have no confirmation from the antivirus vendors. No vendor flagged the loader in the report we checked. Keep antivirus protection enabled. If a file is blocked, stop the installation.
->
-> [Windows ASI 2/60](https://www.virustotal.com/gui/file/3f9add6b2cb214258d3e45cc58d89535b51775a093ccc57cd0495202f1524ba9) · [Wine ASI 2/69](https://www.virustotal.com/gui/file/23cbac9dc2ea182439b55883ae3c5fef99bfe4fd9df8b60c5e0b81713d156e8c) · [BacklumenCheck.exe 1/69](https://www.virustotal.com/gui/file/5a0eab723fd5bfef3e68af20c7b010e8d5e967473b6b953913e6aedf153ee749) · [dinput8.dll](https://www.virustotal.com/gui/file/f85af01776718fada6c3fb555b47d85239c3e81e0221f4af479983e5afa85776)
+> **VirusTotal** - Windows ZIP 0/61 and Wine ZIP 0/65 at release. These results cover the archives. Scan extracted files separately and stop if your antivirus blocks a file.
 
 Open PowerShell in your download folder. Compare all 64 characters of your ZIP's hash with the matching row above. **If they differ, stop and download a fresh copy.**
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -Path ".\Backlumen-Menu-GTA-VCS-1.0.0-PC-x64-EN-RU*.zip"
+Get-FileHash -Algorithm SHA256 -Path ".\Backlumen-Menu-GTA-VCS-1.0.1-PC-x64-EN-RU*.zip"
 ```
 
-On Linux, run `sha256sum Backlumen-Menu-GTA-VCS-1.0.0-*.zip`. [SHA256SUMS.txt](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.0/SHA256SUMS.txt) covers the downloads. The list inside each ZIP covers the extracted files. VirusTotal reports cover the archives. Individual files may need separate checks.
+On Linux, run `sha256sum Backlumen-Menu-GTA-VCS-1.0.1-*.zip`. [SHA256SUMS.txt](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.1/SHA256SUMS.txt) covers the downloads. The list inside each ZIP covers the extracted files. VirusTotal reports cover the archives. Individual files may need separate checks.
+
+## What's new in 1.0.1
+
+- In **Graphics**, enable **Scene effects** and choose **LSD**. **LSD pulse** makes parts of the scene grow and shrink. **LSD neon** adds pink and cyan fringes. The HUD stays in place.
+- **Radio > Sync stations** carries your station between cars and walking. Turn on **Unlock service radio** for emergency vehicles. **Mute police chatter** now covers dispatch and static on foot.
+- Enable **Recruit in missions** to hire street NPCs during missions. **Spawn Lance Vance** works in recognised missions without story Lance, including Vigilante. After an arrest, **Regroup on respawn** brings survivors back to the station.
+- Tapping **Alt** no longer requests the Windows menu. Added stall diagnostics. See **Minor menu fixes** in the release notes for the settings changes.
 
 ![Three squad bars, a GPS route and passengers leaning out of a police cruiser](screenshots/game/squad-drive-by.png)
 
@@ -48,6 +53,7 @@ Open **F7 > Miscellaneous > Recruitment & squad** on foot outside a mission. Ena
 | [Weapons](FEATURES_EN.md#en-5) | Select weapons and packs, bind hotkeys, adjust spread and recoil, drop a mine pickup or aim a mine with RMB. |
 | [Vehicles](FEATURES_EN.md#en-6) and [Spawn & manage](FEATURES_EN.md#en-7) | Use Pay 'n' Spray, change protection and tyres, manage vehicles, characters and objects. **Shift + L** locks or unlocks the selected car. |
 | [Teleports](FEATURES_EN.md#en-8) and [World](FEATURES_EN.md#en-9) | Visit 105 locations and 99 red balloons, save destinations, change time and weather, restore pickups and control the police searchlight. |
+| [Graphics](FEATURES_EN.md#graphics) | Choose PS2, PSP, Cinema or LSD, adjust bloom and add grain or trails. |
 | [Camera & HUD](FEATURES_EN.md#en-10) and [Radio](FEATURES_EN.md#en-11) | Choose the original or Rect Classic radar, adjust FOV, customise the player arrow and use **Alt + wheel** for stations on foot. GPS follows mission colours. Your pink pin clears within 12 m. |
 | [Miscellaneous](FEATURES_EN.md#en-12) and [Trainer Settings](FEATURES_EN.md#en-13) | Set Fort Baxter gate and barracks access separately, equip Army Fatigues, manage recruits, change bindings and save preferences. |
 
@@ -104,7 +110,11 @@ Gameplay shots show the 1.0.0 test build. Click a picture for the full image. Th
 <a id="gallery"></a>
 
 <details>
-<summary>Menu previews rendered offline in 1.0.0</summary>
+<summary>Menu previews rendered offline in 1.0.1</summary>
+
+| Graphics | Trainer Settings |
+| --- | --- |
+| [![Graphics](screenshots/graphics.png)](screenshots/graphics.png) | [![Trainer Settings](screenshots/settings.png)](screenshots/settings.png) |
 
 | Main menu | Recruitment & squad |
 | --- | --- |

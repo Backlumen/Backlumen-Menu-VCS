@@ -1,4 +1,4 @@
-# Wine diagnostics for Backlumen Menu 1.0.0
+# Wine diagnostics for Backlumen Menu 1.0.1
 
 ## English
 
@@ -7,7 +7,7 @@ Leave your current dinput8.dll, prefix and launch options unchanged. This build 
 per-pixel transparency and associates the panel with the game window under Wine.
 Compatibility with Wine staging 11.2 on Wayland still needs confirmation.
 
-Run `sha256sum Backlumen-Menu-GTA-VCS-1.0.0-PC-x64-EN-RU-Wine-Diagnostics.zip` and compare
+Run `sha256sum Backlumen-Menu-GTA-VCS-1.0.1-PC-x64-EN-RU-Wine-Diagnostics.zip` and compare
 the entire value with the SHA256 on the official release page. Stop if it differs.
 After extraction you can run `sha256sum -c SHA256SUMS.txt` from the extracted directory.
 
@@ -41,7 +41,7 @@ GTA VCS x64 - Wine Diagnostics. При первой установке след�
 В этой сборке окно меню привязано к окну игры и использует попиксельную прозрачность.
 Работу в Wine staging 11.2 под Wayland ещё нужно проверить.
 
-1. Выполните `sha256sum Backlumen-Menu-GTA-VCS-1.0.0-PC-x64-EN-RU-Wine-Diagnostics.zip` и сравните всю сумму с указанной на официальной странице релиза. При несовпадении не устанавливайте архив.
+1. Выполните `sha256sum Backlumen-Menu-GTA-VCS-1.0.1-PC-x64-EN-RU-Wine-Diagnostics.zip` и сравните всю сумму с указанной на официальной странице релиза. При несовпадении не устанавливайте архив.
 2. Закройте игру. Сохраните старый ASI вне папки игры. Замените только `scripts/BacklumenVCS.asi`. Оставьте прежние dinput8.dll, префикс Wine и параметры запуска.
 3. Запустите игру в окне, загрузите сохранение и нажмите F7. Через пять секунд проверьте логотип слева вверху и меню. Сделайте скриншот и снова нажмите F7.
 4. По желанию проверьте Airbreak. Нажмите F6, поднимитесь до Z около 103 и выстрелите из M16 вниз по улице. Дальность при стрельбе вниз увеличена максимум до 300 единиц. Спуститесь и нажмите F6 ещё раз.
