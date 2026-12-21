@@ -1,4 +1,4 @@
-# Backlumen Menu 1.0.1 dla GTA VCS - poradnik
+# Backlumen Menu 1.0.2 dla GTA VCS - poradnik
 
 Wydanie PC x64 do gry jednoosobowej. Panel jest po angielsku. Kompilację i wzorce sprawdzono offline. Ładowanie ASI i rozgrywka wymagają testu w grze.
 
@@ -54,7 +54,7 @@ Aby odinstalować, po zamknięciu gry usuń wyłącznie dodany BacklumenVCS.asi.
 | Strzałki góra / dół, lewo / prawo | Wysokość i obrót |
 | Środkowy przycisk myszy | Wyrównanie nachylenia Airbreak |
 
-Włącz Num Lock. N8 oznacza 8 na klawiaturze numerycznej. Stopka pokazuje aktualne przypisania, a poniżej stałe skróty. **Main menu > GitHub release** otwiera najnowsze wydanie publiczne. W **Player > Visible** klawisz 4 ukrywa gracza, 6 pokazuje, a 5 przełącza.
+Włącz Num Lock. N8 oznacza 8 na klawiaturze numerycznej. Stopka pokazuje aktualne przypisania, a poniżej stałe skróty. **Backlumen Menu > GitHub release** otwiera najnowsze wydanie publiczne. W **Player > Visible** klawisz 4 ukrywa gracza, 6 pokazuje, a 5 przełącza.
 
 Domyślnie trainer zapisuje zmiany w `%LOCALAPPDATA%\Backlumen Menu\VCS\settings.ini`. Wyłączenie **Trainer Settings > Auto-save** zapisuje ten wybór. Kolejne zmiany obowiązują tylko w tej sesji, dopóki nie wybierzesz **Save trainer settings** albo ponownie nie włączysz autozapisu. Przy starcie wracają również modyfikatory ze starszych profili z `RestoreMods=0`. Trainer nie powtarza jednorazowych akcji ani nie przenosi stanu konkretnego pojazdu na następny.
 
@@ -62,7 +62,13 @@ Domyślnie trainer zapisuje zmiany w `%LOCALAPPDATA%\Backlumen Menu\VCS\settings
 
 **Save trainer settings** wymusza zapis ręczny. **Load settings incl. toggles** wczytuje cały profil. **Reload values and keys** pozostawia bieżące przełączniki, tryb kamery i stację radia.
 
-## Ustawienia i funkcje w 1.0.1
+## Ustawienia i funkcje w 1.0.2
+
+W menu głównym F7 dwukrotnie potwierdź **Offload menu**, żeby wyłączyć trainer do ponownego uruchomienia gry. Oddział zostanie rozwiązany. Zapisz zmiany ustawień przed wyłączeniem.
+
+### Zapis postępu
+
+Poza misją wysiądź z pojazdu, wybierz **Player > Open save menu**, potwierdź dwukrotnie i wybierz slot. Po wczytaniu Vic pojawi się w odblokowanej kryjówce. Trainer sprawdza mechanizm zapisu i dane kryjówki przed otwarciem okna. Jeśli opcja jest niedostępna, użyj zwykłego punktu zapisu w grze.
 
 ### Kamera, minimapa i GPS
 
@@ -90,6 +96,7 @@ W **Miscellaneous > Recruitment & squad** znajdziesz ustawienia oddziału.
 - **Default SMG** uzbraja rekrutów bez broni oraz pasażerów bez własnego SMG. Rekrut zachowuje swój SMG w aucie, nawet gdy pieszo używa karabinu. Domyślnie to **Scorpion**. Możesz też wybrać Uzi, Silenced Ingram lub MP5.
 - **Copy weapon** kopiuje pistolet, strzelbę, SMG, karabin lub snajperkę. Obaj bądźcie pieszo w odległości do 12 m. Zamknij panel, przytrzymaj **PPM** na rekrucie i naciśnij **Shift + G**. Potwierdzenie podaje numer i broń. Vic zachowuje swoją amunicję. Skopiowany SMG ma pierwszeństwo w aucie, pozostałe bronie wracają po wyjściu.
 - **Squad health** pokazuje nad radarem numer rekruta, różowy pasek zdrowia i turkusowy pancerza. Przy 25% zdrowia lub mniej pasek zmienia kolor na czerwony. Otwarcie panelu ukrywa paski.
+- **Squad sprint** - Włącz w Miscellaneous > Recruitment & squad, żeby rekruci sprintowali do auta, do celu i gdy muszą dogonić Vica. Reagują na ostrzał auta przez pasażerów. Przy wrogu w zasięgu ręki mogą zmienić broń na losową broń białą. Do odległych celów wracają do broni palnej.
 - **Recruit in missions** - Pozwala werbować pieszo ulicznych NPC podczas misji. Postacie skryptowe są chronione. Spawn Lance Vance działa także w rozpoznanych misjach bez fabularnego Lance’a, w tym w Vigilante.
 - **Regroup on respawn** sprowadza ocalałych do Vica po śmierci lub zatrzymaniu. Jeśli gra przy odrodzeniu usunie żywego rekruta, trainer spróbuje odtworzyć go przy szpitalu lub komisariacie z tym samym modelem, bronią, zdrowiem i pancerzem.
 - **Drive-by fire rate** zmienia tempo strzałów pasażerów od 10% do 100% co 10 punktów procentowych. Domyślnie 30%. Zapisana wartość ma pierwszeństwo. Ustawienie zapisuje się automatycznie.
@@ -144,11 +151,13 @@ W **Movement** są osobne przełączniki **Super Speed** i **Super Jump**. NumPa
 
 ## Kolor znacznika gracza
 
-Wybierz **Camera & HUD > HUD & radar > Player blip color**. Zmień kolor klawiszami NumPad 4 i 6, żeby strzałka gracza była widoczna na białych obszarach minimapy. Domyślny kolor to pomarańczowy. Trainer zapamięta wybór.
+Wybierz **Camera & HUD > HUD & radar > Player blip color**. Zmień kolor klawiszami NumPad 4 i 6, żeby strzałka gracza była widoczna na białych obszarach minimapy. Domyślny kolor to pomarańczowy. Wybierz **Default game blip**, żeby o kolorze decydowała gra lub inny mod. Trainer zapamięta wybór.
 
 Strzałka gracza pojawia się nad innymi ikonami. **Player blip outline** domyślnie dodaje cienki czarny obrys w obu trybach minimapy. Duża mapa ma własną kolejność rysowania.
 
 ## Graphics
+
+Przed wczytaniem zapisu otwórz **Settings > Graphics > Screen Format** w menu głównym gry. Strzałkami wybierz **Fullscreen Windowed** i zatwierdź klawiszem **Enter**. Okno bez ramek wypełni bieżący monitor. Wybierz natywną rozdzielczość monitora, żeby uniknąć skalowania. Gra zapisuje tryb Windowed, a wtyczka pamięta wybór okna bez ramek w `%LOCALAPPDATA%\Backlumen Menu\VCS\screen-format.txt`. Żeby wrócić, wybierz **Windowed** lub **Fullscreen** i zatwierdź.
 
 W **F7 > Graphics** włącz **Scene effects**. Wyłącz ten przełącznik, żeby porównać obraz z oryginałem bez utraty ustawień. Własne efekty D3D9 inspirowane [SkyGfx-VCS](https://github.com/gta191977649/SkyGfx-VCS) działają na obrazie sceny przed rysowaniem interfejsu. Materiały i odbicia pozostają po stronie gry.
 
@@ -168,7 +177,11 @@ W pojazdach, w tym w radiowozach, nazwy stacji wyświetla gra. Pieszo trainer ko
 
 ![Wybór sterowania radiem](radio.png)
 
-**Radio > Sync stations** - Przenosi wybraną stację między radiem pieszym a kolejnymi pojazdami. W pojazdach służb włącz też Unlock service radio. Pozycja w utworze może się zmienić.
+**Radio > Sync stations** - Przenosi stację między pojazdami. Po wyjściu z auta wyłączone radio piesze pozostaje wyłączone. W pojazdach służb włącz też Unlock service radio. Zsynchronizowane samochody korzystają z zegara stacji.
+
+**Match car volume** ustawia pieszo głośność muzyki z auta. Suwak pokazuje Auto. Po wyłączeniu wraca poprzednia wartość. Opcja działa niezależnie od synchronizacji stacji.
+
+**On-foot radio** włącza muzykę pieszo. Starszy profil zachowuje ostatnią stację, a radio piesze początkowo jest wyłączone. Możesz je też włączyć, wybierając stację pieszo. **On-foot volume** reguluje głośność od 0 do 100% co 5 punktów. Domyślnie to 35%. Każda stacja zaczyna w losowym miejscu po uruchomieniu gry. Gdy wracasz do stacji, słyszysz bieżący fragment audycji. Odtwarzacz gry i zapasowy odtwarzacz MP3 korzystają z tego samego zegara.
 
 **Radio > Mute police chatter** wycisza komunikaty dyspozytora i szum policyjnego radia pieszo i w pojazdach. Syreny, dialogi i stacje muzyczne zachowują swoją głośność. Opcja jest domyślnie wyłączona. Trainer zapamiętuje wybór.
 
@@ -179,7 +192,7 @@ Domyślnie pieszo kółko zmienia broń, a **Alt + kółko** zmienia stację. Mo
 | Wheel mode | Kółko myszy pieszo |
 | --- | --- |
 | Both | Zmiana broni i stacji razem |
-| Lock station | Zmiana broni. Stacja pozostaje zablokowana do zmiany trybu. Stop on-foot radio nadal działa |
+| Lock station | Zmiana broni. Stacja pozostaje zablokowana do zmiany trybu. Wciąż możesz wyłączyć On-foot radio |
 | Lock weapon | Zmiana stacji bez przełączania broni kółkiem |
 | Alt + wheel | Kółko zmienia broń, Alt z kółkiem zmienia stację |
 

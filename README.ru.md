@@ -1,36 +1,37 @@
 **[ENG - English](https://github.com/Backlumen/Backlumen-Menu-VCS/blob/main/README.md)** | **[RU - Русский](https://github.com/Backlumen/Backlumen-Menu-VCS/blob/main/README.ru.md)**
 
-# Backlumen Menu 1.0.1 для GTA VCS
+# Backlumen Menu 1.0.2 для GTA VCS
 
-PC x64 · 20th Anniversary Edition · Одиночная игра · [Релиз](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v1.0.1) · [Все функции](FEATURES_RU.md) · [Отряд и Форт Бакстер](SQUAD_AND_FORT.md#ru)
+PC x64 · 20th Anniversary Edition · Одиночная игра · [Релиз](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v1.0.2) · [Все функции](FEATURES_RU.md) · [Отряд и Форт Бакстер](SQUAD_AND_FORT.md#ru)
 
 <a id="check"></a>
 
 ## Проверьте ZIP до распаковки
 
-Скачайте один архив со [страницы релиза](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v1.0.1). Для обычной игры выберите **Windows x64**. Сборка **Wine Diagnostics** записывает в журнал нажатия клавиш управления меню и работу окна под Wine.
+Скачайте один архив со [страницы релиза](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v1.0.2). Для обычной игры выберите **Windows x64**. Сборка **Wine Diagnostics** записывает в журнал нажатия клавиш управления меню и работу окна под Wine.
 
 | Архив | SHA-256 | VirusTotal |
 | --- | --- | --- |
-| [Windows x64](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.1/Backlumen-Menu-GTA-VCS-1.0.1-PC-x64-EN-RU.zip) | `68733c1cb577aa11623c3fcfec761df48c75ea4deb47326d10a5bf12c75b5484` | [Отчёт](https://www.virustotal.com/gui/file/68733c1cb577aa11623c3fcfec761df48c75ea4deb47326d10a5bf12c75b5484) |
-| [Wine Diagnostics](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.1/Backlumen-Menu-GTA-VCS-1.0.1-PC-x64-EN-RU-Wine-Diagnostics.zip) | `a8b3b448d6a5c3577e0a31693a68427613f6b42be395fbbb9e6f3b75693ba4c4` | [Отчёт](https://www.virustotal.com/gui/file/a8b3b448d6a5c3577e0a31693a68427613f6b42be395fbbb9e6f3b75693ba4c4) |
+| [Windows x64](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.2/Backlumen-Menu-GTA-VCS-1.0.2-PC-x64-EN-RU.zip) | `5781b0086440e11ae34df9d7540ab5ef9b027de0cb10f58d5ca3c3884adb690c` | [0/66](https://www.virustotal.com/gui/file/5781b0086440e11ae34df9d7540ab5ef9b027de0cb10f58d5ca3c3884adb690c) |
+| [Wine Diagnostics](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.2/Backlumen-Menu-GTA-VCS-1.0.2-PC-x64-EN-RU-Wine-Diagnostics.zip) | `d5f481981437495bfacb6c4da93556c339cc44c3f148d937829a7bd9d435031e` | [0/65](https://www.virustotal.com/gui/file/d5f481981437495bfacb6c4da93556c339cc44c3f148d937829a7bd9d435031e) |
 
-> **VirusTotal** - ZIP для Windows 0/61, ZIP для Wine 0/65 на момент публикации. Это результаты проверки архивов. Проверьте распакованные файлы отдельно. Если антивирус блокирует файл, остановите установку.
+> **VirusTotal** - Результаты на момент публикации. Отчёты относятся к ZIP-архивам. Каждый архив больше 3 МБ и содержит несколько файлов, поэтому VirusTotal не выдаёт отдельный результат для каждого файла внутри. Перед установкой проверьте распакованные файлы.
 
 Откройте PowerShell в папке загрузок. Сравните все 64 символа полученной суммы со строкой своего архива в таблице. **Если суммы отличаются, остановите установку и скачайте файл заново.**
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -Path ".\Backlumen-Menu-GTA-VCS-1.0.1-PC-x64-EN-RU*.zip"
+Get-FileHash -Algorithm SHA256 -Path ".\Backlumen-Menu-GTA-VCS-1.0.2-PC-x64-EN-RU*.zip"
 ```
 
-В Linux выполните `sha256sum Backlumen-Menu-GTA-VCS-1.0.1-*.zip`. В [SHA256SUMS.txt](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.1/SHA256SUMS.txt) указаны суммы архивов. Список внутри ZIP относится к распакованным файлам. Отчёты VirusTotal относятся к архивам. Отдельные файлы могут требовать дополнительной проверки.
+В Linux выполните `sha256sum Backlumen-Menu-GTA-VCS-1.0.2-*.zip`. В [SHA256SUMS.txt](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.2/SHA256SUMS.txt) указаны суммы архивов. Список внутри ZIP относится к распакованным файлам. Отчёты VirusTotal относятся к архивам. Отдельные файлы могут требовать дополнительной проверки.
 
-## Что нового в 1.0.1
+## Что нового в 1.0.2
 
-- В **Graphics** включите **Scene effects** и выберите профиль **LSD**. Параметр **LSD pulse** заставляет участки изображения расти и сжиматься, а **LSD neon** добавляет розовые и бирюзовые контуры. Интерфейс остаётся на месте.
-- **Radio > Sync stations** сохраняет станцию при смене транспорта и выходе из машины. В спецтранспорте включите **Unlock service radio**. **Mute police chatter** теперь отключает диспетчера и помехи пешком.
-- **Recruit in missions** позволяет нанимать прохожих во время заданий. Лэнса можно вызвать в распознанных миссиях без его сюжетной роли, в том числе в Vigilante. После ареста **Regroup on respawn** возвращает выживших бойцов к участку.
-- Исправлено поведение клавиши **Alt**, добавлена диагностика задержек. Изменения меню собраны в разделе **Minor menu fixes** в описании релиза.
+- **Open save menu** - Я исправил ошибку, из-за которой после загрузки сохранения через трейнер игра могла начаться с первой миссии. Новые сохранения учитывают сюжетный прогресс. Вик появляется в открытом убежище. Обновление не восстанавливает старые слоты. Перед проверкой сделайте резервную копию сохранений.
+- **Радио** - Я обновил **Sync stations**. При посадке и выходе из машины сохраняются станция и позиция в эфире. Пока вы слушаете другую станцию, передача продолжается. Если радио пешком выключено, при выходе оно останется выключенным. Включите **Match car volume**, чтобы слушать радио пешком с той же громкостью, что и в машине.
+- **Fullscreen Windowed** - Я добавил полноэкранный режим без рамки в меню игры **Settings > Graphics > Screen Format**. Выберите его до загрузки сохранения и нажмите **Enter**.
+- **Отряд** - Я улучшил реакцию бойцов на обстрел машины Вика пассажирами других машин. Вблизи бойцы могут перейти на оружие ближнего боя, а для дальних целей снова достают огнестрельное. Включите **Squad sprint**, чтобы бойцы быстрее догоняли Вика, добегали до цели и садились в машину.
+- **Мелкие исправления меню** - Я уменьшил логотип и сделал его прозрачнее. **Default game blip** оставляет цвет метки игрока на усмотрение игры. Дважды подтвердите **Offload menu**, чтобы отключить трейнер до перезапуска GTA VCS.
 
 ![Три шкалы отряда, маршрут GPS и пассажиры, стреляющие из окон патрульной машины](screenshots/game/squad-drive-by.png)
 
@@ -110,7 +111,7 @@ Get-FileHash -Algorithm SHA256 -Path ".\Backlumen-Menu-GTA-VCS-1.0.1-PC-x64-EN-R
 <a id="gallery"></a>
 
 <details>
-<summary>Меню 1.0.1 в автономном режиме</summary>
+<summary>Меню 1.0.2 в автономном режиме</summary>
 
 | Graphics | Trainer Settings |
 | --- | --- |
@@ -140,7 +141,7 @@ Get-FileHash -Algorithm SHA256 -Path ".\Backlumen-Menu-GTA-VCS-1.0.1-PC-x64-EN-R
 | --- | --- |
 | [![Skins](screenshots/skins.png)](screenshots/skins.png) | [![Radio](screenshots/radio.png)](screenshots/radio.png) |
 
-[Камера и HUD](screenshots/display.png) · [Kill Phil](screenshots/game/kill-phil.png)
+[Отключение меню](screenshots/offload.png) · [Камера и HUD](screenshots/display.png) · [Kill Phil](screenshots/game/kill-phil.png)
 
 </details>
 

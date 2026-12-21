@@ -1,36 +1,37 @@
 **[ENG - English](https://github.com/Backlumen/Backlumen-Menu-VCS/blob/main/README.md)** | **[RU - Русский](https://github.com/Backlumen/Backlumen-Menu-VCS/blob/main/README.ru.md)**
 
-# Backlumen Menu 1.0.1 for GTA VCS
+# Backlumen Menu 1.0.2 for GTA VCS
 
-PC x64 · 20th Anniversary Edition · Single player · [Release notes](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v1.0.1) · [All features](FEATURES_EN.md) · [Squad & Fort Baxter](SQUAD_AND_FORT.md#en)
+PC x64 · 20th Anniversary Edition · Single player · [Release notes](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v1.0.2) · [All features](FEATURES_EN.md) · [Squad & Fort Baxter](SQUAD_AND_FORT.md#en)
 
 <a id="check"></a>
 
 ## Check the ZIP before you extract it
 
-Download one archive from the [official release](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v1.0.1). Use **Windows x64** for normal play. Choose **Wine Diagnostics** to trace input and menu rendering under Wine.
+Download one archive from the [official release](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v1.0.2). Use **Windows x64** for normal play. Choose **Wine Diagnostics** to trace input and menu rendering under Wine.
 
 | Download | SHA-256 | VirusTotal |
 | --- | --- | --- |
-| [Windows x64](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.1/Backlumen-Menu-GTA-VCS-1.0.1-PC-x64-EN-RU.zip) | `68733c1cb577aa11623c3fcfec761df48c75ea4deb47326d10a5bf12c75b5484` | [Report](https://www.virustotal.com/gui/file/68733c1cb577aa11623c3fcfec761df48c75ea4deb47326d10a5bf12c75b5484) |
-| [Wine Diagnostics](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.1/Backlumen-Menu-GTA-VCS-1.0.1-PC-x64-EN-RU-Wine-Diagnostics.zip) | `a8b3b448d6a5c3577e0a31693a68427613f6b42be395fbbb9e6f3b75693ba4c4` | [Report](https://www.virustotal.com/gui/file/a8b3b448d6a5c3577e0a31693a68427613f6b42be395fbbb9e6f3b75693ba4c4) |
+| [Windows x64](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.2/Backlumen-Menu-GTA-VCS-1.0.2-PC-x64-EN-RU.zip) | `5781b0086440e11ae34df9d7540ab5ef9b027de0cb10f58d5ca3c3884adb690c` | [0/66](https://www.virustotal.com/gui/file/5781b0086440e11ae34df9d7540ab5ef9b027de0cb10f58d5ca3c3884adb690c) |
+| [Wine Diagnostics](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.2/Backlumen-Menu-GTA-VCS-1.0.2-PC-x64-EN-RU-Wine-Diagnostics.zip) | `d5f481981437495bfacb6c4da93556c339cc44c3f148d937829a7bd9d435031e` | [0/65](https://www.virustotal.com/gui/file/d5f481981437495bfacb6c4da93556c339cc44c3f148d937829a7bd9d435031e) |
 
-> **VirusTotal** - Windows ZIP 0/61 and Wine ZIP 0/65 at release. These results cover the archives. Scan extracted files separately and stop if your antivirus blocks a file.
+> **VirusTotal** - Results at publication. The reports cover the ZIP archives. Because each archive exceeds 3 MB and contains multiple files, VirusTotal does not provide a separate verdict for every file inside. Scan the extracted files before installing.
 
 Open PowerShell in your download folder. Compare all 64 characters of your ZIP's hash with the matching row above. **If they differ, stop and download a fresh copy.**
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -Path ".\Backlumen-Menu-GTA-VCS-1.0.1-PC-x64-EN-RU*.zip"
+Get-FileHash -Algorithm SHA256 -Path ".\Backlumen-Menu-GTA-VCS-1.0.2-PC-x64-EN-RU*.zip"
 ```
 
-On Linux, run `sha256sum Backlumen-Menu-GTA-VCS-1.0.1-*.zip`. [SHA256SUMS.txt](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.1/SHA256SUMS.txt) covers the downloads. The list inside each ZIP covers the extracted files. VirusTotal reports cover the archives. Individual files may need separate checks.
+On Linux, run `sha256sum Backlumen-Menu-GTA-VCS-1.0.2-*.zip`. [SHA256SUMS.txt](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.2/SHA256SUMS.txt) covers the downloads. The list inside each ZIP covers the extracted files. VirusTotal reports cover the archives. Individual files may need separate checks.
 
-## What's new in 1.0.1
+## What's new in 1.0.2
 
-- In **Graphics**, enable **Scene effects** and choose **LSD**. **LSD pulse** makes parts of the scene grow and shrink. **LSD neon** adds pink and cyan fringes. The HUD stays in place.
-- **Radio > Sync stations** carries your station between cars and walking. Turn on **Unlock service radio** for emergency vehicles. **Mute police chatter** now covers dispatch and static on foot.
-- Enable **Recruit in missions** to hire street NPCs during missions. **Spawn Lance Vance** works in recognised missions without story Lance, including Vigilante. After an arrest, **Regroup on respawn** brings survivors back to the station.
-- Tapping **Alt** no longer requests the Windows menu. Added stall diagnostics. See **Minor menu fixes** in the release notes for the settings changes.
+- **Open save menu** - I fixed a bug that could send you back to the first mission when you loaded a trainer save. New saves keep the story progress and resume at an unlocked safehouse. This update cannot repair an existing slot. Back up your saves before testing.
+- **Radio** - I changed **Sync stations** to carry the station and playback position between walking and driving. Stations keep playing on their own timeline while you tune away. Leaving a car keeps the on-foot radio off if you disabled it. Turn on **Match car volume** to use the car's music level on foot.
+- **Fullscreen Windowed** - I added borderless mode to the game's **Settings > Graphics > Screen Format**. Select it before loading a save and press **Enter**.
+- **Squad** - I improved how recruits respond when a passenger fires at Vic's car. They can switch to a melee weapon against nearby enemies and return to their firearm for distant targets. Enable **Squad sprint** to help them catch up, close on a target or reach your car.
+- **Minor menu fixes** - I made the watermark smaller and more transparent. **Default game blip** leaves the player marker colour to the game. Confirm **Offload menu** twice to disable the trainer until you restart GTA VCS.
 
 ![Three squad bars, a GPS route and passengers leaning out of a police cruiser](screenshots/game/squad-drive-by.png)
 
@@ -110,7 +111,7 @@ Gameplay shots show the 1.0.0 test build. Click a picture for the full image. Th
 <a id="gallery"></a>
 
 <details>
-<summary>Menu previews rendered offline in 1.0.1</summary>
+<summary>Menu previews rendered offline in 1.0.2</summary>
 
 | Graphics | Trainer Settings |
 | --- | --- |
@@ -140,7 +141,7 @@ Gameplay shots show the 1.0.0 test build. Click a picture for the full image. Th
 | --- | --- |
 | [![Skins](screenshots/skins.png)](screenshots/skins.png) | [![Radio](screenshots/radio.png)](screenshots/radio.png) |
 
-[Camera & HUD](screenshots/display.png) · [Kill Phil](screenshots/game/kill-phil.png)
+[Offload menu](screenshots/offload.png) · [Camera & HUD](screenshots/display.png) · [Kill Phil](screenshots/game/kill-phil.png)
 
 </details>
 

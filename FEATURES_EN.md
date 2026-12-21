@@ -1,4 +1,4 @@
-# Backlumen Menu 1.0.1 - GTA VCS - User guide
+# Backlumen Menu 1.0.2 - GTA VCS - User guide
 
 [English](FEATURES_EN.md) / [Русский](FEATURES_RU.md) / [Polski](FEATURES_PL.md) · [Gameplay screenshots](README.md#game) · [Menu gallery](README.md#gallery)
 
@@ -51,7 +51,8 @@ Single player on PC x64. Press **F7** and choose a section. Names match the Engl
 | **Health & armour** | Choose HP (1-9999) or Armour (0-9999), then Set health or Set armour. Health loop restores HP to the chosen floor. No health gain blocks increases instead. Extinguish fire puts out flames. Ignite player and Kill player require confirmation. |
 | **Wanted level** | Wanted level sets stars, Clear wanted level removes them. Change Max Most Wanted Level with 4/6 from 0 to 6, then press 5 to apply it. Keep max stars and Never wanted are mutually exclusive. Set 6 stars now raises the cap when needed. Restore game limit releases the override. Everyone ignores player changes NPC attention. |
 | **Money / Perks** | Set Amount, then Add money or Remove money. Perks provides Never tired, Fast reload, Free healthcare and Free jail for stamina, reload time, hospital and arrest fees. |
-| **God Mode / Visible / Open save menu** | Protect Vic from damage. Visible hides with 4, shows with 6 and toggles with 5. Confirm Open save menu on foot outside missions. Check Diagnostics if the game refuses. |
+| **God Mode / Visible** | Protect Vic from damage. Visible hides with 4, shows with 6 and toggles with 5. |
+| **Open save menu** | On foot outside missions, confirm twice and select a slot. Vic resumes at an unlocked safehouse. The trainer checks the save routine and safehouse data before opening the dialog. If unavailable, use a regular save point. |
 
 <a id="en-4"></a>
 
@@ -142,13 +143,15 @@ Single player on PC x64. Press **F7** and choose a section. Names match the Engl
 | **Camera** | Free Camera moves with movement keys and R/F for pitch. Set Free camera speed, Mouse look and Disable player control. Lock Camera holds a view. Go to free camera teleports to the free or locked camera. Game camera restores the regular view. |
 | **Top Down / Rear chase / Front chase** | Top down height and Dynamic height control the overhead view. Chase distance applies to the front and rear views. |
 | **FOV & mouse** | For Vertical mouse fix and Game mouse Y see Game fixes. Camera FOV shows N/A when unavailable. Override FOV sets FOV degrees. Scale FOV multiplies this or the game's angle by FOV scale (30-200%). Current FOV shows the result limited to 20-130 degrees. Disable both to restore dynamic FOV. |
-| **HUD & radar** | Player blip color defaults to orange for visibility over white areas. Player blip outline adds a thin black edge by default. Minimap style selects Vanilla or Rect Classic. Health & armour bars controls the two strips on Rect Classic. With bars hidden the frame has a uniform color. |
+| **HUD & radar** | Player blip color defaults to orange for visibility over white areas. Select Default game blip to let the game or another mod set the color. Player blip outline adds a thin black edge by default. Minimap style selects Vanilla or Rect Classic. Health & armour bars controls the two strips on Rect Classic. With bars hidden the frame has a uniform color. |
 | **Radar zoom / Radar range** | Leave Radar zoom off for automatic range. Rect Classic goes from 260 on foot to 380 at speed. Enable Radar zoom for a fixed Radar range (40-500). Higher values show more streets. |
 | **GPS route / Clear GPS pin** | Enabled by default on both radars and the pause map. A recognized mission target takes priority and supplies the line color. A manual pin uses bright pink (#FF43AB). On arrival within 12 m the active manual pin clears automatically. Mission markers remain under script control. Clear GPS pin removes the manual pin. Routes follow roads in both directions and may cross story barriers. |
 | **Info displays** | Player stats shows HP, armour, money and stars. Current weapon shows weapon ID and ammo. Current car shows model, health and paint. Speedometer uses km/h. Coordinates includes heading. Time and balloons shows clock and count. Framerate shows script ticks and milliseconds. Only slow frames limits it to below 30 ticks/s. |
 | **Nearby entities** | Show the nearest Vehicles, Pedestrians and Objects. Select individual types and set Range (5-300 m). Turning all types off also hides the list. |
 
 ## Graphics
+
+Before loading a save, open **Settings > Graphics > Screen Format** in the game's main menu. Use the arrows to select **Fullscreen Windowed** and press **Enter**. The borderless window fills the current monitor. Choose the monitor's native resolution to avoid scaling. The game stores Windowed and the plugin remembers the borderless choice in `%LOCALAPPDATA%\Backlumen Menu\VCS\screen-format.txt`. Select **Windowed** or **Fullscreen** and confirm to switch back.
 
 Turn on **Scene effects** in **F7 > Graphics**. Switch it off to compare the original scene without losing your settings. This independent D3D9 pass draws before the HUD. It takes inspiration from [SkyGfx-VCS](https://github.com/gta191977649/SkyGfx-VCS) and works with the game's own materials and reflections.
 
@@ -170,11 +173,13 @@ Vehicles use the game's own station display, including police cars. On foot the 
 
 | Control | How it works |
 | --- | --- |
-| **Sync stations** | Carry the selected station between walking and driving different vehicles. Enable Unlock service radio for emergency vehicles. This syncs the station, not the playback position. |
+| **Sync stations** | Carry stations between vehicles without switching on the radio when you get out. Enable Unlock service radio for emergency vehicles. Synced vehicles follow the station clock. |
+| **Match car volume** | Use the game's music volume on foot. The slider shows Auto. Turn this off to restore your manual level. Station sync is independent. |
+| **On-foot radio / On-foot volume** | Turn walking playback on separately. Older profiles keep the last station and start with playback off. Volume ranges from 0 to 100% and starts at 35%. |
 | **Mute police chatter** | Mutes dispatch calls and radio static on foot and in vehicles. Sirens, dialogue and music keep their normal volume. Off by default. The menu remembers your choice. |
 | **Unlock service radio** | Use the game's station controls or pick a station here in police cars, ambulances, fire trucks and other vehicles that use police dispatch. Taxi radio stays unchanged. Off by default. Saved separately from Mute police chatter. |
 | **On-foot scroll / Wheel mode** | With the menu closed use Alt + wheel for stations and the wheel alone for weapons by default. Both changes both at once. Lock station keeps weapons on the wheel. Lock weapon keeps radio only. Disable On-foot scroll to stop wheel switching. |
-| **Station selection** | Choose Flash FM, V-Rock, Paradise FM, VCPR, Vice City For Lovers, Wave 103, Fresh 105 FM, Radio Espantoso or Emotion 98.3. Stop on-foot radio ends playback. Native uses the game stream. File falls back to local MP3 in Audio via Windows MCI. Cars use the in-game radio and Turn car radio off. A popup shows station changes. |
+| **Station selection** | Choose Flash FM, V-Rock, Paradise FM, VCPR, Vice City For Lovers, Wave 103, Fresh 105 FM, Radio Espantoso or Emotion 98.3. Selecting a station on foot starts playback. Each station starts at a random point when you launch the game. Tune back in to hear the current broadcast. The game stream and local MP3 fallback share the same clock. Cars use the in-game radio and Turn car radio off. A popup shows station changes. |
 
 <a id="en-12"></a>
 
@@ -185,6 +190,7 @@ Vehicles use the game's own station display, including police cars. On foot the 
 | **Fort Baxter / Access** | Choose Game default, Always open, Skin #000 or the combined #000 / #011 rule. Apply to selects Gate + barracks, Gate only or Barracks only. Approach the gate in free roam. Enter barracks on foot and use the save icon. Missions suspend access. Army Fatigues equips #000. Check Current skin and Access status. |
 | **Soldiers** | Follow access uses the access rule. Always friendly and Game default override it. Check Military status. Recruit soldiers through Any faction regardless of attitude. A patrol can transfer command to another soldier. |
 | **Recruitment & squad** | By default, on foot outside missions, Recruit henchman selects the closest eligible recruit. Early recruitment also allows civilians before the gang unlock. Aim to recruit with RMB + Caps Lock while the menu is closed. Mission actors are excluded. Wait for the confirmation popup. Up to three existing allies can join. Dismiss henchman releases the selected member. |
+| **Squad sprint** | Enable this in Miscellaneous > Recruitment & squad to sprint to the car, approach a target or catch up with Vic. Recruits react to drive-by attacks on the car. They can draw a random melee weapon against a nearby enemy and switch back to a firearm for distant targets. |
 | **Recruit in missions** | Hire nearby ambient NPCs during missions. Scripted actors stay protected. Spawn Lance Vance also works in recognised missions without story Lance, including Vigilante. Both characters must be on foot for recruitment. |
 | **Spawn Lance Vance** | On foot in free roam, select **Spawn Lance Vance**. Lance (#137) appears near Vic with 150 HP and 150 armour. He uses one of three slots. Neither Early recruitment nor Any faction is required. Only one Lance can join at a time. When a mission needs Lance, the trainer removes its copy from the squad. You can spawn him again after the mission. To rehire the same dismissed Lance while he is still nearby, aim at him within 12 m and press RMB + Caps Lock. He keeps his current health and armour. |
 | **Lance voice** | Select **OFF** to mute Lance in the car and in combat. The setting saves automatically. With **ON**, volume and stereo position follow Lance. Lance joins in stages so the game can initialize his movement on the first spawn. |
@@ -204,6 +210,8 @@ Vehicles use the game's own station display, including police cars. On foot the 
 
 ## Trainer Settings
 
+In the F7 main menu, confirm **Offload menu** twice to disable the trainer until you restart GTA VCS. This dismisses your squad. Save any settings you want to keep first.
+
 | Control | How it works |
 | --- | --- |
 | **Controls** | Menu & movement keys changes panel, flight, TurboKey, BrakeKey and JumpKey bindings. Arrow keys in menu adds arrow navigation. Move up / down and Select / back show fixed alternatives. Select a binding, press a key, Delete to clear an optional binding or Esc to cancel. Conflicting required keys are rejected. |
@@ -212,5 +220,5 @@ Vehicles use the game's own station display, including police cars. On foot the 
 | **Auto-save / Save trainer settings** | Turning Auto-save off saves that choice. Later changes last for this session until you save manually or turn Auto-save back on. Confirm Reset to defaults twice to save factory settings, including Auto-save ON. Saved cars and locations remain. |
 | **Load settings incl. toggles / Reload values and keys** | Load the full profile or reload only values and bindings while retaining current toggles, camera mode and station. Disable modifiers stops active modifiers. Confirm Reset to defaults to replace current configuration. |
 | **Diagnostics** | Model ID shows model name and loading status. Inspect Player handle, Car handle, Model, Weapon, Magazine size, Remote car, Mission state, Save menu, Mouse delta, Balloons and Engine tick. Save menu reports unavailable, busy, exit car or ready. |
-| **About / GitHub release** | About shows version, platform (`VCS   /   x64`), project origin (Based on RMenu LCS), Signatures and GitHub repository. GitHub release in Main menu opens the latest public release. The local test build may be newer. |
+| **About / GitHub release** | About shows version, platform (`VCS   /   x64`), project origin (Based on RMenu LCS), Signatures and GitHub repository. GitHub release in Backlumen Menu opens the latest public release. The local test build may be newer. |
 | **Profile and logs** | In %LOCALAPPDATA%\Backlumen Menu\VCS, settings.ini stores preferences, teleports.txt stores saved positions and saved-locations.txt stores vehicles. Backlumen.log records startup. Operations.log records actions. Only the diagnostic build adds WineDiagnostics.log for F7, focus, player and drawing checks. Wine support needs separate testing. |
