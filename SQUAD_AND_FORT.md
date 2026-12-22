@@ -1,6 +1,6 @@
 # Shad0w Menu | GTA VCS
 
-**1.0.2** · PC x64 · [Polski](#pl) / [English](#en) / [Русский](#ru)
+[**1.0.3**](https://github.com/Shad0wWorks/Shad0w-Menu-VCS/releases/tag/v1.0.3) · PC x64 · [Polski](#pl) / [English](#en) / [Русский](#ru)
 
 <a id="pl"></a>
 

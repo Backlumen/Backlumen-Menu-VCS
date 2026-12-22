@@ -1,6 +1,6 @@
 **[ENG - English](README.md)** | **[RU - Русский](README.ru.md)**
 
-# Shad0w Menu 1.0.2 for GTA VCS
+# Shad0w Menu 1.0.3 for GTA VCS
 
 PC x64 · 20th Anniversary Edition · Single player · [All features](FEATURES_EN.md) · [Squad & Fort Baxter](SQUAD_AND_FORT.md#en)
 
@@ -10,28 +10,32 @@ PC x64 · 20th Anniversary Edition · Single player · [All features](FEATURES_E
 
 Choose **Windows x64** for normal play. **Wine Diagnostics** adds logging for troubleshooting the panel under Wine.
 
-| Archive | SHA-256 |
-| --- | --- |
-| `Shad0w-Menu-GTA-VCS-1.0.2-PC-x64-EN-RU.zip` | `5ed8992eb8219fc94a5f60b3889cffa511c91026c3d9fd119d8c33a863024c2d` |
-| `Shad0w-Menu-GTA-VCS-1.0.2-PC-x64-EN-RU-Wine-Diagnostics.zip` | `62557fca5206ca9f598d4ce3072c8262d0a67d1c0a0b7f9fe96be26c0e576e4e` |
+**[Download 1.0.3](https://github.com/Shad0wWorks/Shad0w-Menu-VCS/releases/tag/v1.0.3)**
 
-> Scan the extracted files as well. The checksums above apply only to these two archives.
+| ZIP | SHA-256 | VirusTotal |
+| --- | --- | --- |
+| [Windows x64](https://github.com/Shad0wWorks/Shad0w-Menu-VCS/releases/download/v1.0.3/Shad0w-Menu-GTA-VCS-1.0.3-PC-x64-EN-RU.zip) | `3132dfab567f7439363d0038133e64683c0decf4b1afd21cfd206c77b2ff1d7a` | [Report 0/64](https://www.virustotal.com/gui/file/3132dfab567f7439363d0038133e64683c0decf4b1afd21cfd206c77b2ff1d7a) |
+| [Wine Diagnostics](https://github.com/Shad0wWorks/Shad0w-Menu-VCS/releases/download/v1.0.3/Shad0w-Menu-GTA-VCS-1.0.3-PC-x64-EN-RU-Wine-Diagnostics.zip) | `1d10af8ce6327d9e0b686452d11ed429bbf8717e005a6550367c2d61a39ed0ab` | [Report 0/68](https://www.virustotal.com/gui/file/1d10af8ce6327d9e0b686452d11ed429bbf8717e005a6550367c2d61a39ed0ab) |
+
+> These reports cover the ZIP archives. Scan the extracted files separately.
 
 Open PowerShell in your download folder. Compare all 64 characters of your ZIP's hash with the matching row above. **If they differ, stop and download a fresh copy.**
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -Path ".\Shad0w-Menu-GTA-VCS-1.0.2-PC-x64-EN-RU*.zip"
+Get-FileHash -Algorithm SHA256 -Path ".\Shad0w-Menu-GTA-VCS-1.0.3-PC-x64-EN-RU*.zip"
 ```
 
-On Linux, run `sha256sum Shad0w-Menu-GTA-VCS-1.0.2-*.zip`. The `SHA256SUMS.txt` inside each ZIP covers the extracted files.
+On Linux, run `sha256sum Shad0w-Menu-GTA-VCS-1.0.3-*.zip`. The `SHA256SUMS.txt` inside each ZIP covers the extracted files.
 
-## What's new in 1.0.2
+## What's new in 1.0.3
 
-- **Open save menu** - I fixed a bug that could send you back to the first mission when you loaded a trainer save. New saves keep the story progress and resume at an unlocked safehouse. This update cannot repair an existing slot. Back up your saves before testing.
-- **Radio** - I changed **Sync stations** to carry the station and playback position between walking and driving. Stations keep playing on their own timeline while you tune away. Leaving a car keeps the on-foot radio off if you disabled it. Turn on **Match car volume** to use the car's music level on foot.
-- **Fullscreen Windowed** - I added borderless mode to the game's **Settings > Graphics > Screen Format**. Select it before loading a save and press **Enter**.
-- **Squad** - I improved how recruits respond when a passenger fires at Vic's car. They can switch to a melee weapon against nearby enemies and return to their firearm for distant targets. Enable **Squad sprint** to help them catch up, close on a target or reach your car.
-- **Minor menu fixes** - I made the watermark smaller and more transparent. **Default game blip** leaves the player marker colour to the game. Confirm **Offload menu** twice to disable the trainer until you restart GTA VCS.
+I renamed the trainer **Shad0w Menu** and moved squad controls under **Miscellaneous > Shad0w Bot**. You can open the latest GitHub release from the main menu and the repository from About.
+
+Open **F7 > Trainer Settings > Game fixes**. All 11 fixes start **ON** in new profiles. Existing choices are preserved. Turn off individual fixes that overlap with another patch, or use **All game fixes**. **Mixed** means only some are enabled. If **Auto-save** is off, select **Save trainer settings**. Restart GTA VCS to apply the changes. **Vertical mouse fix** also changes immediately in **FOV & mouse**.
+
+Keep **Land Mine** on unless another patch handles placement. The original game can crash when you use a mine. Turning off **Minimap arrow** also disables its outline. **Police helicopter** includes the pursuit model, paint and searchlight controls. Save protection stays active.
+
+[![Game fixes](screenshots/fixes.png)](screenshots/fixes.png)
 
 | Shad0w Menu | Shad0w Bot |
 | --- | --- |
@@ -103,7 +107,7 @@ Gameplay shots show the 1.0.0 test build. Click a picture for the full image. Th
 <a id="gallery"></a>
 
 <details>
-<summary>Menu previews rendered offline in 1.0.2</summary>
+<summary>Menu previews rendered offline in 1.0.3</summary>
 
 | Graphics | Trainer Settings |
 | --- | --- |

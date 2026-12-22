@@ -1,6 +1,6 @@
 **[ENG - English](README.md)** | **[RU - Русский](README.ru.md)**
 
-# Shad0w Menu 1.0.2 для GTA VCS
+# Shad0w Menu 1.0.3 для GTA VCS
 
 PC x64 · 20th Anniversary Edition · Одиночная игра · [Все функции](FEATURES_RU.md) · [Отряд и Форт Бакстер](SQUAD_AND_FORT.md#ru)
 
@@ -10,28 +10,32 @@ PC x64 · 20th Anniversary Edition · Одиночная игра · [Все ф�
 
 Для обычной игры выберите **Windows x64**. **Wine Diagnostics** добавляет журнал для диагностики проблем с меню в Wine.
 
-| Архив | SHA-256 |
-| --- | --- |
-| `Shad0w-Menu-GTA-VCS-1.0.2-PC-x64-EN-RU.zip` | `5ed8992eb8219fc94a5f60b3889cffa511c91026c3d9fd119d8c33a863024c2d` |
-| `Shad0w-Menu-GTA-VCS-1.0.2-PC-x64-EN-RU-Wine-Diagnostics.zip` | `62557fca5206ca9f598d4ce3072c8262d0a67d1c0a0b7f9fe96be26c0e576e4e` |
+**[Скачать 1.0.3](https://github.com/Shad0wWorks/Shad0w-Menu-VCS/releases/tag/v1.0.3)**
 
-> Проверьте также распакованные файлы антивирусом. Суммы выше относятся только к этим двум архивам.
+| ZIP | SHA-256 | VirusTotal |
+| --- | --- | --- |
+| [Windows x64](https://github.com/Shad0wWorks/Shad0w-Menu-VCS/releases/download/v1.0.3/Shad0w-Menu-GTA-VCS-1.0.3-PC-x64-EN-RU.zip) | `3132dfab567f7439363d0038133e64683c0decf4b1afd21cfd206c77b2ff1d7a` | [Отчёт 0/64](https://www.virustotal.com/gui/file/3132dfab567f7439363d0038133e64683c0decf4b1afd21cfd206c77b2ff1d7a) |
+| [Wine Diagnostics](https://github.com/Shad0wWorks/Shad0w-Menu-VCS/releases/download/v1.0.3/Shad0w-Menu-GTA-VCS-1.0.3-PC-x64-EN-RU-Wine-Diagnostics.zip) | `1d10af8ce6327d9e0b686452d11ed429bbf8717e005a6550367c2d61a39ed0ab` | [Отчёт 0/68](https://www.virustotal.com/gui/file/1d10af8ce6327d9e0b686452d11ed429bbf8717e005a6550367c2d61a39ed0ab) |
+
+> Отчёты относятся к ZIP целиком. Проверьте распакованные файлы отдельно.
 
 Откройте PowerShell в папке загрузок. Сравните все 64 символа полученной суммы со строкой своего архива в таблице. **Если суммы отличаются, остановите установку и скачайте файл заново.**
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -Path ".\Shad0w-Menu-GTA-VCS-1.0.2-PC-x64-EN-RU*.zip"
+Get-FileHash -Algorithm SHA256 -Path ".\Shad0w-Menu-GTA-VCS-1.0.3-PC-x64-EN-RU*.zip"
 ```
 
-В Linux выполните `sha256sum Shad0w-Menu-GTA-VCS-1.0.2-*.zip`. Список `SHA256SUMS.txt` внутри архива относится к распакованным файлам.
+В Linux выполните `sha256sum Shad0w-Menu-GTA-VCS-1.0.3-*.zip`. Список `SHA256SUMS.txt` внутри архива относится к распакованным файлам.
 
-## Что нового в 1.0.2
+## Что нового в 1.0.3
 
-- **Open save menu** - Я исправил ошибку, из-за которой после загрузки сохранения через трейнер игра могла начаться с первой миссии. Новые сохранения учитывают сюжетный прогресс. Вик появляется в открытом убежище. Обновление не восстанавливает старые слоты. Перед проверкой сделайте резервную копию сохранений.
-- **Радио** - Я обновил **Sync stations**. При посадке и выходе из машины сохраняются станция и позиция в эфире. Пока вы слушаете другую станцию, передача продолжается. Если радио пешком выключено, при выходе оно останется выключенным. Включите **Match car volume**, чтобы слушать радио пешком с той же громкостью, что и в машине.
-- **Fullscreen Windowed** - Я добавил полноэкранный режим без рамки в меню игры **Settings > Graphics > Screen Format**. Выберите его до загрузки сохранения и нажмите **Enter**.
-- **Отряд** - Я улучшил реакцию бойцов на обстрел машины Вика пассажирами других машин. Вблизи бойцы могут перейти на оружие ближнего боя, а для дальних целей снова достают огнестрельное. Включите **Squad sprint**, чтобы бойцы быстрее догоняли Вика, добегали до цели и садились в машину.
-- **Мелкие исправления меню** - Я уменьшил логотип и сделал его прозрачнее. **Default game blip** оставляет цвет метки игрока на усмотрение игры. Дважды подтвердите **Offload menu**, чтобы отключить трейнер до перезапуска GTA VCS.
+Теперь трейнер называется **Shad0w Menu**, а управление отрядом находится в **Miscellaneous > Shad0w Bot**. Я добавил ссылки на GitHub в главное меню и раздел About.
+
+Откройте **F7 > Trainer Settings > Game fixes**. В новом профиле все 11 исправлений включены. Сохранённые настройки остаются в силе. Отключите отдельные исправления, если их уже вносит другой патч, или выберите **All game fixes**. **Mixed** означает, что включена только часть исправлений. Если **Auto-save** выключен, выберите **Save trainer settings**. Перезапустите GTA VCS. Чувствительность **Vertical mouse fix** меняется сразу и доступна также в **FOV & mouse**.
+
+Оставьте **Land Mine** включённым, если другой патч не исправляет установку мин. Иначе игра может вылететь. Вместе с **Minimap arrow** отключается обводка. **Police helicopter** включает замену модели, окраску и управление прожектором. Защита сохранений остаётся активной.
+
+[![Game fixes](screenshots/fixes.png)](screenshots/fixes.png)
 
 | Shad0w Menu | Shad0w Bot |
 | --- | --- |
@@ -103,7 +107,7 @@ Get-FileHash -Algorithm SHA256 -Path ".\Shad0w-Menu-GTA-VCS-1.0.2-PC-x64-EN-RU*.
 <a id="gallery"></a>
 
 <details>
-<summary>Меню 1.0.2 в автономном режиме</summary>
+<summary>Меню 1.0.3 в автономном режиме</summary>
 
 | Graphics | Trainer Settings |
 | --- | --- |

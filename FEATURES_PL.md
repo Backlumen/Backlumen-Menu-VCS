@@ -1,4 +1,4 @@
-# Shad0w Menu 1.0.2 dla GTA VCS - poradnik
+# Shad0w Menu 1.0.3 dla GTA VCS - poradnik
 
 Wydanie PC x64 do gry jednoosobowej. Panel jest po angielsku. Kompilację i wzorce sprawdzono offline. Ładowanie ASI i rozgrywka wymagają testu w grze.
 
@@ -54,7 +54,7 @@ Aby odinstalować, po zamknięciu gry usuń wyłącznie dodany Shad0wVCS.asi. Us
 | Strzałki góra / dół, lewo / prawo | Wysokość i obrót |
 | Środkowy przycisk myszy | Wyrównanie nachylenia Airbreak |
 
-Włącz Num Lock. N8 oznacza 8 na klawiaturze numerycznej. Stopka pokazuje aktualne przypisania, a poniżej stałe skróty. **Trainer Settings > About** pokazuje nazwę i wersję wtyczki. W **Player > Visible** klawisz 4 ukrywa gracza, 6 pokazuje, a 5 przełącza.
+Włącz Num Lock. N8 oznacza 8 na klawiaturze numerycznej. Stopka pokazuje aktualne przypisania, a poniżej stałe skróty. **GitHub release** w menu głównym otwiera najnowsze wydanie. **Trainer Settings > About** pokazuje wersję i zawiera link **GitHub repository** do dokumentacji Shad0wWorks. W **Player > Visible** klawisz 4 ukrywa gracza, 6 pokazuje, a 5 przełącza.
 
 Domyślnie trainer zapisuje zmiany w `%LOCALAPPDATA%\Shad0w Menu\VCS\settings.ini`. Wyłączenie **Trainer Settings > Auto-save** zapisuje ten wybór. Kolejne zmiany obowiązują tylko w tej sesji, dopóki nie wybierzesz **Save trainer settings** albo ponownie nie włączysz autozapisu. Przy starcie wracają również modyfikatory ze starszych profili z `RestoreMods=0`. Trainer nie powtarza jednorazowych akcji ani nie przenosi stanu konkretnego pojazdu na następny.
 
@@ -62,7 +62,11 @@ Domyślnie trainer zapisuje zmiany w `%LOCALAPPDATA%\Shad0w Menu\VCS\settings.in
 
 **Save trainer settings** wymusza zapis ręczny. **Load settings incl. toggles** wczytuje cały profil. **Reload values and keys** pozostawia bieżące przełączniki, tryb kamery i stację radia.
 
-## Ustawienia i funkcje w 1.0.2
+## Ustawienia i funkcje w 1.0.3
+
+W **F7 > Trainer Settings > Game fixes** znajdziesz 11 poprawek. W nowym profilu wszystkie są włączone. Zachowuję wcześniejsze ustawienia. Jeśli inny patch naprawia tę samą rzecz, wyłącz wybraną poprawkę lub użyj **All game fixes**. **Mixed** oznacza, że tylko część poprawek jest włączona. Przy wyłączonym **Auto-save** wybierz **Save trainer settings**. Uruchom GTA VCS ponownie. **Vertical mouse fix** działa od razu i jest też w **FOV & mouse**.
+
+Zostaw **Land Mine** włączone, jeśli inny patch nie naprawia stawiania min. Bez poprawki gra może się zamknąć. Wyłączenie **Minimap arrow** wyłącza też obrys. **Police helicopter** obejmuje model pościgowy, malowanie i sterowanie reflektorem. Ochrona zapisów pozostaje aktywna.
 
 W menu głównym F7 dwukrotnie potwierdź **Offload menu**, żeby wyłączyć trainer do ponownego uruchomienia gry. Oddział zostanie rozwiązany. Zapisz zmiany ustawień przed wyłączeniem.
 

@@ -1,4 +1,4 @@
-# Shad0w Menu 1.0.2 - GTA VCS - User guide
+# Shad0w Menu 1.0.3 - GTA VCS - User guide
 
 [English](FEATURES_EN.md) / [Русский](FEATURES_RU.md) / [Polski](FEATURES_PL.md) · [Gameplay screenshots](README.md#game) · [Menu gallery](README.md#gallery)
 
@@ -16,12 +16,16 @@ Single player on PC x64. Press **F7** and choose a section. Names match the Engl
 
 ## Game fixes
 
+Open **F7 > Trainer Settings > Game fixes**. All 11 fixes start **ON** in new profiles. Existing choices are preserved. Turn off individual fixes that overlap with another patch, or use **All game fixes**. **Mixed** means only some are enabled. If **Auto-save** is off, select **Save trainer settings**. Restart GTA VCS to apply the changes. **Vertical mouse fix** also changes immediately in **FOV & mouse**.
+
+Keep **Land Mine** on unless another patch handles placement. The original game can crash when you use a mine. Turning off **Minimap arrow** also disables its outline. **Police helicopter** includes the pursuit model, paint and searchlight controls. Save protection stays active.
+
 | Control | How it works |
 | --- | --- |
 | **Vic's dialogue** | In free roam and Vigilante, after 20 seconds of silence the trainer retries eligible voice events through the game's own selector. After 35 seconds, hitting an opponent can request a combat line. The game still decides when a line plays. |
 | **Kill Phil (REN_C3)** | The blue Phil meter lost 0.25 points per script loop even without a hit. Faster updates shortened the rescue window. The patch scales the drain to 7.5 points per game second, using 30 updates per second as the reference. The meter still runs down. Real damage and the mission failure rules still apply. The patch checks the mission and instruction bytes in memory and skips Part 2. It leaves main.scm intact. |
 | **Crosshair** | Shots could land above or below the aiming dot. The automatic vertical correction follows field of view, aspect ratio and HUD scale. Weapon spread can still affect impacts. Check impact marks on a wall. |
-| **Vertical mouse fix** | If looking up and down is too fast, open Camera & HUD > FOV & mouse and enable this option. Game mouse Y starts at 63%. Use 100% for normal input. This optional correction affects the regular game camera only. |
+| **Vertical mouse fix** | Adjust vertical sensitivity in Camera & HUD > FOV & mouse. Game mouse Y starts at 63%. Use 100% for normal input. This optional correction affects the regular game camera only. |
 | **Alt + Tab** | When the game loses focus, the cursor guard blocks attempts by the game to move the pointer into a corner or back to the game window. It releases control on focus changes. |
 | **Minimap arrow** | Other icons could cover the player. The minimap draws the arrow last. Its outline and color are separate preferences. The pause map keeps its own icon order. |
 | **Land Mine** | The original attack could crash during animation lookup. The guard intercepts placement before that step. It applies even with map supplies off. An explosion is attributed to Vic while his original actor handle is valid. The game decides kills and wanted stars. |
@@ -220,5 +224,5 @@ In the F7 main menu, confirm **Offload menu** twice to disable the trainer until
 | **Auto-save / Save trainer settings** | Turning Auto-save off saves that choice. Later changes last for this session until you save manually or turn Auto-save back on. Confirm Reset to defaults twice to save factory settings, including Auto-save ON. Saved cars and locations remain. |
 | **Load settings incl. toggles / Reload values and keys** | Load the full profile or reload only values and bindings while retaining current toggles, camera mode and station. Disable modifiers stops active modifiers. Confirm Reset to defaults to replace current configuration. |
 | **Diagnostics** | Model ID shows model name and loading status. Inspect Player handle, Car handle, Model, Weapon, Magazine size, Remote car, Mission state, Save menu, Mouse delta, Balloons and Engine tick. Save menu reports unavailable, busy, exit car or ready. |
-| **About** | Check the Shad0w Menu version, platform, project origin and signature status. |
+| **About** | Check the Shad0w Menu version, platform, project origin and signature status. **GitHub repository** opens the Shad0wWorks project. **GitHub release** on the main menu opens the latest release. |
 | **Profile and logs** | In %LOCALAPPDATA%\Shad0w Menu\VCS, settings.ini stores preferences, teleports.txt stores saved positions and saved-locations.txt stores vehicles. Shad0w.log records startup. Operations.log records actions. Only the diagnostic build adds WineDiagnostics.log for F7, focus, player and drawing checks. Wine support needs separate testing. |
