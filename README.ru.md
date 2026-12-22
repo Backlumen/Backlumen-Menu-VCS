@@ -1,29 +1,29 @@
-**[ENG - English](https://github.com/Backlumen/Backlumen-Menu-VCS/blob/main/README.md)** | **[RU - Русский](https://github.com/Backlumen/Backlumen-Menu-VCS/blob/main/README.ru.md)**
+**[ENG - English](README.md)** | **[RU - Русский](README.ru.md)**
 
-# Backlumen Menu 1.0.2 для GTA VCS
+# Shad0w Menu 1.0.2 для GTA VCS
 
-PC x64 · 20th Anniversary Edition · Одиночная игра · [Релиз](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v1.0.2) · [Все функции](FEATURES_RU.md) · [Отряд и Форт Бакстер](SQUAD_AND_FORT.md#ru)
+PC x64 · 20th Anniversary Edition · Одиночная игра · [Все функции](FEATURES_RU.md) · [Отряд и Форт Бакстер](SQUAD_AND_FORT.md#ru)
 
 <a id="check"></a>
 
 ## Проверьте ZIP до распаковки
 
-Скачайте один архив со [страницы релиза](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v1.0.2). Для обычной игры выберите **Windows x64**. Сборка **Wine Diagnostics** записывает в журнал нажатия клавиш управления меню и работу окна под Wine.
+Для обычной игры выберите **Windows x64**. **Wine Diagnostics** добавляет журнал для диагностики проблем с меню в Wine.
 
-| Архив | SHA-256 | VirusTotal |
-| --- | --- | --- |
-| [Windows x64](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.2/Backlumen-Menu-GTA-VCS-1.0.2-PC-x64-EN-RU.zip) | `5781b0086440e11ae34df9d7540ab5ef9b027de0cb10f58d5ca3c3884adb690c` | [0/66](https://www.virustotal.com/gui/file/5781b0086440e11ae34df9d7540ab5ef9b027de0cb10f58d5ca3c3884adb690c) |
-| [Wine Diagnostics](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.2/Backlumen-Menu-GTA-VCS-1.0.2-PC-x64-EN-RU-Wine-Diagnostics.zip) | `d5f481981437495bfacb6c4da93556c339cc44c3f148d937829a7bd9d435031e` | [0/65](https://www.virustotal.com/gui/file/d5f481981437495bfacb6c4da93556c339cc44c3f148d937829a7bd9d435031e) |
+| Архив | SHA-256 |
+| --- | --- |
+| `Shad0w-Menu-GTA-VCS-1.0.2-PC-x64-EN-RU.zip` | `5ed8992eb8219fc94a5f60b3889cffa511c91026c3d9fd119d8c33a863024c2d` |
+| `Shad0w-Menu-GTA-VCS-1.0.2-PC-x64-EN-RU-Wine-Diagnostics.zip` | `62557fca5206ca9f598d4ce3072c8262d0a67d1c0a0b7f9fe96be26c0e576e4e` |
 
-> **VirusTotal** - Результаты на момент публикации. Отчёты относятся к ZIP-архивам. Каждый архив больше 3 МБ и содержит несколько файлов, поэтому VirusTotal не выдаёт отдельный результат для каждого файла внутри. Перед установкой проверьте распакованные файлы.
+> Проверьте также распакованные файлы антивирусом. Суммы выше относятся только к этим двум архивам.
 
 Откройте PowerShell в папке загрузок. Сравните все 64 символа полученной суммы со строкой своего архива в таблице. **Если суммы отличаются, остановите установку и скачайте файл заново.**
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -Path ".\Backlumen-Menu-GTA-VCS-1.0.2-PC-x64-EN-RU*.zip"
+Get-FileHash -Algorithm SHA256 -Path ".\Shad0w-Menu-GTA-VCS-1.0.2-PC-x64-EN-RU*.zip"
 ```
 
-В Linux выполните `sha256sum Backlumen-Menu-GTA-VCS-1.0.2-*.zip`. В [SHA256SUMS.txt](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.2/SHA256SUMS.txt) указаны суммы архивов. Список внутри ZIP относится к распакованным файлам. Отчёты VirusTotal относятся к архивам. Отдельные файлы могут требовать дополнительной проверки.
+В Linux выполните `sha256sum Shad0w-Menu-GTA-VCS-1.0.2-*.zip`. Список `SHA256SUMS.txt` внутри архива относится к распакованным файлам.
 
 ## Что нового в 1.0.2
 
@@ -33,11 +33,13 @@ Get-FileHash -Algorithm SHA256 -Path ".\Backlumen-Menu-GTA-VCS-1.0.2-PC-x64-EN-R
 - **Отряд** - Я улучшил реакцию бойцов на обстрел машины Вика пассажирами других машин. Вблизи бойцы могут перейти на оружие ближнего боя, а для дальних целей снова достают огнестрельное. Включите **Squad sprint**, чтобы бойцы быстрее догоняли Вика, добегали до цели и садились в машину.
 - **Мелкие исправления меню** - Я уменьшил логотип и сделал его прозрачнее. **Default game blip** оставляет цвет метки игрока на усмотрение игры. Дважды подтвердите **Offload menu**, чтобы отключить трейнер до перезапуска GTA VCS.
 
-![Три шкалы отряда, маршрут GPS и пассажиры, стреляющие из окон патрульной машины](screenshots/game/squad-drive-by.png)
+| Shad0w Menu | Shad0w Bot |
+| --- | --- |
+| [![Shad0w Menu](screenshots/main.png)](screenshots/main.png) | [![Shad0w Bot](screenshots/squad.png)](screenshots/squad.png) |
 
-## Первый патруль
+## Shad0w Bot - первый патруль
 
-Выйдите из машины вне миссии и откройте **F7 > Miscellaneous > Recruitment & squad**. Включите **Early recruitment**, чтобы набирать людей до сюжетной разблокировки, или **Any faction**, чтобы принимать полицейских, военных и членов других банд. Закройте меню, подойдите к персонажу на расстояние до 12 м, прицельтесь и нажмите **ПКМ + Caps Lock**. Появится подтверждение. Три шкалы над радаром показывают здоровье и броню бойцов.
+Выйдите из машины вне миссии и откройте **F7 > Miscellaneous > Shad0w Bot**. Включите **Early recruitment**, чтобы набирать людей до сюжетной разблокировки, или **Any faction**, чтобы принимать полицейских, военных и членов других банд. Закройте меню, подойдите к персонажу на расстояние до 12 м, прицельтесь и нажмите **ПКМ + Caps Lock**. Появится подтверждение. Три шкалы над радаром показывают здоровье и броню бойцов.
 
 | Действие | Как пользоваться |
 | --- | --- |
@@ -62,10 +64,12 @@ Get-FileHash -Algorithm SHA256 -Path ".\Backlumen-Menu-GTA-VCS-1.0.2-PC-x64-EN-R
 
 ## Установка и обновление
 
-1. Закройте игру, сделайте копию сохранений и распакуйте проверенный ZIP в отдельную папку. Перетащите `gta_vcs.exe` на `BacklumenCheck.exe`. Продолжайте только после сообщения **Signatures matched**.
-2. Скопируйте `scripts/BacklumenVCS.asi` в папку `scripts` игры. При обновлении сохраните копию старого ASI за пределами игры и замените только плагин. Оставьте загрузчик и настройки.
+1. Закройте игру, сделайте копию сохранений и распакуйте проверенный ZIP в отдельную папку. Перетащите `gta_vcs.exe` на `Shad0wCheck.exe`. Продолжайте только после сообщения **Signatures matched**.
+2. Перенесите предыдущую версию трейнера за пределы папки игры, даже если у неё другое имя. Скопируйте `scripts/Shad0wVCS.asi` в папку `scripts` игры.
 3. При первой установке без загрузчика поместите `Loader/dinput8.dll` рядом с `gta_vcs.exe`. Не перезаписывайте существующую DLL. Устанавливайте только одну сборку. См. [инструкцию для Wine](WINE_DIAGNOSTICS.md).
 4. Загрузите сохранение. Когда сможете двигаться, нажмите **F7**. **F3** открывает поиск в меню. **F6** переключает Airbreak. Управление полётом через **WASD + мышь**.
+
+Чтобы оставить настройки, закройте игру и скопируйте `settings.ini`, `teleports.txt`, `saved-locations.txt` и `screen-format.txt` из старого профиля VCS в `%LOCALAPPDATA%\Shad0w Menu\VCS`. Не заменяйте новые файлы.
 
 | Действие | NumPad | Другие клавиши |
 | --- | --- | --- |
@@ -79,24 +83,12 @@ Get-FileHash -Algorithm SHA256 -Path ".\Backlumen-Menu-GTA-VCS-1.0.2-PC-x64-EN-R
 
 Кадры из игры сняты в тестовой версии 1.0.0. Нажмите на снимок, чтобы открыть его в полном размере. Меню показано в версии релиза.
 
-| Отряд и здоровье бойцов | Vigilante на VCPD Cheetah |
+| Fort Baxter | Kill Phil |
 | --- | --- |
-| [![Отряд и здоровье бойцов](screenshots/game/squad-on-foot.png)](screenshots/game/squad-on-foot.png) | [![Vigilante на VCPD Cheetah](screenshots/game/vcpd-cheetah.jpg)](screenshots/game/vcpd-cheetah.jpg) |
+| [![Fort Baxter](screenshots/game/fort-baxter.png)](screenshots/game/fort-baxter.png) | [![Kill Phil](screenshots/game/kill-phil.png)](screenshots/game/kill-phil.png) |
 
 <details>
-<summary>Ещё 10 снимков из игры</summary>
-
-| Стрельба по мотоциклам | Погоня под дождём |
-| --- | --- |
-| [![Стрельба по мотоциклам](screenshots/game/vigilante.png)](screenshots/game/vigilante.png) | [![Погоня под дождём](screenshots/game/vigilante-rain.png)](screenshots/game/vigilante-rain.png) |
-
-| Золотой полицейский Maverick | Форт Бакстер |
-| --- | --- |
-| [![Золотой полицейский Maverick](screenshots/game/maverick.png)](screenshots/game/maverick.png) | [![Форт Бакстер](screenshots/game/fort-baxter.png)](screenshots/game/fort-baxter.png) |
-
-| Подбор мин | Прицел при установке мины |
-| --- | --- |
-| [![Подбор мин](screenshots/game/mine-pickup.png)](screenshots/game/mine-pickup.png) | [![Прицел при установке мины](screenshots/game/mine-aim.png)](screenshots/game/mine-aim.png) |
+<summary>Ещё 4 снимка из игры</summary>
 
 | Маршрут к своей метке | Airbreak над портом |
 | --- | --- |
@@ -117,9 +109,9 @@ Get-FileHash -Algorithm SHA256 -Path ".\Backlumen-Menu-GTA-VCS-1.0.2-PC-x64-EN-R
 | --- | --- |
 | [![Graphics](screenshots/graphics.png)](screenshots/graphics.png) | [![Trainer Settings](screenshots/settings.png)](screenshots/settings.png) |
 
-| Main menu | Recruitment & squad |
+| Main menu | Shad0w Bot |
 | --- | --- |
-| [![Main menu](screenshots/main.png)](screenshots/main.png) | [![Recruitment & squad](screenshots/squad.png)](screenshots/squad.png) |
+| [![Main menu](screenshots/main.png)](screenshots/main.png) | [![Shad0w Bot](screenshots/squad.png)](screenshots/squad.png) |
 
 | Fort Baxter | Miscellaneous |
 | --- | --- |
@@ -149,12 +141,12 @@ Get-FileHash -Algorithm SHA256 -Path ".\Backlumen-Menu-GTA-VCS-1.0.2-PC-x64-EN-R
 
 Если F7 ничего не делает, переключите GTA VCS в **оконный режим**, загрузите сохранение, активируйте окно игры и нажмите F7, когда сможете управлять персонажем. Если меню открывается, но клавиши навигации не работают, проверьте **Num Lock**.
 
-Откройте свежие записи запуска в `%LOCALAPPDATA%\Backlumen Menu\VCS\Backlumen.log`. В Wine ищите журнал **в том же префиксе, в котором запускается игра**, по пути `drive_c/users/<user>/AppData/Local/Backlumen Menu/VCS/`.
+Откройте свежие записи запуска в `%LOCALAPPDATA%\Shad0w Menu\VCS\Shad0w.log`. В Wine ищите журнал **в том же префиксе, в котором запускается игра**, по пути `drive_c/users/<user>/AppData/Local/Shad0w Menu/VCS/`.
 
 | Что вы видите | Что проверить |
 | --- | --- |
-| В Backlumen.log нет свежих записей, а в журнале Wine нет ASI | Проверьте, что прилагаемый x64-файл `dinput8.dll` находится рядом с `gta_vcs.exe`, а `BacklumenVCS.asi` лежит в папке `scripts` игры. Если загрузчик ASI уже установлен, проверьте его настройки перед добавлением второго загрузчика. |
-| `Rejected` или `Script tick installation failed` | Запустите `BacklumenCheck.exe` для того же `gta_vcs.exe`, который вы используете для запуска игры. В сообщении об ошибке приведите точную строку из журнала. |
+| В Shad0w.log нет свежих записей, а в журнале Wine нет ASI | Проверьте, что прилагаемый x64-файл `dinput8.dll` находится рядом с `gta_vcs.exe`, а `Shad0wVCS.asi` лежит в папке `scripts` игры. Если загрузчик ASI уже установлен, проверьте его настройки перед добавлением второго загрузчика. |
+| `Rejected` или `Script tick installation failed` | Запустите `Shad0wCheck.exe` для того же `gta_vcs.exe`, который вы используете для запуска игры. В сообщении об ошибке приведите точную строку из журнала. |
 | `Ready. Waiting for player.`, но F7 ничего не показывает | Плагин запустился. Повторите проверку в активном окне игры в оконном режиме. Если под Wine меню по-прежнему не видно, укажите версию Wine или Proton, тип сеанса (X11 или Wayland) и режим окна. |
 | Красный шар не появился после телепорта | Включите Airbreak и оставайтесь рядом с точкой, пока трейнер ждёт появления шара. Проверьте сообщение на экране. Для шаров 53 и 54 сначала войдите в Vice Point Mall. |
 
@@ -164,12 +156,12 @@ Get-FileHash -Algorithm SHA256 -Path ".\Backlumen-Menu-GTA-VCS-1.0.2-PC-x64-EN-R
 
 ```bash
 WINEDLLOVERRIDES='dinput8=n,b' WINEDEBUG=+loaddll \
-  wine ./gta_vcs.exe > backlumen-wine.log 2>&1
-grep -Ei 'dinput8|BacklumenVCS\.asi' backlumen-wine.log
+  wine ./gta_vcs.exe > shad0w-wine.log 2>&1
+grep -Ei 'dinput8|Shad0wVCS\.asi' shad0w-wine.log
 ```
 
 `dinput8=n,b` задаёт приоритет прилагаемой DLL. Если в лаунчере уже настроены другие переопределения DLL, сохраните их. См. [руководство Wine](https://man.archlinux.org/man/wine.1.en).
 
 ### Как сообщить об ошибке
 
-[Создайте задачу на GitHub](https://github.com/Backlumen/Backlumen-Menu-VCS/issues/new). Укажите версию релиза, лаунчер, версию Wine или Proton, если используете их, и шаги для воспроизведения. Приложите последние 15 строк Backlumen.log и строки журнала Wine с `dinput8` или `BacklumenVCS.asi`. Если игра упала после команды трейнера, приложите последние связанные строки из `Operations.log` в той же папке. Перед отправкой удалите из журналов личные пути или имена пользователей.
+Укажите версию релиза, лаунчер, версию Wine или Proton, если используете их, и шаги для воспроизведения. Приложите последние 15 строк Shad0w.log и строки журнала Wine с `dinput8` или `Shad0wVCS.asi`. Если игра упала после команды трейнера, приложите последние связанные строки из `Operations.log` в той же папке. Перед отправкой удалите из журналов личные пути или имена пользователей.

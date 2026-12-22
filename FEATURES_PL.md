@@ -1,4 +1,4 @@
-# Backlumen Menu 1.0.2 dla GTA VCS - poradnik
+# Shad0w Menu 1.0.2 dla GTA VCS - poradnik
 
 Wydanie PC x64 do gry jednoosobowej. Panel jest po angielsku. Kompilację i wzorce sprawdzono offline. Ładowanie ASI i rozgrywka wymagają testu w grze.
 
@@ -26,14 +26,14 @@ Przed wypakowaniem sprawdź [sumę SHA256 pobranego archiwum](README.md#check).
 2. Uruchom w PowerShell z katalogu paczki poniższe polecenie. Kontroler czyta plik gry bez uruchamiania. W razie błędu lub niepełnego dopasowania odłóż instalację.
 
 ```powershell
-.\BacklumenCheck.exe 'C:\Games\GTA VCS\gta_vcs.exe'
+.\Shad0wCheck.exe 'C:\Games\GTA VCS\gta_vcs.exe'
 ```
 
-3. Skopiuj scripts\BacklumenVCS.asi do podkatalogu scripts przy gta_vcs.exe. Zachowaj wszystkie pozostałe pliki.
+3. Przenieś starszą wersję trainera poza katalog gry. Skopiuj scripts\Shad0wVCS.asi do podkatalogu scripts przy gta_vcs.exe. Zachowaj wszystkie pozostałe pliki.
 4. Jeśli nie masz już loadera ASI, skopiuj Loader\dinput8.dll obok gta_vcs.exe. Nie nadpisuj istniejącego DLL i nie instaluj drugiego loadera. Dołączono Ultimate ASI Loader x64 v10.1.2 z licencją MIT w Loader\LICENSE.txt.
-5. Ustaw tryb okienkowy lub bez ramek. Wczytaj grę i po przejęciu kontroli naciśnij F7. Przy pełnym ekranie na wyłączność system może zasłonić panel. Sprawdź %LOCALAPPDATA%\Backlumen Menu\VCS\Backlumen.log, jeśli panel się nie pojawi. Brak pliku może oznaczać, że loader nie uruchomił wtyczki.
+5. Ustaw tryb okienkowy lub bez ramek. Wczytaj grę i po przejęciu kontroli naciśnij F7. Przy pełnym ekranie na wyłączność system może zasłonić panel. Sprawdź %LOCALAPPDATA%\Shad0w Menu\VCS\Shad0w.log, jeśli panel się nie pojawi. Brak pliku może oznaczać, że loader nie uruchomił wtyczki.
 
-Aby odinstalować, po zamknięciu gry usuń wyłącznie dodany BacklumenVCS.asi. Usuń dinput8.dll tylko jeśli pochodzi z tej paczki i inne mody z niego nie korzystają. Profil pozostaje na dysku.
+Aby odinstalować, po zamknięciu gry usuń wyłącznie dodany Shad0wVCS.asi. Usuń dinput8.dll tylko jeśli pochodzi z tej paczki i inne mody z niego nie korzystają. Profil pozostaje na dysku.
 
 <a id="keys"></a>
 
@@ -54,9 +54,9 @@ Aby odinstalować, po zamknięciu gry usuń wyłącznie dodany BacklumenVCS.asi.
 | Strzałki góra / dół, lewo / prawo | Wysokość i obrót |
 | Środkowy przycisk myszy | Wyrównanie nachylenia Airbreak |
 
-Włącz Num Lock. N8 oznacza 8 na klawiaturze numerycznej. Stopka pokazuje aktualne przypisania, a poniżej stałe skróty. **Backlumen Menu > GitHub release** otwiera najnowsze wydanie publiczne. W **Player > Visible** klawisz 4 ukrywa gracza, 6 pokazuje, a 5 przełącza.
+Włącz Num Lock. N8 oznacza 8 na klawiaturze numerycznej. Stopka pokazuje aktualne przypisania, a poniżej stałe skróty. **Trainer Settings > About** pokazuje nazwę i wersję wtyczki. W **Player > Visible** klawisz 4 ukrywa gracza, 6 pokazuje, a 5 przełącza.
 
-Domyślnie trainer zapisuje zmiany w `%LOCALAPPDATA%\Backlumen Menu\VCS\settings.ini`. Wyłączenie **Trainer Settings > Auto-save** zapisuje ten wybór. Kolejne zmiany obowiązują tylko w tej sesji, dopóki nie wybierzesz **Save trainer settings** albo ponownie nie włączysz autozapisu. Przy starcie wracają również modyfikatory ze starszych profili z `RestoreMods=0`. Trainer nie powtarza jednorazowych akcji ani nie przenosi stanu konkretnego pojazdu na następny.
+Domyślnie trainer zapisuje zmiany w `%LOCALAPPDATA%\Shad0w Menu\VCS\settings.ini`. Wyłączenie **Trainer Settings > Auto-save** zapisuje ten wybór. Kolejne zmiany obowiązują tylko w tej sesji, dopóki nie wybierzesz **Save trainer settings** albo ponownie nie włączysz autozapisu. Przy starcie wracają również modyfikatory ze starszych profili z `RestoreMods=0`. Trainer nie powtarza jednorazowych akcji ani nie przenosi stanu konkretnego pojazdu na następny.
 
 **Reset to defaults** wymaga dwóch potwierdzeń w ciągu 3 sekund. Przywraca i zapisuje pełne ustawienia fabryczne z włączonym Auto-save. Zachowuje zapisane auta i lokalizacje.
 
@@ -90,13 +90,13 @@ Poza misją wysiądź z pojazdu, wybierz **Player > Open save menu**, potwierdź
 
 ### Fort Baxter i oddział
 
-W **Miscellaneous > Recruitment & squad** znajdziesz ustawienia oddziału.
+W **Miscellaneous > Shad0w Bot** znajdziesz ustawienia oddziału.
 
 - **Any faction** jest domyślnie wyłączone. Włącz, żeby zwerbować żołnierza, policjanta, ratownika, strażaka lub członka obcego gangu. Użyj **PPM + Caps Lock** poza misją. Po potwierdzeniu werbunku rekrut porzuca stary cel i dostaje rolę członka gangu Vica. Zachowuje wygląd. Zwolnienie przywraca poprzednią frakcję.
 - **Default SMG** uzbraja rekrutów bez broni oraz pasażerów bez własnego SMG. Rekrut zachowuje swój SMG w aucie, nawet gdy pieszo używa karabinu. Domyślnie to **Scorpion**. Możesz też wybrać Uzi, Silenced Ingram lub MP5.
 - **Copy weapon** kopiuje pistolet, strzelbę, SMG, karabin lub snajperkę. Obaj bądźcie pieszo w odległości do 12 m. Zamknij panel, przytrzymaj **PPM** na rekrucie i naciśnij **Shift + G**. Potwierdzenie podaje numer i broń. Vic zachowuje swoją amunicję. Skopiowany SMG ma pierwszeństwo w aucie, pozostałe bronie wracają po wyjściu.
 - **Squad health** pokazuje nad radarem numer rekruta, różowy pasek zdrowia i turkusowy pancerza. Przy 25% zdrowia lub mniej pasek zmienia kolor na czerwony. Otwarcie panelu ukrywa paski.
-- **Squad sprint** - Włącz w Miscellaneous > Recruitment & squad, żeby rekruci sprintowali do auta, do celu i gdy muszą dogonić Vica. Reagują na ostrzał auta przez pasażerów. Przy wrogu w zasięgu ręki mogą zmienić broń na losową broń białą. Do odległych celów wracają do broni palnej.
+- **Squad sprint** - Włącz w Miscellaneous > Shad0w Bot, żeby rekruci sprintowali do auta, do celu i gdy muszą dogonić Vica. Reagują na ostrzał auta przez pasażerów. Przy wrogu w zasięgu ręki mogą zmienić broń na losową broń białą. Do odległych celów wracają do broni palnej.
 - **Recruit in missions** - Pozwala werbować pieszo ulicznych NPC podczas misji. Postacie skryptowe są chronione. Spawn Lance Vance działa także w rozpoznanych misjach bez fabularnego Lance’a, w tym w Vigilante.
 - **Regroup on respawn** sprowadza ocalałych do Vica po śmierci lub zatrzymaniu. Jeśli gra przy odrodzeniu usunie żywego rekruta, trainer spróbuje odtworzyć go przy szpitalu lub komisariacie z tym samym modelem, bronią, zdrowiem i pancerzem.
 - **Drive-by fire rate** zmienia tempo strzałów pasażerów od 10% do 100% co 10 punktów procentowych. Domyślnie 30%. Zapisana wartość ma pierwszeństwo. Ustawienie zapisuje się automatycznie.
@@ -104,13 +104,13 @@ W **Miscellaneous > Recruitment & squad** znajdziesz ustawienia oddziału.
 - **Heal squad** - Za 2000 dolarów przywraca 150 HP wszystkim rannym rekrutom. Pancerz pozostaje bez zmian. Jeśli nikt nie potrzebuje leczenia, nie płacisz.
 
 - **Miscellaneous > Fort Baxter** pozwala założyć Army Fatigues #000 i wybrać warunki dostępu. Podjedź do bramy, aby zobaczyć ruch skrzydeł. Znacznik baraków jest dostępny też w aucie, do środka wejdź pieszo. Ikona zapisu jest widoczna przy aktywnym dostępie poza misją.
-- **Soldiers** ma tryby Follow access, Always friendly i Game default. Włącz **Any faction** w **Recruitment & squad** i użyj **PPM + Caps Lock** na żołnierzu. Możesz wybrać także żołnierza idącego za dowódcą patrolu. Postacie z misji są wyłączone.
+- **Soldiers** ma tryby Follow access, Always friendly i Game default. Włącz **Any faction** w **Shad0w Bot** i użyj **PPM + Caps Lock** na żołnierzu. Możesz wybrać także żołnierza idącego za dowódcą patrolu. Postacie z misji są wyłączone.
 - Gdy dowódca dołączy do Vica, dowodzenie przejmuje najbliższy mu żywy żołnierz pieszy z tego samego patrolu. Pozostali członkowie patrolu dostają rozkaz podążania za następcą. Tylko zwerbowany dowódca zajmuje miejsce w grupie Vica.
-- **Miscellaneous > Recruitment & squad > Recruit henchman** wybiera najbliższego dostępnego kandydata w promieniu 12 m. **Early recruitment** pozwala werbować również przed odblokowaniem gangu i rozszerza wybór o cywilów. Aby wskazać konkretną postać, zamknij menu i przytrzymaj PPM, a następnie naciśnij Caps Lock. Domyślnie rekrutacja działa pieszo poza misją i nie tworzy nowych NPC. Komunikat o dołączeniu pojawia się po potwierdzeniu przez grę. **Dismiss henchman** zwalnia wskazanego rekruta.
+- **Miscellaneous > Shad0w Bot > Recruit henchman** wybiera najbliższego dostępnego kandydata w promieniu 12 m. **Early recruitment** pozwala werbować również przed odblokowaniem gangu i rozszerza wybór o cywilów. Aby wskazać konkretną postać, zamknij menu i przytrzymaj PPM, a następnie naciśnij Caps Lock. Domyślnie rekrutacja działa pieszo poza misją i nie tworzy nowych NPC. Komunikat o dołączeniu pojawia się po potwierdzeniu przez grę. **Dismiss henchman** zwalnia wskazanego rekruta.
 - Pieszo poza misją wybierz **Spawn Lance Vance**. Obok Vica pojawi się Lance (#137) z 150 HP i 150 pancerza. Zajmuje jedno z trzech miejsc. Opcja działa bez Early recruitment i Any faction. Możesz mieć jednego Lance’a w drużynie. Na początku misji z udziałem Lance’a trainer usuwa swojego rekruta. Po misji możesz go ponownie przywołać. Po zwolnieniu możesz ponownie przyjąć tego samego Lance’a, dopóki jest w pobliżu. Wyceluj w niego z odległości do 12 m i naciśnij PPM + Caps Lock. Zachowa aktualne zdrowie i pancerz.
 - **Lance voice** - Ustaw **OFF**, aby wyciszyć kwestie Lance’a w aucie i podczas walki. Wybór zapisuje się automatycznie. Przy **ON** głośność i kierunek dźwięku zależą od położenia Lance’a. Lance dołącza etapami, żeby gra zdążyła uruchomić jego ruch przy pierwszym przywołaniu.
 - **Głos Vica** - W swobodnej grze i Vigilante po 20 sekundach ciszy trainer ponawia wybór pasującej kwestii przez system dźwięku gry. Po 35 sekundach trafienie przeciwnika może wywołać komentarz Vica. O odtworzeniu decyduje gra.
-- W grupie jest miejsce dla trzech osób. **Miscellaneous > Recruitment & squad** pokazuje licznik i osobne polecenia **Dismiss**. Zielone kwadraty na radarze oznaczają rekrutów. Idą po lewej, prawej i z tyłu. Powyżej 10 m biegną do Vica. Gdy Vic prowadzi i pieszy rekrut zostanie ponad 100 m z tyłu, trener od razu próbuje przenieść go na wolny fotel pasażera. Gdy auto jest pełne, rekrut czeka na wolne miejsce. Gdy Vic idzie pieszo, trener po 1,5 s ponad 100 m poza walką szuka wolnego miejsca za graczem.
+- W grupie jest miejsce dla trzech osób. **Miscellaneous > Shad0w Bot** pokazuje licznik i osobne polecenia **Dismiss**. Zielone kwadraty na radarze oznaczają rekrutów. Idą po lewej, prawej i z tyłu. Powyżej 10 m biegną do Vica. Gdy Vic prowadzi i pieszy rekrut zostanie ponad 100 m z tyłu, trener od razu próbuje przenieść go na wolny fotel pasażera. Gdy auto jest pełne, rekrut czeka na wolne miejsce. Gdy Vic idzie pieszo, trener po 1,5 s ponad 100 m poza walką szuka wolnego miejsca za graczem.
 - **PPM + Alt** wydaje całej drużynie rozkaz ataku. Przy zamkniętym menu trzymaj PPM na NPC lub pojeździe i krótko naciśnij Alt. Po puszczeniu Alt pojawi się potwierdzenie. Nie musisz strzelać. Nowy rozkaz zmienia cel. Po utracie celu, jego śmierci, zniszczeniu pojazdu lub oddaleniu na 100 m wraca automatyczny wybór celów. Trener pomija rekrutów i pojazdy z członkami drużyny.
 - Widoczny napastnik celujący w Vica lub członka drużyny ma pierwszeństwo. Po obronie pomocnicy wracają do aktualnego rozkazu. Pieszo podbiegają do odległego celu i próbują obejść przeszkodę, kiedy ściana zasłania strzał. W pościgu rozpoznają również Miami Vice, BCop, SWAT, DEA i FBI. Nadal reagują na ostrzelane pojazdy, ich kierowców i czerwone znaczniki postaci lub aut. Czerwone oznaczenie może wskazywać też cel do śledzenia. Przy zadaniach wymagających oszczędzenia celu odwołaj grupę wcześniej.
 - Rekrut zachowuje swoją broń palną. Jeśli jej nie ma, dostaje wybrany SMG. Trener uzupełnia zapas amunicji, a przeładowaniem i szybkostrzelnością steruje gra. Jeśli sojusznik zasłania cel, strzelec próbuje zrobić krok w bok. Podczas ostrzału nie wraca do szyku. Gdy Vic wsiada za kierownicę, pierwszeństwo ma bieg do wolnego miejsca w pojeździe. Pasażerowie używają SMG. Przy domyślnym tempie 30% odstęp między próbami strzału wynosi co najmniej 200 ms.
@@ -157,7 +157,7 @@ Strzałka gracza pojawia się nad innymi ikonami. **Player blip outline** domyś
 
 ## Graphics
 
-Przed wczytaniem zapisu otwórz **Settings > Graphics > Screen Format** w menu głównym gry. Strzałkami wybierz **Fullscreen Windowed** i zatwierdź klawiszem **Enter**. Okno bez ramek wypełni bieżący monitor. Wybierz natywną rozdzielczość monitora, żeby uniknąć skalowania. Gra zapisuje tryb Windowed, a wtyczka pamięta wybór okna bez ramek w `%LOCALAPPDATA%\Backlumen Menu\VCS\screen-format.txt`. Żeby wrócić, wybierz **Windowed** lub **Fullscreen** i zatwierdź.
+Przed wczytaniem zapisu otwórz **Settings > Graphics > Screen Format** w menu głównym gry. Strzałkami wybierz **Fullscreen Windowed** i zatwierdź klawiszem **Enter**. Okno bez ramek wypełni bieżący monitor. Wybierz natywną rozdzielczość monitora, żeby uniknąć skalowania. Gra zapisuje tryb Windowed, a wtyczka pamięta wybór okna bez ramek w `%LOCALAPPDATA%\Shad0w Menu\VCS\screen-format.txt`. Żeby wrócić, wybierz **Windowed** lub **Fullscreen** i zatwierdź.
 
 W **F7 > Graphics** włącz **Scene effects**. Wyłącz ten przełącznik, żeby porównać obraz z oryginałem bez utraty ustawień. Własne efekty D3D9 inspirowane [SkyGfx-VCS](https://github.com/gta191977649/SkyGfx-VCS) działają na obrazie sceny przed rysowaniem interfejsu. Materiały i odbicia pozostają po stronie gry.
 

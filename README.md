@@ -1,29 +1,29 @@
-**[ENG - English](https://github.com/Backlumen/Backlumen-Menu-VCS/blob/main/README.md)** | **[RU - Русский](https://github.com/Backlumen/Backlumen-Menu-VCS/blob/main/README.ru.md)**
+**[ENG - English](README.md)** | **[RU - Русский](README.ru.md)**
 
-# Backlumen Menu 1.0.2 for GTA VCS
+# Shad0w Menu 1.0.2 for GTA VCS
 
-PC x64 · 20th Anniversary Edition · Single player · [Release notes](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v1.0.2) · [All features](FEATURES_EN.md) · [Squad & Fort Baxter](SQUAD_AND_FORT.md#en)
+PC x64 · 20th Anniversary Edition · Single player · [All features](FEATURES_EN.md) · [Squad & Fort Baxter](SQUAD_AND_FORT.md#en)
 
 <a id="check"></a>
 
 ## Check the ZIP before you extract it
 
-Download one archive from the [official release](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/tag/v1.0.2). Use **Windows x64** for normal play. Choose **Wine Diagnostics** to trace input and menu rendering under Wine.
+Choose **Windows x64** for normal play. **Wine Diagnostics** adds logging for troubleshooting the panel under Wine.
 
-| Download | SHA-256 | VirusTotal |
-| --- | --- | --- |
-| [Windows x64](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.2/Backlumen-Menu-GTA-VCS-1.0.2-PC-x64-EN-RU.zip) | `5781b0086440e11ae34df9d7540ab5ef9b027de0cb10f58d5ca3c3884adb690c` | [0/66](https://www.virustotal.com/gui/file/5781b0086440e11ae34df9d7540ab5ef9b027de0cb10f58d5ca3c3884adb690c) |
-| [Wine Diagnostics](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.2/Backlumen-Menu-GTA-VCS-1.0.2-PC-x64-EN-RU-Wine-Diagnostics.zip) | `d5f481981437495bfacb6c4da93556c339cc44c3f148d937829a7bd9d435031e` | [0/65](https://www.virustotal.com/gui/file/d5f481981437495bfacb6c4da93556c339cc44c3f148d937829a7bd9d435031e) |
+| Archive | SHA-256 |
+| --- | --- |
+| `Shad0w-Menu-GTA-VCS-1.0.2-PC-x64-EN-RU.zip` | `5ed8992eb8219fc94a5f60b3889cffa511c91026c3d9fd119d8c33a863024c2d` |
+| `Shad0w-Menu-GTA-VCS-1.0.2-PC-x64-EN-RU-Wine-Diagnostics.zip` | `62557fca5206ca9f598d4ce3072c8262d0a67d1c0a0b7f9fe96be26c0e576e4e` |
 
-> **VirusTotal** - Results at publication. The reports cover the ZIP archives. Because each archive exceeds 3 MB and contains multiple files, VirusTotal does not provide a separate verdict for every file inside. Scan the extracted files before installing.
+> Scan the extracted files as well. The checksums above apply only to these two archives.
 
 Open PowerShell in your download folder. Compare all 64 characters of your ZIP's hash with the matching row above. **If they differ, stop and download a fresh copy.**
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -Path ".\Backlumen-Menu-GTA-VCS-1.0.2-PC-x64-EN-RU*.zip"
+Get-FileHash -Algorithm SHA256 -Path ".\Shad0w-Menu-GTA-VCS-1.0.2-PC-x64-EN-RU*.zip"
 ```
 
-On Linux, run `sha256sum Backlumen-Menu-GTA-VCS-1.0.2-*.zip`. [SHA256SUMS.txt](https://github.com/Backlumen/Backlumen-Menu-VCS/releases/download/v1.0.2/SHA256SUMS.txt) covers the downloads. The list inside each ZIP covers the extracted files. VirusTotal reports cover the archives. Individual files may need separate checks.
+On Linux, run `sha256sum Shad0w-Menu-GTA-VCS-1.0.2-*.zip`. The `SHA256SUMS.txt` inside each ZIP covers the extracted files.
 
 ## What's new in 1.0.2
 
@@ -33,11 +33,13 @@ On Linux, run `sha256sum Backlumen-Menu-GTA-VCS-1.0.2-*.zip`. [SHA256SUMS.txt](h
 - **Squad** - I improved how recruits respond when a passenger fires at Vic's car. They can switch to a melee weapon against nearby enemies and return to their firearm for distant targets. Enable **Squad sprint** to help them catch up, close on a target or reach your car.
 - **Minor menu fixes** - I made the watermark smaller and more transparent. **Default game blip** leaves the player marker colour to the game. Confirm **Offload menu** twice to disable the trainer until you restart GTA VCS.
 
-![Three squad bars, a GPS route and passengers leaning out of a police cruiser](screenshots/game/squad-drive-by.png)
+| Shad0w Menu | Shad0w Bot |
+| --- | --- |
+| [![Shad0w Menu](screenshots/main.png)](screenshots/main.png) | [![Shad0w Bot](screenshots/squad.png)](screenshots/squad.png) |
 
-## Your first patrol
+## Shad0w Bot - your first patrol
 
-Open **F7 > Miscellaneous > Recruitment & squad** on foot outside a mission. Enable **Early recruitment** before the story unlock or **Any faction** for police, soldiers and rival gangs. Close the menu, aim at a nearby character within 12 m and press **RMB + Caps Lock**. A popup confirms each recruit. The three bars above the radar track health and armour.
+Open **F7 > Miscellaneous > Shad0w Bot** on foot outside a mission. Enable **Early recruitment** before the story unlock or **Any faction** for police, soldiers and rival gangs. Close the menu, aim at a nearby character within 12 m and press **RMB + Caps Lock**. A popup confirms each recruit. The three bars above the radar track health and armour.
 
 | Action | How to use it |
 | --- | --- |
@@ -62,10 +64,12 @@ Open **F7 > Miscellaneous > Recruitment & squad** on foot outside a mission. Ena
 
 ## Install or update
 
-1. Close the game, back up your saves and extract the verified ZIP outside the game folder. Drag `gta_vcs.exe` onto `BacklumenCheck.exe`. Continue only if it reports **Signatures matched**.
-2. Copy `scripts/BacklumenVCS.asi` into the game's `scripts` folder. For an update, back up the old ASI elsewhere and replace only that plugin. Keep your settings and existing loader.
+1. Close the game, back up your saves and extract the verified ZIP outside the game folder. Drag `gta_vcs.exe` onto `Shad0wCheck.exe`. Continue only if it reports **Signatures matched**.
+2. Move the previous trainer ASI out of the game folder, even if its filename differs. Copy `scripts/Shad0wVCS.asi` into the game’s `scripts` folder.
 3. For a first install without a loader, put `Loader/dinput8.dll` next to `gta_vcs.exe`. Never overwrite another DLL. Use only one variant at a time. See the [Wine guide](WINE_DIAGNOSTICS.md).
 4. Load a save. Press **F7** when you can move. **F3** searches the open menu. **F6** toggles Airbreak. Use **WASD + mouse** to fly.
+
+To keep your profile, close the game and copy `settings.ini`, `teleports.txt`, `saved-locations.txt` and `screen-format.txt` from the previous VCS profile folder to `%LOCALAPPDATA%\Shad0w Menu\VCS`. Keep any newer files.
 
 | Menu | NumPad | Alternative |
 | --- | --- | --- |
@@ -79,24 +83,12 @@ Open **F7 > Miscellaneous > Recruitment & squad** on foot outside a mission. Ena
 
 Gameplay shots show the 1.0.0 test build. Click a picture for the full image. The menu previews below use the release build.
 
-| Squad and health bars | Vigilante in the VCPD Cheetah |
+| Fort Baxter | Kill Phil |
 | --- | --- |
-| [![Squad and health bars](screenshots/game/squad-on-foot.png)](screenshots/game/squad-on-foot.png) | [![Vigilante in the VCPD Cheetah](screenshots/game/vcpd-cheetah.jpg)](screenshots/game/vcpd-cheetah.jpg) |
+| [![Fort Baxter](screenshots/game/fort-baxter.png)](screenshots/game/fort-baxter.png) | [![Kill Phil](screenshots/game/kill-phil.png)](screenshots/game/kill-phil.png) |
 
 <details>
-<summary>10 more gameplay screenshots</summary>
-
-| Firing at motorcycles | Pursuit in the rain |
-| --- | --- |
-| [![Firing at motorcycles](screenshots/game/vigilante.png)](screenshots/game/vigilante.png) | [![Pursuit in the rain](screenshots/game/vigilante-rain.png)](screenshots/game/vigilante-rain.png) |
-
-| Gold police Maverick | Fort Baxter |
-| --- | --- |
-| [![Gold police Maverick](screenshots/game/maverick.png)](screenshots/game/maverick.png) | [![Fort Baxter](screenshots/game/fort-baxter.png)](screenshots/game/fort-baxter.png) |
-
-| Mine pickup | Mine placement reticle |
-| --- | --- |
-| [![Mine pickup](screenshots/game/mine-pickup.png)](screenshots/game/mine-pickup.png) | [![Mine placement reticle](screenshots/game/mine-aim.png)](screenshots/game/mine-aim.png) |
+<summary>4 more gameplay screenshots</summary>
 
 | GPS to a manual pin | Airbreak over the docks |
 | --- | --- |
@@ -117,9 +109,9 @@ Gameplay shots show the 1.0.0 test build. Click a picture for the full image. Th
 | --- | --- |
 | [![Graphics](screenshots/graphics.png)](screenshots/graphics.png) | [![Trainer Settings](screenshots/settings.png)](screenshots/settings.png) |
 
-| Main menu | Recruitment & squad |
+| Main menu | Shad0w Bot |
 | --- | --- |
-| [![Main menu](screenshots/main.png)](screenshots/main.png) | [![Recruitment & squad](screenshots/squad.png)](screenshots/squad.png) |
+| [![Main menu](screenshots/main.png)](screenshots/main.png) | [![Shad0w Bot](screenshots/squad.png)](screenshots/squad.png) |
 
 | Fort Baxter | Miscellaneous |
 | --- | --- |
@@ -149,12 +141,12 @@ Gameplay shots show the 1.0.0 test build. Click a picture for the full image. Th
 
 If F7 does nothing, switch GTA VCS to **windowed mode**, load a save, make sure the game window has focus and press F7 when you can move your character. If the menu opens but navigation does nothing, check **Num Lock**.
 
-Check the newest startup entries in `%LOCALAPPDATA%\Backlumen Menu\VCS\Backlumen.log`. Under Wine, look inside the **same prefix used to run the game**, in `drive_c/users/<user>/AppData/Local/Backlumen Menu/VCS/`.
+Check the newest startup entries in `%LOCALAPPDATA%\Shad0w Menu\VCS\Shad0w.log`. Under Wine, look inside the **same prefix used to run the game**, in `drive_c/users/<user>/AppData/Local/Shad0w Menu/VCS/`.
 
 | What you see | What to check next |
 | --- | --- |
-| No fresh Backlumen.log and no ASI in the Wine loader trace | Check that the supplied x64 `dinput8.dll` is next to `gta_vcs.exe`, and `BacklumenVCS.asi` is in the game's `scripts` folder. If you already use an ASI loader, check its settings before adding another one. |
-| `Rejected` or `Script tick installation failed` | Run `BacklumenCheck.exe` on the same `gta_vcs.exe` you launch. Include the exact log line when reporting the issue. |
+| No fresh Shad0w.log and no ASI in the Wine loader trace | Check that the supplied x64 `dinput8.dll` is next to `gta_vcs.exe`, and `Shad0wVCS.asi` is in the game's `scripts` folder. If you already use an ASI loader, check its settings before adding another one. |
+| `Rejected` or `Script tick installation failed` | Run `Shad0wCheck.exe` on the same `gta_vcs.exe` you launch. Include the exact log line when reporting the issue. |
 | `Ready. Waiting for player.` but F7 shows nothing | Startup passed. Retry in windowed mode with the game focused. If it still fails under Wine, report the runner, display session (X11 or Wayland) and whether you used fullscreen or windowed mode. |
 | A red balloon does not appear after teleport | Enable Airbreak and stay near the location while the trainer waits for the game's balloon script. Check the message on screen. Balloons 53 and 54 require entering Vice Point Mall first. |
 
@@ -164,12 +156,12 @@ Wine compatibility is unconfirmed. A DLL override can help load the ASI, while t
 
 ```bash
 WINEDLLOVERRIDES='dinput8=n,b' WINEDEBUG=+loaddll \
-  wine ./gta_vcs.exe > backlumen-wine.log 2>&1
-grep -Ei 'dinput8|BacklumenVCS\.asi' backlumen-wine.log
+  wine ./gta_vcs.exe > shad0w-wine.log 2>&1
+grep -Ei 'dinput8|Shad0wVCS\.asi' shad0w-wine.log
 ```
 
 `dinput8=n,b` makes Wine try the supplied DLL first. If you use other DLL overrides, keep them in the launcher settings. See the [Wine manual](https://man.archlinux.org/man/wine.1.en).
 
 ### Report a bug
 
-[Open a GitHub issue](https://github.com/Backlumen/Backlumen-Menu-VCS/issues/new) with the release version, your launcher and runner if applicable, and the steps to reproduce the issue. Include the last 15 lines of Backlumen.log and any Wine loader lines for `dinput8` or `BacklumenVCS.asi`. For crashes after trainer actions, include the last relevant lines of `Operations.log` from the same folder. Remove private paths or usernames before posting.
+Include the release version, your launcher and runner if applicable, and the steps to reproduce the issue. Include the last 15 lines of Shad0w.log and any Wine loader lines for `dinput8` or `Shad0wVCS.asi`. For crashes after trainer actions, include the last relevant lines of `Operations.log` from the same folder. Remove private paths or usernames before posting.

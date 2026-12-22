@@ -1,4 +1,4 @@
-# Backlumen Menu 1.0.2 - GTA VCS - User guide
+# Shad0w Menu 1.0.2 - GTA VCS - User guide
 
 [English](FEATURES_EN.md) / [Русский](FEATURES_RU.md) / [Polski](FEATURES_PL.md) · [Gameplay screenshots](README.md#game) · [Menu gallery](README.md#gallery)
 
@@ -151,7 +151,7 @@ Single player on PC x64. Press **F7** and choose a section. Names match the Engl
 
 ## Graphics
 
-Before loading a save, open **Settings > Graphics > Screen Format** in the game's main menu. Use the arrows to select **Fullscreen Windowed** and press **Enter**. The borderless window fills the current monitor. Choose the monitor's native resolution to avoid scaling. The game stores Windowed and the plugin remembers the borderless choice in `%LOCALAPPDATA%\Backlumen Menu\VCS\screen-format.txt`. Select **Windowed** or **Fullscreen** and confirm to switch back.
+Before loading a save, open **Settings > Graphics > Screen Format** in the game's main menu. Use the arrows to select **Fullscreen Windowed** and press **Enter**. The borderless window fills the current monitor. Choose the monitor's native resolution to avoid scaling. The game stores Windowed and the plugin remembers the borderless choice in `%LOCALAPPDATA%\Shad0w Menu\VCS\screen-format.txt`. Select **Windowed** or **Fullscreen** and confirm to switch back.
 
 Turn on **Scene effects** in **F7 > Graphics**. Switch it off to compare the original scene without losing your settings. This independent D3D9 pass draws before the HUD. It takes inspiration from [SkyGfx-VCS](https://github.com/gta191977649/SkyGfx-VCS) and works with the game's own materials and reflections.
 
@@ -189,8 +189,8 @@ Vehicles use the game's own station display, including police cars. On foot the 
 | --- | --- |
 | **Fort Baxter / Access** | Choose Game default, Always open, Skin #000 or the combined #000 / #011 rule. Apply to selects Gate + barracks, Gate only or Barracks only. Approach the gate in free roam. Enter barracks on foot and use the save icon. Missions suspend access. Army Fatigues equips #000. Check Current skin and Access status. |
 | **Soldiers** | Follow access uses the access rule. Always friendly and Game default override it. Check Military status. Recruit soldiers through Any faction regardless of attitude. A patrol can transfer command to another soldier. |
-| **Recruitment & squad** | By default, on foot outside missions, Recruit henchman selects the closest eligible recruit. Early recruitment also allows civilians before the gang unlock. Aim to recruit with RMB + Caps Lock while the menu is closed. Mission actors are excluded. Wait for the confirmation popup. Up to three existing allies can join. Dismiss henchman releases the selected member. |
-| **Squad sprint** | Enable this in Miscellaneous > Recruitment & squad to sprint to the car, approach a target or catch up with Vic. Recruits react to drive-by attacks on the car. They can draw a random melee weapon against a nearby enemy and switch back to a firearm for distant targets. |
+| **Shad0w Bot** | By default, on foot outside missions, Recruit henchman selects the closest eligible recruit. Early recruitment also allows civilians before the gang unlock. Aim to recruit with RMB + Caps Lock while the menu is closed. Mission actors are excluded. Wait for the confirmation popup. Up to three existing allies can join. Dismiss henchman releases the selected member. |
+| **Squad sprint** | Enable this in Miscellaneous > Shad0w Bot to sprint to the car, approach a target or catch up with Vic. Recruits react to drive-by attacks on the car. They can draw a random melee weapon against a nearby enemy and switch back to a firearm for distant targets. |
 | **Recruit in missions** | Hire nearby ambient NPCs during missions. Scripted actors stay protected. Spawn Lance Vance also works in recognised missions without story Lance, including Vigilante. Both characters must be on foot for recruitment. |
 | **Spawn Lance Vance** | On foot in free roam, select **Spawn Lance Vance**. Lance (#137) appears near Vic with 150 HP and 150 armour. He uses one of three slots. Neither Early recruitment nor Any faction is required. Only one Lance can join at a time. When a mission needs Lance, the trainer removes its copy from the squad. You can spawn him again after the mission. To rehire the same dismissed Lance while he is still nearby, aim at him within 12 m and press RMB + Caps Lock. He keeps his current health and armour. |
 | **Lance voice** | Select **OFF** to mute Lance in the car and in combat. The setting saves automatically. With **ON**, volume and stereo position follow Lance. Lance joins in stages so the game can initialize his movement on the first spawn. |
@@ -220,5 +220,5 @@ In the F7 main menu, confirm **Offload menu** twice to disable the trainer until
 | **Auto-save / Save trainer settings** | Turning Auto-save off saves that choice. Later changes last for this session until you save manually or turn Auto-save back on. Confirm Reset to defaults twice to save factory settings, including Auto-save ON. Saved cars and locations remain. |
 | **Load settings incl. toggles / Reload values and keys** | Load the full profile or reload only values and bindings while retaining current toggles, camera mode and station. Disable modifiers stops active modifiers. Confirm Reset to defaults to replace current configuration. |
 | **Diagnostics** | Model ID shows model name and loading status. Inspect Player handle, Car handle, Model, Weapon, Magazine size, Remote car, Mission state, Save menu, Mouse delta, Balloons and Engine tick. Save menu reports unavailable, busy, exit car or ready. |
-| **About / GitHub release** | About shows version, platform (`VCS   /   x64`), project origin (Based on RMenu LCS), Signatures and GitHub repository. GitHub release in Backlumen Menu opens the latest public release. The local test build may be newer. |
-| **Profile and logs** | In %LOCALAPPDATA%\Backlumen Menu\VCS, settings.ini stores preferences, teleports.txt stores saved positions and saved-locations.txt stores vehicles. Backlumen.log records startup. Operations.log records actions. Only the diagnostic build adds WineDiagnostics.log for F7, focus, player and drawing checks. Wine support needs separate testing. |
+| **About** | Check the Shad0w Menu version, platform, project origin and signature status. |
+| **Profile and logs** | In %LOCALAPPDATA%\Shad0w Menu\VCS, settings.ini stores preferences, teleports.txt stores saved positions and saved-locations.txt stores vehicles. Shad0w.log records startup. Operations.log records actions. Only the diagnostic build adds WineDiagnostics.log for F7, focus, player and drawing checks. Wine support needs separate testing. |
